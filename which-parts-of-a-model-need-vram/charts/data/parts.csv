@@ -1,0 +1,7 @@
+part,what_it_does,stored_gb,pct_stored,read_per_token,pct_of_reads,hot_or_cold,where_it_lives_small_card
+"Always-read parts (DeltaNet, attention, output head, hyper-connections, shared expert, router, indexer)","The core path every token goes through",2.56,7.2%,"2,560 MB",80.2%,Hot,"GPU, always"
+"Routed experts (256 per layer, 8 used per token)","The MoE 'specialists'; the router picks 8 per token",20.15,57.3%,"630 MB",19.7%,"Warm (depends on the text)","All in RAM + the used ones cached on the GPU"
+"N-gram table","Lookup for 2- and 3-token combos",11.52,32.8%,"~1 KB",~0%,Cold,"RAM (an SSD works too)"
+"Token embedding","Turns each token into a vector",0.35,1.0%,"~1 KB",~0%,Cold,RAM
+"MTP layer","Only used for speculative decoding (off here)",0.59,1.7%,"0",0%,Unused,"Not needed"
+"Total",,35.17,100%,"3,190 MB",100%,,

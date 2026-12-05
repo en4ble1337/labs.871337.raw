@@ -1,0 +1,9 @@
+-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+[513/610] Building CXX object examples/mtmd/CMakeFiles/llama-gemma3-cli.dir/deprecation-warning.cpp.o
+[514/610] Building CXX object examples/mtmd/CMakeFiles/llama-minicpmv-cli.dir/deprecation-warning.cpp.o
+[517/610] Building CXX object examples/mtmd/CMakeFiles/llama-llava-cli.dir/deprecation-warning.cpp.o
+[519/610] Building CXX object examples/mtmd/CMakeFiles/llama-qwen2vl-cli.dir/deprecation-warning.cpp.o
+llama-baby-llama llama-batched llama-batched-bench llama-bench llama-bench-matmult llama-cli llama-convert-llama2c-to-ggml llama-cvector-generator llama-embedding llama-eval-callback llama-export-lora llama-gbnf-validator llama-gemma3-cli llama-gguf llama-gguf-hash llama-gguf-split llama-gritlm llama-imatrix llama-infill llama-llava-cli llama-lookahead llama-lookup llama-lookup-create llama-lookup-merge llama-lookup-stats llama-minicpmv-cli llama-mtmd-cli llama-parallel llama-passkey llama-perplexity llama-q8dot llama-quantize llama-quantize-stats llama-qwen2vl-cli llama-retrieval llama-save-load-state llama-server llama-simple llama-spec-bench llama-speculative llama-sweep-bench llama-tokenize llama-vdot test-autorelease test-c test-chat-auto-parser test-chat-template test-cpu-affinity test-iq4-ks-kt-decode test-jinja test-json-partial test-mamba2 test-model-load-cancel test-moe-cache-shares test-nanbeige-loop test-ngram-cache test-peg-parser test-quant-scale test-regex-partial test-sampling-history test-sensenova-loop test-tokenizer-0 
+version: 5376 (0ca5f15b)
+built with cc (Ubuntu 11.4.0-1ubuntu1~22.04.2) 11.4.0 for x86_64-linux-gnu
+0ca5f15b31c296215f49ed1f48c98bb59b9382ef 2026-12-04T17:54:46+01:00 Faster dup on CUDA (#3100)

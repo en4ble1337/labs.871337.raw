@@ -1,0 +1,32 @@
+== post2 start 2026-12-05T18:16:42Z
+  100/2000  54s
+  200/2000  126s
+  300/2000  175s
+  400/2000  224s
+  500/2000  277s
+  600/2000  319s
+  700/2000  379s
+  800/2000  427s
+  900/2000  461s
+  1000/2000  500s
+  1100/2000  532s
+  1200/2000  567s
+  1300/2000  592s
+  1400/2000  633s
+  1500/2000  683s
+  1600/2000  783s
+  1700/2000  898s
+  1800/2000  970s
+  1900/2000  1013s
+  2000/2000  1059s
+mmlu results/Q/Q4_K_M-mmlu.jsonl: 1633/2000 = 81.65%  (no answer: 10, length-capped: 1)
+docs  tokens=1024 distinct4=0.906 recited=0.205 (prompt found: True)
+code  tokens=1024 distinct4=0.743 recited=0.218 (prompt found: True)
+math  tokens=1024 distinct4=0.785 recited=0.086 (prompt found: True)
+de    tokens=1022 distinct4=0.992 recited=0.000 (prompt found: True)
+zh    tokens=1019 distinct4=0.444 recited=0.000 (prompt found: True)
+mmlu results/Q/IQ2_XXS-mmlu.jsonl: 1568/2000 = 78.40%  (no answer: 58, length-capped: 6) [rescored]
+mmlu results/Q/Q2_K_XL-mmlu.jsonl: 1603/2000 = 80.15%  (no answer: 34, length-capped: 2) [rescored]
+mmlu results/Q/Q4_K_M-mmlu.jsonl: 1633/2000 = 81.65%  (no answer: 10, length-capped: 1) [rescored]
+mmlu results/Q/Q8_K_XL-mmlu.jsonl: 1627/2000 = 81.35%  (no answer: 16, length-capped: 2) [rescored]
+== post2 done 2026-12-05T18:36:30Z

@@ -1,0 +1,416 @@
+# filtered: debug (D) lines removed except tensor overrides, buffer sizes, MoE cache, errors (full log kept on the box)
+0.00.083.304 I srv  llama_server: initializing ...
+0.00.083.335 I cmn  common_param: common_params_print_info: build 13001 (fb8774a79) with GNU 11.4.0 for Linux x86_64
+0.00.083.336 I cmn  common_param: common_params_print_info: verbosity = 2147483647 (adjust with the `-lv N` CLI arg)
+0.00.083.337 I cmn  common_param: device_info:
+0.00.234.309 I cmn  common_param:   - CUDA0   : NVIDIA GeForce RTX 5090 (32109 MiB, 11271 MiB free)
+0.00.234.331 I cmn  common_param:   - CPU     : AMD EPYC 7352 24-Core Processor (128659 MiB, 128659 MiB free)
+0.00.234.826 I cmn  common_param: system_info: n_threads = 12 (n_threads_batch = 12) / 12 | CUDA : ARCHS = 1200 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | NATIVE_FP8 = 1 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.234.944 I srv  init_listene: running without SSL
+0.00.237.487 I srv          init: using 11 threads for HTTP server
+0.00.237.583 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.240.784 I srv    load_model: loading model '/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+0.00.240.785 I srv    load_model: local path '/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+0.00.331.384 I llama_model_loader: skipping GGUF split /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf, per-layer embedding table given separately
+0.00.331.421 I llama_model_loader: appended extra GGUF shard /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file (declared split numbering ignored)
+0.00.331.445 I llama_model_loader: additional 1 GGUFs metadata loaded.
+0.00.331.451 I llama_model_loader: loaded meta data with 70 key-value pairs and 912 tensors from /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf (version GGUF V3 (latest))
+0.00.331.491 I llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+0.00.331.508 I llama_model_loader: - kv   0:                       general.architecture str              = qwen4exp
+0.00.331.509 I llama_model_loader: - kv   1:                               general.type str              = model
+0.00.331.514 I llama_model_loader: - kv   2:                     general.sampling.top_k i32              = 20
+0.00.331.522 I llama_model_loader: - kv   3:                     general.sampling.top_p f32              = 0.950000
+0.00.331.523 I llama_model_loader: - kv   4:                      general.sampling.temp f32              = 1.000000
+0.00.331.524 I llama_model_loader: - kv   5:                               general.name str              = Qwen4-35B-A3B
+0.00.331.526 I llama_model_loader: - kv   6:                         general.size_label str              = 256x23B
+0.00.331.527 I llama_model_loader: - kv   7:                            general.license str              = apache-2.0
+0.00.331.527 I llama_model_loader: - kv   8:                       general.quantized_by str              = Unsloth
+0.00.331.528 I llama_model_loader: - kv   9:                           general.repo_url str              = https://huggingface.co/unsloth
+0.00.331.534 I llama_model_loader: - kv  10:                               general.tags arr[str,1]       = ["unsloth"]
+0.00.331.535 I llama_model_loader: - kv  11:                       qwen4exp.block_count u32              = 41
+0.00.331.536 I llama_model_loader: - kv  12:                    qwen4exp.context_length u32              = 1048576
+0.00.331.537 I llama_model_loader: - kv  13:                  qwen4exp.embedding_length u32              = 2048
+0.00.331.538 I llama_model_loader: - kv  14:              qwen4exp.attention.head_count u32              = 16
+0.00.331.539 I llama_model_loader: - kv  15:           qwen4exp.attention.head_count_kv u32              = 2
+0.00.331.542 I llama_model_loader: - kv  16:           qwen4exp.rope.dimension_sections arr[i32,4]       = [11, 11, 10, 0]
+0.00.331.545 I llama_model_loader: - kv  17:                    qwen4exp.rope.freq_base f32              = 10000000.000000
+0.00.331.546 I llama_model_loader: - kv  18:  qwen4exp.attention.layer_norm_rms_epsilon f32              = 0.000001
+0.00.331.547 I llama_model_loader: - kv  19:                      qwen4exp.expert_count u32              = 256
+0.00.331.548 I llama_model_loader: - kv  20:                 qwen4exp.expert_used_count u32              = 8
+0.00.331.548 I llama_model_loader: - kv  21:              qwen4exp.attention.key_length u32              = 256
+0.00.331.549 I llama_model_loader: - kv  22:            qwen4exp.attention.value_length u32              = 256
+0.00.331.550 I llama_model_loader: - kv  23:        qwen4exp.expert_feed_forward_length u32              = 512
+0.00.331.551 I llama_model_loader: - kv  24: qwen4exp.expert_shared_feed_forward_length u32              = 512
+0.00.331.551 I llama_model_loader: - kv  25:              qwen4exp.nextn_predict_layers u32              = 1
+0.00.331.552 I llama_model_loader: - kv  26:                   qwen4exp.ssm.conv_kernel u32              = 4
+0.00.331.552 I llama_model_loader: - kv  27:                    qwen4exp.ssm.state_size u32              = 128
+0.00.331.553 I llama_model_loader: - kv  28:                   qwen4exp.ssm.group_count u32              = 16
+0.00.331.554 I llama_model_loader: - kv  29:                qwen4exp.ssm.time_step_rank u32              = 32
+0.00.331.555 I llama_model_loader: - kv  30:                    qwen4exp.ssm.inner_size u32              = 4096
+0.00.331.558 I llama_model_loader: - kv  31:        qwen4exp.attention.recurrent_layers arr[bool,41]     = [true, true, true, false, true, true,...
+0.00.331.567 I llama_model_loader: - kv  32:           qwen4exp.full_attention_interval u32              = 4
+0.00.331.568 I llama_model_loader: - kv  33:              qwen4exp.rope.dimension_count u32              = 64
+0.00.331.568 I llama_model_loader: - kv  34:            qwen4exp.hyper_connection.count u32              = 4
+0.00.331.569 I llama_model_loader: - kv  35:         qwen4exp.hyper_connection.low_rank u32              = 256
+0.00.331.570 I llama_model_loader: - kv  36:      qwen4exp.attention.indexer.head_count u32              = 4
+0.00.331.571 I llama_model_loader: - kv  37:      qwen4exp.attention.indexer.key_length u32              = 128
+0.00.331.572 I llama_model_loader: - kv  38:           qwen4exp.attention.indexer.top_k u32              = 2048
+0.00.331.575 I llama_model_loader: - kv  39:         qwen4exp.attention.compress_ratios arr[i32,41]      = [0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0, 4, ...
+0.00.331.576 I llama_model_loader: - kv  40:                        qwen4exp.ple.layers arr[i32,1]       = [1]
+0.00.331.577 I llama_model_loader: - kv  41:                    qwen4exp.ple.ngram_size u32              = 3
+0.00.331.578 I llama_model_loader: - kv  42:               qwen4exp.ple.heads_per_ngram u32              = 8
+0.00.331.579 I llama_model_loader: - kv  43:                   qwen4exp.ple.conv_kernel u32              = 4
+0.00.331.580 I llama_model_loader: - kv  44:                  qwen4exp.ple.eos_token_id u32              = 248044
+0.00.331.581 I llama_model_loader: - kv  45:                qwen4exp.ple.image_token_id u32              = 248056
+0.00.331.582 I llama_model_loader: - kv  46:  qwen4exp.embedding_length_per_layer_input u32              = 128
+0.00.331.585 I llama_model_loader: - kv  47:             qwen4exp.ple.layer_multipliers arr[u64,3]       = [23703573157769, 20109073645365, 8052...
+0.00.331.588 I llama_model_loader: - kv  48:                  qwen4exp.ple.head_offsets arr[u64,16]      = [0, 10000019, 20000098, 30000201, 400...
+0.00.331.590 I llama_model_loader: - kv  49:              qwen4exp.ple.head_vocab_sizes arr[u64,16]      = [10000019, 10000079, 10000103, 100001...
+0.00.331.591 I llama_model_loader: - kv  50:                       tokenizer.ggml.model str              = gpt2
+0.00.331.592 I llama_model_loader: - kv  51:                         tokenizer.ggml.pre str              = qwen4
+0.00.331.596 I llama_model_loader: - kv  52:                      tokenizer.ggml.tokens arr[str,248320]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+0.00.331.598 I llama_model_loader: - kv  53:                  tokenizer.ggml.token_type arr[i32,248320]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+0.00.331.601 I llama_model_loader: - kv  54:                      tokenizer.ggml.merges arr[str,247587]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+0.00.331.602 I llama_model_loader: - kv  55:                tokenizer.ggml.eos_token_id u32              = 248046
+0.00.331.602 I llama_model_loader: - kv  56:            tokenizer.ggml.padding_token_id u32              = 248044
+0.00.331.603 I llama_model_loader: - kv  57:               tokenizer.ggml.add_bos_token bool             = false
+0.00.331.604 I llama_model_loader: - kv  58:               tokenizer.ggml.add_eos_token bool             = false
+0.00.331.606 I llama_model_loader: - kv  59:                    tokenizer.chat_template str              = {#- Qwen4 Jinja chat template for com...
+0.00.331.607 I llama_model_loader: - kv  60:                tokenizer.ggml.clean_spaces bool             = false
+0.00.331.608 I llama_model_loader: - kv  61:               general.quantization_version u32              = 2
+0.00.331.609 I llama_model_loader: - kv  62:                          general.file_type u32              = 15
+0.00.331.610 I llama_model_loader: - kv  63:                      quantize.imatrix.file str              = Qwen4-35B-A3B-GGUF/imatrix_unsloth.gguf
+0.00.331.611 I llama_model_loader: - kv  64:                   quantize.imatrix.dataset str              = unsloth_calibration_Qwen4-35B-A3B.txt
+0.00.331.612 I llama_model_loader: - kv  65:             quantize.imatrix.entries_count u32              = 632
+0.00.331.613 I llama_model_loader: - kv  66:              quantize.imatrix.chunks_count u32              = 93
+0.00.331.614 I llama_model_loader: - kv  67:                                   split.no u16              = 0
+0.00.331.615 I llama_model_loader: - kv  68:                        split.tensors.count i32              = 912
+0.00.331.615 I llama_model_loader: - kv  69:                                split.count u16              = 2
+0.00.331.618 I llama_model_loader: - type  f32:  335 tensors
+0.00.331.619 I llama_model_loader: - type  f16:    1 tensors
+0.00.331.619 I llama_model_loader: - type q8_0:  413 tensors
+0.00.331.620 I llama_model_loader: - type q4_K:   48 tensors
+0.00.331.620 I llama_model_loader: - type q5_K:   66 tensors
+0.00.331.621 I llama_model_loader: - type q6_K:    8 tensors
+0.00.331.621 I llama_model_loader: - type iq4_nl:    1 tensors
+0.00.331.622 I llama_model_loader: - type iq4_xs:   16 tensors
+0.00.331.622 I llama_model_loader: - type bf16:   24 tensors
+0.00.331.625 I print_info: file format = GGUF V3 (latest)
+0.00.331.627 I print_info: file type   = Q4_K - Medium
+0.00.331.629 I print_info: file size   = 32.76 GiB (4.99 BPW) 
+0.00.335.344 I llama_prepare_model_devices: using device CUDA0 (NVIDIA GeForce RTX 5090) (0000:c1:00.0) - 11271 MiB free
+0.00.541.041 I load: 0 unused tokens
+0.00.665.781 I load: printing all EOG tokens:
+0.00.665.787 I load:   - 248044 ('<|endoftext|>')
+0.00.665.789 I load:   - 248046 ('<|im_end|>')
+0.00.665.790 I load:   - 248063 ('<|fim_pad|>')
+0.00.665.791 I load:   - 248064 ('<|repo_name|>')
+0.00.665.792 I load:   - 248065 ('<|file_sep|>')
+0.00.666.551 I load: special tokens cache size = 33
+0.00.726.294 I load: token to piece cache size = 1.7581 MB
+0.00.726.333 I print_info: arch                  = qwen4exp
+0.00.726.336 I print_info: vocab_only            = 0
+0.00.726.339 I print_info: no_alloc              = 0
+0.00.726.340 I print_info: n_ctx_train           = 1048576
+0.00.726.342 I print_info: n_embd_inp            = 2048
+0.00.726.345 I print_info: n_embd                = 2048
+0.00.726.348 I print_info: n_embd_out            = 8192
+0.00.726.348 I print_info: n_layer               = 40
+0.00.726.349 I print_info: n_layer_all           = 41
+0.00.726.379 I print_info: n_head                = 16
+0.00.726.384 I print_info: n_head_kv             = 2
+0.00.726.385 I print_info: n_rot                 = 64
+0.00.726.385 I print_info: n_swa                 = 0
+0.00.726.387 I print_info: is_swa_any            = 0
+0.00.726.388 I print_info: non_causal_type       = 0
+0.00.726.389 I print_info: n_embd_head_k         = 256
+0.00.726.389 I print_info: n_embd_head_v         = 256
+0.00.726.394 I print_info: n_gqa                 = 8
+0.00.726.402 I print_info: n_embd_k_gqa          = 512
+0.00.726.407 I print_info: n_embd_v_gqa          = 512
+0.00.726.408 I print_info: f_norm_eps            = 0.0e+00
+0.00.726.410 I print_info: f_norm_rms_eps        = 1.0e-06
+0.00.726.411 I print_info: f_clamp_kqv           = 0.0e+00
+0.00.726.412 I print_info: f_max_alibi_bias      = 0.0e+00
+0.00.726.413 I print_info: f_logit_scale         = 0.0e+00
+0.00.726.413 I print_info: f_attn_scale          = 0.0e+00
+0.00.726.414 I print_info: f_attn_value_scale    = 0.0000
+0.00.726.417 I print_info: n_ff                  = 0
+0.00.726.418 I print_info: n_expert              = 256
+0.00.726.419 I print_info: n_expert_used         = 8
+0.00.726.419 I print_info: n_expert_groups       = 0
+0.00.726.420 I print_info: n_group_used          = 0
+0.00.726.420 I print_info: causal attn           = 1
+0.00.726.421 I print_info: pooling type          = -1
+0.00.726.421 I print_info: rope type             = 40
+0.00.726.422 I print_info: rope scaling          = linear
+0.00.726.424 I print_info: freq_base_train       = 10000000.0
+0.00.726.424 I print_info: freq_scale_train      = 1
+0.00.726.425 I print_info: n_ctx_orig_yarn       = 1048576
+0.00.726.426 I print_info: rope_yarn_log_mul     = 0.0000
+0.00.726.426 I print_info: rope_finetuned        = unknown
+0.00.726.427 I print_info: mrope sections        = [11, 11, 10, 0]
+0.00.726.428 I print_info: model type            = 35B.A3B
+0.00.726.429 I print_info: model params          = 56.38 B
+0.00.726.430 I print_info: general.name          = Qwen4-35B-A3B
+0.00.726.436 I print_info: vocab type            = BPE
+0.00.726.439 I print_info: n_vocab               = 248320
+0.00.726.439 I print_info: n_merges              = 247587
+0.00.726.440 I print_info: BOS token             = 11 ','
+0.00.726.441 I print_info: EOS token             = 248046 '<|im_end|>'
+0.00.726.441 I print_info: EOT token             = 248046 '<|im_end|>'
+0.00.726.442 I print_info: PAD token             = 248044 '<|endoftext|>'
+0.00.726.442 I print_info: LF token              = 198 'Ċ'
+0.00.726.443 I print_info: FIM PRE token         = 248060 '<|fim_prefix|>'
+0.00.726.443 I print_info: FIM SUF token         = 248062 '<|fim_suffix|>'
+0.00.726.444 I print_info: FIM MID token         = 248061 '<|fim_middle|>'
+0.00.726.444 I print_info: FIM PAD token         = 248063 '<|fim_pad|>'
+0.00.726.445 I print_info: FIM REP token         = 248064 '<|repo_name|>'
+0.00.726.446 I print_info: FIM SEP token         = 248065 '<|file_sep|>'
+0.00.726.446 I print_info: EOG token             = 248044 '<|endoftext|>'
+0.00.726.447 I print_info: EOG token             = 248046 '<|im_end|>'
+0.00.726.447 I print_info: EOG token             = 248063 '<|fim_pad|>'
+0.00.726.448 I print_info: EOG token             = 248064 '<|repo_name|>'
+0.00.726.448 I print_info: EOG token             = 248065 '<|file_sep|>'
+0.00.726.449 I print_info: max token length      = 256
+0.00.726.454 I load_tensors: loading model tensors, this can take a while... (load_mode = none)
+0.00.729.548 D tensor per_layer_token_embd.weight (10986 MiB iq4_nl) buffer type overridden to CPU
+0.00.732.599 D tensor blk.0.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.732.652 D tensor blk.0.ffn_gate_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.732.694 D tensor blk.0.ffn_up_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.737.905 D tensor blk.1.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.737.957 D tensor blk.1.ffn_gate_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.738.007 D tensor blk.1.ffn_up_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.741.983 D tensor blk.2.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.742.042 D tensor blk.2.ffn_gate_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.742.096 D tensor blk.2.ffn_up_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.746.746 D tensor blk.3.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.746.809 D tensor blk.3.ffn_gate_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.746.867 D tensor blk.3.ffn_up_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.750.834 D tensor blk.4.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.750.902 D tensor blk.4.ffn_gate_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.750.962 D tensor blk.4.ffn_up_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.754.919 D tensor blk.5.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.754.990 D tensor blk.5.ffn_gate_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.755.055 D tensor blk.5.ffn_up_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.759.074 D tensor blk.6.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.759.149 D tensor blk.6.ffn_gate_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.759.219 D tensor blk.6.ffn_up_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.763.955 D tensor blk.7.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.764.038 D tensor blk.7.ffn_gate_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.764.116 D tensor blk.7.ffn_up_exps.weight (136 MiB iq4_xs) buffer type overridden to CUDA_Host
+0.00.768.141 D tensor blk.8.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.768.226 D tensor blk.8.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.768.305 D tensor blk.8.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.772.304 D tensor blk.9.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.772.395 D tensor blk.9.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.772.480 D tensor blk.9.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.776.474 D tensor blk.10.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.776.577 D tensor blk.10.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.776.670 D tensor blk.10.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.781.398 D tensor blk.11.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.781.499 D tensor blk.11.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.781.601 D tensor blk.11.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.785.626 D tensor blk.12.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.785.730 D tensor blk.12.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.785.832 D tensor blk.12.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.789.842 D tensor blk.13.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.789.949 D tensor blk.13.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.790.052 D tensor blk.13.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.794.105 D tensor blk.14.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.794.220 D tensor blk.14.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.794.327 D tensor blk.14.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.799.098 D tensor blk.15.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.799.215 D tensor blk.15.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.799.331 D tensor blk.15.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.803.357 D tensor blk.16.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.803.480 D tensor blk.16.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.803.603 D tensor blk.16.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.807.657 D tensor blk.17.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.807.784 D tensor blk.17.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.807.907 D tensor blk.17.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.811.923 D tensor blk.18.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.812.055 D tensor blk.18.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.812.181 D tensor blk.18.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.817.000 D tensor blk.19.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.817.141 D tensor blk.19.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.817.274 D tensor blk.19.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.821.305 D tensor blk.20.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.821.446 D tensor blk.20.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.821.598 D tensor blk.20.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.825.649 D tensor blk.21.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.825.795 D tensor blk.21.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.825.935 D tensor blk.21.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.829.982 D tensor blk.22.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.830.131 D tensor blk.22.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.830.278 D tensor blk.22.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.835.031 D tensor blk.23.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.835.185 D tensor blk.23.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.835.334 D tensor blk.23.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.839.391 D tensor blk.24.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.839.550 D tensor blk.24.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.839.711 D tensor blk.24.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.843.766 D tensor blk.25.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.843.931 D tensor blk.25.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.844.090 D tensor blk.25.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.848.167 D tensor blk.26.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.848.338 D tensor blk.26.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.848.506 D tensor blk.26.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.853.291 D tensor blk.27.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.853.467 D tensor blk.27.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.853.642 D tensor blk.27.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.857.723 D tensor blk.28.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.857.903 D tensor blk.28.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.858.076 D tensor blk.28.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.862.153 D tensor blk.29.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.862.338 D tensor blk.29.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.862.514 D tensor blk.29.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.866.675 D tensor blk.30.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.866.869 D tensor blk.30.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.867.054 D tensor blk.30.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.871.859 D tensor blk.31.ffn_down_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.872.051 D tensor blk.31.ffn_gate_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.872.238 D tensor blk.31.ffn_up_exps.weight (144 MiB q4_K) buffer type overridden to CUDA_Host
+0.00.876.399 D tensor blk.32.ffn_down_exps.weight (210 MiB q6_K) buffer type overridden to CUDA_Host
+0.00.876.605 D tensor blk.32.ffn_gate_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.876.813 D tensor blk.32.ffn_up_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.880.930 D tensor blk.33.ffn_down_exps.weight (210 MiB q6_K) buffer type overridden to CUDA_Host
+0.00.881.135 D tensor blk.33.ffn_gate_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.881.333 D tensor blk.33.ffn_up_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.885.477 D tensor blk.34.ffn_down_exps.weight (210 MiB q6_K) buffer type overridden to CUDA_Host
+0.00.885.692 D tensor blk.34.ffn_gate_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.885.896 D tensor blk.34.ffn_up_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.890.732 D tensor blk.35.ffn_down_exps.weight (210 MiB q6_K) buffer type overridden to CUDA_Host
+0.00.890.949 D tensor blk.35.ffn_gate_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.891.157 D tensor blk.35.ffn_up_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.895.361 D tensor blk.36.ffn_down_exps.weight (210 MiB q6_K) buffer type overridden to CUDA_Host
+0.00.895.584 D tensor blk.36.ffn_gate_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.895.796 D tensor blk.36.ffn_up_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.899.923 D tensor blk.37.ffn_down_exps.weight (210 MiB q6_K) buffer type overridden to CUDA_Host
+0.00.900.144 D tensor blk.37.ffn_gate_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.900.365 D tensor blk.37.ffn_up_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.904.496 D tensor blk.38.ffn_down_exps.weight (210 MiB q6_K) buffer type overridden to CUDA_Host
+0.00.904.733 D tensor blk.38.ffn_gate_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.904.954 D tensor blk.38.ffn_up_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.909.853 D tensor blk.39.ffn_down_exps.weight (210 MiB q6_K) buffer type overridden to CUDA_Host
+0.00.910.087 D tensor blk.39.ffn_gate_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.910.316 D tensor blk.39.ffn_up_exps.weight (176 MiB q5_K) buffer type overridden to CUDA_Host
+0.00.911.278 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.911.285 W model has unused tensor blk.40.hc_attn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.911.316 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.911.403 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.911.409 W model has unused tensor blk.40.hc_ffn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.911.440 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.911.567 W model has unused tensor blk.40.attn_q.weight (size = 11534336 bytes) -- ignoring
+0.00.911.596 W model has unused tensor blk.40.attn_k.weight (size = 720896 bytes) -- ignoring
+0.00.911.626 W model has unused tensor blk.40.attn_v.weight (size = 720896 bytes) -- ignoring
+0.00.911.669 W model has unused tensor blk.40.attn_output.weight (size = 5767168 bytes) -- ignoring
+0.00.911.699 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.911.705 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.911.711 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.911.741 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.911.772 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.911.781 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.911.788 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.911.825 W model has unused tensor blk.40.ffn_down_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.911.894 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.911.928 W model has unused tensor blk.40.ffn_up_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.911.966 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.911.996 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.912.025 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.912.055 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.912.084 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 5767168 bytes) -- ignoring
+0.00.912.115 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.912.122 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.912.129 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.912.136 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 1441792 bytes) -- ignoring
+0.00.912.168 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 1441792 bytes) -- ignoring
+0.16.952.185 I load_tensors: offloading output layer to GPU
+0.16.952.195 I load_tensors: offloading 40 repeating layers to GPU
+0.16.952.195 I load_tensors: offloaded 42/42 layers to GPU
+0.16.952.208 I load_tensors:          CPU model buffer size = 10986.57 MiB
+0.16.952.210 I load_tensors:        CUDA0 model buffer size =  2441.78 MiB
+0.16.952.212 I load_tensors:    CUDA_Host model buffer size = 19549.44 MiB
+0.29.580.775 I cmn  common_init_: added <|endoftext|> logit bias = -inf
+0.29.580.796 I cmn  common_init_: added <|im_end|> logit bias = -inf
+0.29.580.797 I cmn  common_init_: added <|fim_pad|> logit bias = -inf
+0.29.580.798 I cmn  common_init_: added <|repo_name|> logit bias = -inf
+0.29.580.799 I cmn  common_init_: added <|file_sep|> logit bias = -inf
+0.29.580.929 I llama_context: constructing llama_context
+0.29.580.937 I llama_context: n_seq_max             = 1
+0.29.580.938 I llama_context: n_ctx                 = 8192
+0.29.580.938 I llama_context: n_ctx_seq             = 8192
+0.29.580.938 I llama_context: n_batch               = 2048
+0.29.580.939 I llama_context: n_ubatch              = 512
+0.29.580.939 I llama_context: causal_attn           = 1
+0.29.580.941 I llama_context: flash_attn            = enabled
+0.29.580.942 I llama_context: kv_unified            = false
+0.29.580.945 I llama_context: freq_base             = 10000000.0
+0.29.580.946 I llama_context: freq_scale            = 1
+0.29.580.947 I llama_context: n_rs_seq              = 0
+0.29.580.947 I llama_context: rs_replay             = false
+0.29.580.947 I llama_context: n_outputs_max         = 1
+0.29.580.948 I llama_context: n_outputs_max_per_seq = 1
+0.29.580.948 I llama_context: n_ctx_seq (8192) < n_ctx_train (1048576) -- the full capacity of the model will not be utilized
+0.29.583.237 I llama_context:  CUDA_Host  output buffer size =     0.95 MiB
+0.29.583.730 I llama_kv_cache:      CUDA0 KV buffer size =   160.00 MiB
+0.29.583.739 I llama_kv_cache: size =  160.00 MiB (  8192 cells,  10 layers,  1/1 seqs), K (f16):   80.00 MiB, V (f16):   80.00 MiB
+0.29.583.741 I llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 256
+0.29.583.741 I llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 256
+0.29.583.999 I llama_memory_recurrent:      CUDA0 RS buffer size =    63.09 MiB
+0.29.584.012 I llama_memory_recurrent: size =   63.09 MiB (     1 cells,  40 layers,  1 seqs  0 rs_seq), R (f32):    2.81 MiB, S (f32):   60.00 MiB, P (f32):    0.28 MiB
+0.29.584.024 I operator(): creating indexer KV cache, size = 8192 cells
+0.29.584.272 I llama_kv_cache:      CUDA0 KV buffer size =    40.00 MiB
+0.29.584.275 I llama_kv_cache: size =   40.00 MiB (  8192 cells,  10 layers,  1/1 seqs), K (f16):   40.00 MiB, V (f16):    0.00 MiB
+0.29.584.276 I llama_kv_cache: n_rot_k = 0, n_embd_head_k_all = 256
+0.29.584.277 I llama_kv_cache: n_rot_v = 0, n_embd_head_k_all = 0
+0.29.591.924 I impl:      CUDA0 MoE cache size =  7676.95 MiB for 19216.00 MiB of host experts, 0% of the misses on the CPU
+0.29.591.928 I impl:  8 layers, q5_K:   817 slots (39.9%, 12.8 tokens worth)
+0.29.591.930 I impl: 24 layers, q5_K:  2454 slots (39.9%, 12.8 tokens worth)
+0.29.591.931 I impl:  8 layers, q6_K:   817 slots (39.9%, 12.8 tokens worth)
+0.29.591.933 I sched_reserve: reserving ...
+0.29.594.644 I resolve_fused_ops: resolving fused DeepSeek V4 HC support:
+0.29.600.316 I resolve_fused_ops: fused DeepSeek V4 HC pre enabled
+0.29.603.404 I resolve_fused_ops: fused DeepSeek V4 HC comb enabled
+0.29.606.306 I resolve_fused_ops: fused DeepSeek V4 HC post enabled
+0.29.606.309 I resolve_fused_ops: resolving fused top-k mask support:
+0.29.609.270 I resolve_fused_ops: fused top-k mask enabled
+0.29.642.010 I sched_reserve:      CUDA0 compute buffer size =   284.74 MiB
+0.29.642.013 I sched_reserve:  CUDA_Host compute buffer size =    22.25 MiB
+0.29.642.018 I sched_reserve: graph (pp bs=512, tg bs=1): nodes = 5396 / 5630, splits = 120 / 42, input objects = 6 / 6, input tensors = 18 / 18
+0.29.642.022 I sched_reserve: reserve took 50.08 ms, sched copies = 1
+0.29.642.729 I cmn          init: llama threadpool init, n_threads = 12
+0.29.812.401 I cmn  common_conte: the context does not support partial sequence removal
+0.29.813.312 I srv    load_model: speculative decoding will use checkpoints
+0.29.813.316 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 8192, kv_unified = 'false'
+0.29.813.330 I spec common_specu: no implementations specified for speculative decoding
+0.29.813.333 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 8192
+0.29.813.361 I srv    load_model: prompt cache is disabled - use `--cache-ram N` to enable it
+0.29.813.366 I srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+0.29.813.367 I srv    load_model: context checkpoints enabled, max = 32, min spacing = 8192
+0.29.813.389 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+0.29.819.701 I srv          init: init: chat template, example_format: '<|im_start|>system
+Reasoning effort is set to high.<|im_end|>
+<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+<think></think>Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+<think>'
+0.29.820.243 I srv          init: init: chat template, thinking = 1
+0.29.820.270 I srv          init: preserve_reasoning kwarg: true
+0.29.820.270 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.29.820.324 I srv  server_run_i: model loaded
+0.29.822.276 I srv  server_on_li: listening on http://127.0.0.1:8090
+0.29.822.408 I srv  update_slots: all slots are idle
+0.30.164.779 I srv    operator(): operator(): cleaning up before exit...
+0.30.168.206 I common_memory_breakdown_print: | memory breakdown [MiB] | total   free     self   model   context   compute    unaccounted |
+0.30.168.210 I common_memory_breakdown_print: |   - CUDA0 (RTX 5090)   | 32109 =  505 + (10666 =  2441 +    7940 +     284) +       20936 |
+0.30.168.211 I common_memory_breakdown_print: |   - Host               |                 30558 = 30536 +       0 +      22                |
+0.30.168.670 D ~llama_context:      CUDA0 compute buffer size is 284.7385 MiB, matches expectation of 284.7385 MiB
+0.30.168.674 D ~llama_context:  CUDA_Host compute buffer size is  22.2454 MiB, matches expectation of  22.2454 MiB
+0.30.178.075 I llama_moe_cache: ubatch <= 8: hits = 0, misses = 495 (0 on the CPU), hit rate = 0.00%, uploaded = 925.20 MiB

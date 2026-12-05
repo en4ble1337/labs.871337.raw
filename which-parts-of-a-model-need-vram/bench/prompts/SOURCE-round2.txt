@@ -1,0 +1,35 @@
+Round 2 prompt files (experiments D and F) and task data (experiment Q). Built by bench/prep_round2.sh;
+token counts are exact with the Qwen4-35B-A3B tokenizer (bench/make_prompts.py). Do not regenerate between runs.
+
+F (4096 tokens each, one per kind of text):
+  f_docs.txt = p4096.txt (llama.cpp docs/build.md, see SOURCE.txt)
+  f_code.txt = start of llama.cpp gguf-py/gguf/gguf_writer.py (Python)
+  f_math.txt = start of the GSM8K test set, as "Question: ... Answer: ..." text
+  f_de.txt   = Franz Kafka, "Die Verwandlung", Project Gutenberg eBook #22367, Gutenberg header/footer removed
+  f_zh.txt   = Cao Xueqin, 紅樓夢 (Dream of the Red Chamber), Project Gutenberg eBook #24264, header/footer removed
+
+D (llama.cpp docs/**/*.md sorted, then tools/*/README.md sorted, cut to length):
+  d_32000.txt, d_64000.txt, d_128000.txt
+
+Q (not stored here; bench/run_Q.sh and qeval.py fetch/prepare them):
+  GSM8K test set, https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl
+    (1319 problems). MIT License, Copyright (c) 2021 OpenAI.
+  MMLU, https://people.eecs.berkeley.edu/~hendrycks/data.tar, data/test/*_test.csv (14042 questions);
+    2000-question sample: qeval.py prep-mmlu ... 2000 42. MIT License, Copyright (c) 2020 Dan Hendrycks.
+  results/raw/Q/*.jsonl keep each question's id, gold answer, the model's output and the score, not the question text.
+
+Licenses:
+  llama.cpp: MIT License, Copyright (c) 2023-2026 The ggml authors (commit fb8774a79f7138415cb6d48d5fc85c632bfcdc0f).
+  GSM8K: MIT License (above).
+  Kafka (d. 1924) and Cao Xueqin (d. 1763): public domain. Taken from Project Gutenberg; the Gutenberg license
+  header and footer were removed, as the Project Gutenberg license allows for public-domain texts.
+
+sha256:
+c49daef66dfaa534299452d8ddd1d03999c16dac491576b38472b6dc7d285ebe  f_code.txt
+c84b782fae11faffd0da1e667f9e3ec54737950a4681a5cc1206246059db04c1  f_de.txt
+0115367d79d386f64c1c51d1ef70b8f45eabc1080237d6786f11e6f167fadb29  f_docs.txt
+ae22bcff100af50aacbb60fa5c5798f68293aa27c475d61a6c9656652d3c3bba  f_math.txt
+009e12dda82983ef7bfa0cdefe07c06e6a998ea0cdd1a8693b91fba91ea91f49  f_zh.txt
+8649758658ecaf8ce13b240fa88aee5f5eb2cc69d9fd4d73ccc49f19b735fa77  d_128000.txt
+2235cfc9c479a163c1216f627c17466d025b7fc7a75dd001c6078fe0559de6a0  d_32000.txt
+492906d7ba9389650edd891900e615dcebffc2651bbedf5d92d3aec5758ff3ec  d_64000.txt

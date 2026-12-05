@@ -1,0 +1,76 @@
+0.00.066.604 I srv  llama_server: initializing ...
+0.00.066.627 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.069.736 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.072.742 I srv    load_model: loading model '/models/qwen4-35b-a3b/UD-Q8_K_XL/Qwen4-35B-A3B-UD-Q8_K_XL-00001-of-00002.gguf'
+0.00.773.529 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.773.543 W model has unused tensor blk.40.hc_attn_up.weight (size = 4194304 bytes) -- ignoring
+0.00.773.573 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 4259840 bytes) -- ignoring
+0.00.773.653 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.773.660 W model has unused tensor blk.40.hc_ffn_up.weight (size = 4194304 bytes) -- ignoring
+0.00.773.693 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 4259840 bytes) -- ignoring
+0.00.773.806 W model has unused tensor blk.40.attn_q.weight (size = 33554432 bytes) -- ignoring
+0.00.773.838 W model has unused tensor blk.40.attn_k.weight (size = 2097152 bytes) -- ignoring
+0.00.773.868 W model has unused tensor blk.40.attn_v.weight (size = 2097152 bytes) -- ignoring
+0.00.773.911 W model has unused tensor blk.40.attn_output.weight (size = 16777216 bytes) -- ignoring
+0.00.773.942 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.773.950 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.773.957 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.773.985 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.774.014 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.774.022 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.774.028 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.774.060 W model has unused tensor blk.40.ffn_down_exps.weight (size = 536870912 bytes) -- ignoring
+0.00.774.120 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 536870912 bytes) -- ignoring
+0.00.774.150 W model has unused tensor blk.40.ffn_up_exps.weight (size = 536870912 bytes) -- ignoring
+0.00.774.183 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.774.213 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 2097152 bytes) -- ignoring
+0.00.774.243 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 2097152 bytes) -- ignoring
+0.00.774.279 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 2097152 bytes) -- ignoring
+0.00.774.306 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 16777216 bytes) -- ignoring
+0.00.774.333 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.774.339 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.774.346 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.774.352 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 4194304 bytes) -- ignoring
+0.00.774.380 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 4194304 bytes) -- ignoring
+1.19.918.897 I cmn          init: llama threadpool init, n_threads = 12
+1.20.173.696 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 8192, kv_unified = 'false'
+1.20.173.783 W srv          init: --cache-idle-slots requires --cache-ram, disabling
+1.20.180.030 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+1.20.180.103 I srv  server_run_i: model loaded
+1.20.182.531 I srv  server_on_li: listening on http://127.0.0.1:8090
+1.22.709.836 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+1.22.709.965 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+1.26.513.454 I slot print_timing: id  0 | task 0 | n_gen =    229, tg =  73.31 t/s, tg_3s =  73.63 t/s
+1.29.717.261 I slot print_timing: id  0 | task 0 | n_gen =    245, tg =  38.64 t/s, tg_3s =   4.99 t/s
+1.30.038.888 I slot print_timing: id  0 | task 0 | prompt eval time =     693.12 ms /   512 tokens (    1.35 ms per token,   738.69 tokens per second)
+1.30.039.101 I slot print_timing: id  0 | task 0 |        eval time =    6635.73 ms /   256 tokens (   26.02 ms per token,    38.43 tokens per second)
+1.30.039.125 I slot print_timing: id  0 | task 0 |       total time =    7328.85 ms /   768 tokens
+1.30.039.156 I slot print_timing: id  0 | task 0 |    graphs reused =        254
+1.30.039.179 I slot print_timing: id  0 | task 0 |   graph reallocs =          1    /     0        (same size) / (changed size)
+1.30.039.270 I slot      release: id  0 | task 0 | stop processing: n_tokens = 767, truncated = 0
+1.31.092.196 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.668
+1.31.092.302 I slot launch_slot_: id  0 | task 258 | processing task, is_child = 0
+/opt/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:117: CUDA error
+1.31.259.334 E CUDA error: out of memory
+1.31.259.341 E   current device: 0, in function ggml_cuda_graph_launch_chunk at /opt/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:3272
+1.31.259.342 E   cudaGraphInstantiate(&graph->instances[idx].handle, cuda_graph, nullptr, nullptr, 0)
+/opt/llama.cpp/build/bin/libggml-base.so.1(+0x173cb)[0x75fee89423cb]
+/opt/llama.cpp/build/bin/libggml-base.so.1(+0x1784f)[0x75fee894284f]
+/opt/llama.cpp/build/bin/libggml-base.so.1(ggml_abort+0x152)[0x75fee8942a22]
+/opt/llama.cpp/build/bin/libggml-cuda.so.1(+0x312a26)[0x75fee1f12a26]
+/opt/llama.cpp/build/bin/libggml-cuda.so.1(+0x322d7a)[0x75fee1f22d7a]
+/opt/llama.cpp/build/bin/libggml-cuda.so.1(+0x326c68)[0x75fee1f26c68]
+/opt/llama.cpp/build/bin/libggml-base.so.1(ggml_backend_sched_graph_compute_async+0x7e4)[0x75fee8966cb4]
+/opt/llama.cpp/build/bin/libllama.so.1(_ZN13llama_context13graph_computeEP11ggml_cgraphb+0x10b)[0x75fee74942eb]
+/opt/llama.cpp/build/bin/libllama.so.1(_ZN13llama_context14process_ubatchERK12llama_ubatch14llm_graph_typeP22llama_memory_context_iR11ggml_status+0x11c)[0x75fee749689c]
+/opt/llama.cpp/build/bin/libllama.so.1(_ZN13llama_context6decodeERK15llama_batch_ext+0x93c)[0x75fee74a19ec]
+/opt/llama.cpp/build/bin/libllama-server-impl.so(_ZNSt17_Function_handlerIFvvEZN19server_context_impl6decodeERiiEUlvE_E9_M_invokeERKSt9_Any_data+0x4c)[0x75fee8beb61c]
+/opt/llama.cpp/build/bin/libllama-server-impl.so(_ZN12server_queue14yield_to_queueEOSt8functionIFvvEE+0xab)[0x75fee8b8ee6b]
+/opt/llama.cpp/build/bin/libllama-server-impl.so(_ZN19server_context_impl6decodeERii+0x1b8)[0x75fee8c02848]
+/opt/llama.cpp/build/bin/libllama-server-impl.so(_ZN19server_context_impl12update_slotsEv+0x4be)[0x75fee8c06c8e]
+/opt/llama.cpp/build/bin/libllama-server-impl.so(_ZN12server_queue10start_loopEl+0x128)[0x75fee8b8f8f8]
+/opt/llama.cpp/build/bin/libllama-server-impl.so(+0x119cae)[0x75fee8b19cae]
+/opt/llama.cpp/build/bin/libllama-server-impl.so(_Z12llama_serveriPPc+0x149)[0x75fee8b1a2e9]
+/lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x75fee8229d90]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x75fee8229e40]
+/opt/llama.cpp/build/bin/llama-server(+0x22f5)[0x55edc29f52f5]

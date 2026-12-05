@@ -1,0 +1,12 @@
+[03:19:34] == C6t-C6t-n20-t11: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU --n-cpu-moe 20 -t 11
+[03:19:35] GPU before start: free 32110.0 MiB, used 0.0 MiB, apps []
+[03:19:56] ready in 19.6s; VRAM 13617.0 MiB
+[03:20:00] warmup p512: 512 prompt tok, decode 85.2 tok/s
+[03:20:06] p512 run0: pt=512 ttft=0.4072s prefill=1263.77 decode=89.57 vram=13721.0 rss=22046560 majflt=0 disk=0.0MB J/tok=1.94 res={}
+[03:20:11] p512 run1: pt=512 ttft=0.3992s prefill=1289.25 decode=88.75 vram=13721.0 rss=22046708 majflt=0 disk=0.0MB J/tok=1.855 res={}
+[03:20:17] p512 run2: pt=512 ttft=0.402s prefill=1279.8 decode=84.91 vram=13721.0 rss=22046832 majflt=0 disk=0.13MB J/tok=1.998 res={}
+[03:20:23] warmup p4096: 4096 prompt tok, decode 86.3 tok/s
+[03:20:31] p4096 run0: pt=4096 ttft=2.6029s prefill=1576.86 decode=83.65 vram=13721.0 rss=22122368 majflt=0 disk=0.0MB J/tok=3.365 res={}
+[03:20:39] p4096 run1: pt=4096 ttft=2.5617s prefill=1602.47 decode=86.27 vram=13721.0 rss=22123064 majflt=0 disk=0.0MB J/tok=3.354 res={}
+[03:20:46] p4096 run2: pt=4096 ttft=2.5625s prefill=1602.08 decode=87.23 vram=13721.0 rss=22123760 majflt=0 disk=0.0MB J/tok=3.406 res={}
+[03:20:52] == C6t-C6t-n20-t11 done

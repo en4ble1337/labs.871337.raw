@@ -1,0 +1,71 @@
+== Q5-Q8_0 2026-12-05T02:41:27Z
+   exit=0 2026-12-05T02:42:52Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.035702 ±   0.000607
+99.0%   KLD:   0.390750
+Same top p: 92.584 ± 0.164 %
+	Maximum resident set size (kbytes): 22896428
+== Q6-Q8_0 2026-12-05T02:42:52Z
+   exit=0 2026-12-05T02:44:06Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.032819 ±   0.000587
+99.0%   KLD:   0.350222
+Same top p: 92.725 ± 0.163 %
+	Maximum resident set size (kbytes): 22961724
+== Q8-Q8_0 2026-12-05T02:44:06Z
+   exit=0 2026-12-05T02:46:41Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.019717 ±   0.000354
+99.0%   KLD:   0.218095
+Same top p: 94.388 ± 0.144 %
+	Maximum resident set size (kbytes): 34759884
+== Q6-IQ4_NL 2026-12-05T02:46:41Z
+   exit=0 2026-12-05T02:47:17Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.035613 ±   0.000644
+99.0%   KLD:   0.377205
+Same top p: 92.439 ± 0.166 %
+	Maximum resident set size (kbytes): 12961616
+== IQ1_S-IQ4_NL 2026-12-05T02:47:17Z
+   exit=0 2026-12-05T02:47:54Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.364343 ±   0.003798
+99.0%   KLD:   3.102565
+Same top p: 75.808 ± 0.268 %
+	Maximum resident set size (kbytes): 12840368
+== IQ1_M-IQ4_NL 2026-12-05T02:47:54Z
+   exit=0 2026-12-05T02:48:35Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.287485 ±   0.003148
+99.0%   KLD:   2.540581
+Same top p: 78.314 ± 0.258 %
+	Maximum resident set size (kbytes): 12842224
+== IQ2_XXS-IQ4_NL 2026-12-05T02:48:35Z
+   exit=0 2026-12-05T02:49:09Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.236464 ±   0.002771
+99.0%   KLD:   2.213438
+Same top p: 80.255 ± 0.249 %
+	Maximum resident set size (kbytes): 12887656
+== IQ2_M-IQ4_NL 2026-12-05T02:49:09Z
+   exit=0 2026-12-05T02:49:46Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.135205 ±   0.001812
+99.0%   KLD:   1.365282
+Same top p: 84.898 ± 0.224 %
+	Maximum resident set size (kbytes): 12878108
+== IQ3_XXS-IQ4_NL 2026-12-05T02:49:46Z
+   exit=0 2026-12-05T02:50:24Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.094801 ±   0.001326
+99.0%   KLD:   0.969868
+Same top p: 87.459 ± 0.207 %
+	Maximum resident set size (kbytes): 12865332
+== IQ4_XS-IQ4_NL 2026-12-05T02:50:25Z
+   exit=0 2026-12-05T02:51:10Z
+chunk             PPL               ln(PPL(Q)/PPL(base))          KL Divergence              Δp RMS            Same top p
+Mean    KLD:   0.067061 ±   0.001143
+99.0%   KLD:   0.741142
+Same top p: 89.973 ± 0.188 %
+	Maximum resident set size (kbytes): 12923332
+quality CE done 2026-12-05T02:51:10Z

@@ -1,0 +1,13 @@
+Prompt files for vrambench (fixed, checked in; do not regenerate between runs).
+
+p512.txt  = first 512 tokens of llama.cpp docs/speculative.md
+p4096.txt = first 4096 tokens of llama.cpp docs/build.md
+Source: https://github.com/ggml-org/llama.cpp at commit fb8774a79f7138415cb6d48d5fc85c632bfcdc0f
+(files last changed in 94f17f659ff3c438889a276cb85ea4a7cc5e646f). MIT License,
+Copyright (c) 2023-2026 The ggml authors.
+
+Token counts were made exact with the Qwen4-35B-A3B tokenizer (llama-server
+/tokenize + /detokenize, bench/make_prompts.py). The server reports
+prompt_n = 512 and 4096 for them.
+c8ee8ab843c30554dcc34d05cb49a49f04429b03635599d157119476579feb84  p512.txt
+0115367d79d386f64c1c51d1ef70b8f45eabc1080237d6786f11e6f167fadb29  p4096.txt

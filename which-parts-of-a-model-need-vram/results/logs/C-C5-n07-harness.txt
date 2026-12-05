@@ -1,0 +1,7 @@
+[02:26:06] == C-C5-n07: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q8_K_XL/Qwen4-35B-A3B-UD-Q8_K_XL-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-Q8_0.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU --n-cpu-moe 7
+[02:26:07] GPU before start: free 32110.0 MiB, used 0.0 MiB, apps []
+[02:27:28] probe ok=True (68.6); 22 override lines; totals {'model:CUDA0': 30776.0, 'model:CUDA_Host': 26979.73, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 358.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+[02:28:51] ready in 80.6s; VRAM 32019.0 MiB
+[02:28:58] warmup p512: 512 prompt tok, decode 38.4 tok/s
+[02:29:01] !! run error: TypeError("'NoneType' object is not subscriptable")
+[02:29:12] == C-C5-n07 done

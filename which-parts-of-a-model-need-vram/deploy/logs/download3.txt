@@ -1,0 +1,27 @@
+=== 2026-12-04T23:19:21+00:00 download2.sh finished
+=== 2026-12-04T23:19:21+00:00 start UD-IQ1_S/*-00001-of-00002.gguf (free=183490453504)
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:20:55+00:00 done UD-IQ1_S/*-00001-of-00002.gguf
+=== 2026-12-04T23:20:55+00:00 start UD-IQ2_XXS/*-00001-of-00002.gguf (free=173767028736)
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:22:42+00:00 done UD-IQ2_XXS/*-00001-of-00002.gguf
+=== 2026-12-04T23:22:42+00:00 start UD-IQ2_M/*-00001-of-00002.gguf (free=162048073728)
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:24:56+00:00 done UD-IQ2_M/*-00001-of-00002.gguf
+=== 2026-12-04T23:24:56+00:00 start UD-IQ3_XXS/*-00001-of-00002.gguf (free=146829299712)
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:27:41+00:00 done UD-IQ3_XXS/*-00001-of-00002.gguf
+=== 2026-12-04T23:27:41+00:00 start UD-IQ4_XS/*-00001-of-00002.gguf (free=129449603072)
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:30:51+00:00 done UD-IQ4_XS/*-00001-of-00002.gguf
+=== 2026-12-04T23:30:51+00:00 start UD-Q4_K_XL/*-00001-of-00002.gguf (free=108993445888)
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:34:33+00:00 done UD-Q4_K_XL/*-00001-of-00002.gguf
+=== 2026-12-04T23:34:33+00:00 start UD-IQ1_M/*-00001-of-00002.gguf (free=84316913664)
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:36:24+00:00 done UD-IQ1_M/*-00001-of-00002.gguf
+=== 2026-12-04T23:36:24+00:00 start UD-Q5_K_XL/*-00001-of-00002.gguf (free=73494720512)
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:40:29+00:00 done UD-Q5_K_XL/*-00001-of-00002.gguf
+=== 2026-12-04T23:40:29+00:00 SKIP UD-Q6_K_XL/*-00001-of-00002.gguf (free=44986904576 need=30450999392, would drop below 40 GB)
+=== 2026-12-04T23:40:29+00:00 ALL DONE

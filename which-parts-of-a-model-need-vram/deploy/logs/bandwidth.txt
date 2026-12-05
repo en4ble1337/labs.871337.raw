@@ -1,0 +1,400 @@
+--- idle check 2026-12-04T23:50:26+00:00
+ 23:50:26 up 44 days, 10:23,  1 user,  load average: 1.28, 3.72, 8.40
+memory.used [MiB], utilization.gpu [%], power.draw [W], pstate, pcie.link.gen.current, pcie.link.width.current, pcie.link.gen.max, pcie.link.width.max
+0 MiB, 0 %, 6.91 W, P8, 1, 16, 4, 16
+pid, process_name, used_gpu_memory [MiB]
+    PID %CPU COMMAND
+      1  0.0 systemd
+     46  0.0 systemd-journal
+     87  0.0 systemd-network
+     94  0.0 cron
+=== STREAM (OMP_NUM_THREADS=12)
+--- STREAM run 1 2026-12-04T23:50:26+00:00
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 400000000 (elements), Offset = 0 (elements)
+Memory per array = 3051.8 MiB (= 3.0 GiB).
+Total memory required = 9155.3 MiB (= 8.9 GiB).
+Each kernel will be executed 20 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 12
+Number of Threads counted = 12
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 65625 microseconds.
+   (= 65625 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           96928.8     0.068894     0.066028     0.073860
+Scale:          63912.4     0.102908     0.100137     0.107056
+Add:            69668.7     0.142053     0.137795     0.147494
+Triad:          69763.8     0.141783     0.137607     0.146261
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+--- STREAM run 2 2026-12-04T23:50:37+00:00
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 400000000 (elements), Offset = 0 (elements)
+Memory per array = 3051.8 MiB (= 3.0 GiB).
+Total memory required = 9155.3 MiB (= 8.9 GiB).
+Each kernel will be executed 20 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 12
+Number of Threads counted = 12
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 67447 microseconds.
+   (= 67447 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           98028.5     0.068503     0.065287     0.072998
+Scale:          64488.8     0.103013     0.099242     0.110786
+Add:            71144.3     0.142385     0.134937     0.150905
+Triad:          69816.7     0.142571     0.137503     0.149719
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+--- STREAM run 3 2026-12-04T23:50:49+00:00
+-------------------------------------------------------------
+STREAM version $Revision: 5.10 $
+-------------------------------------------------------------
+This system uses 8 bytes per array element.
+-------------------------------------------------------------
+Array size = 400000000 (elements), Offset = 0 (elements)
+Memory per array = 3051.8 MiB (= 3.0 GiB).
+Total memory required = 9155.3 MiB (= 8.9 GiB).
+Each kernel will be executed 20 times.
+ The *best* time for each kernel (excluding the first iteration)
+ will be used to compute the reported bandwidth.
+-------------------------------------------------------------
+Number of Threads requested = 12
+Number of Threads counted = 12
+-------------------------------------------------------------
+Your clock granularity/precision appears to be 1 microseconds.
+Each test below will take on the order of 74033 microseconds.
+   (= 74033 clock ticks)
+Increase the size of the arrays if this shows that
+you are not getting at least 20 clock ticks per test.
+-------------------------------------------------------------
+WARNING -- The above is only a rough guideline.
+For best results, please be sure you know the
+precision of your system timer.
+-------------------------------------------------------------
+Function    Best Rate MB/s  Avg time     Min time     Max time
+Copy:           97684.6     0.068710     0.065517     0.076157
+Scale:          63843.6     0.104092     0.100245     0.118059
+Add:            69836.4     0.142777     0.137464     0.159745
+Triad:          69808.5     0.141718     0.137519     0.150938
+-------------------------------------------------------------
+Solution Validates: avg error less than 1.000000e-13 on all three arrays
+-------------------------------------------------------------
+--- idle check 2026-12-04T23:51:01+00:00
+ 23:51:01 up 44 days, 10:24,  1 user,  load average: 4.85, 4.34, 8.43
+memory.used [MiB], utilization.gpu [%], power.draw [W], pstate, pcie.link.gen.current, pcie.link.width.current, pcie.link.gen.max, pcie.link.width.max
+0 MiB, 0 %, 6.44 W, P8, 1, 16, 4, 16
+pid, process_name, used_gpu_memory [MiB]
+    PID %CPU COMMAND
+      1  0.0 systemd
+     46  0.0 systemd-journal
+     87  0.0 systemd-network
+     94  0.0 cron
+=== nvbandwidth
+--- nvbandwidth run 1 2026-12-04T23:51:01+00:00
+nvbandwidth Version: v1.0.0
+Built from Git version: v1.0.0
+
+CUDA Runtime Version: 12.9 (12090)
+CUDA Driver Version (API): 13.0 (13000)
+Driver Version: 580.82.09
+
+<gpu-host>
+Device 0: NVIDIA GeForce RTX 5090 (00000000:c1:00)
+
+Running host_to_device_memcpy_ce.
+memcpy CE CPU(row) -> GPU(column) bandwidth (GB/s)
+           0
+ 0     28.45
+
+SUM host_to_device_memcpy_ce 28.45
+COEFFICIENT_OF_VARIATION host_to_device_memcpy_ce 0.000030
+
+Running device_to_host_memcpy_ce.
+memcpy CE CPU(row) <- GPU(column) bandwidth (GB/s)
+           0
+ 0     28.58
+
+SUM device_to_host_memcpy_ce 28.58
+COEFFICIENT_OF_VARIATION device_to_host_memcpy_ce 0.001391
+
+Running host_to_device_memcpy_sm.
+memcpy SM CPU(row) -> GPU(column) bandwidth (GB/s)
+           0
+ 0     26.29
+
+SUM host_to_device_memcpy_sm 26.29
+COEFFICIENT_OF_VARIATION host_to_device_memcpy_sm 0.000051
+
+Running device_to_host_memcpy_sm.
+memcpy SM CPU(row) <- GPU(column) bandwidth (GB/s)
+           0
+ 0      2.66
+
+SUM device_to_host_memcpy_sm 2.66
+COEFFICIENT_OF_VARIATION device_to_host_memcpy_sm 0.000121
+
+SUITE_EXECUTION_TIME 21.37 s
+NOTE: The reported results may not reflect the full capabilities of the platform.
+Performance can vary with software drivers, hardware clocks, and system topology.
+
+--- nvbandwidth run 2 2026-12-04T23:51:22+00:00
+nvbandwidth Version: v1.0.0
+Built from Git version: v1.0.0
+
+CUDA Runtime Version: 12.9 (12090)
+CUDA Driver Version (API): 13.0 (13000)
+Driver Version: 580.82.09
+
+<gpu-host>
+Device 0: NVIDIA GeForce RTX 5090 (00000000:c1:00)
+
+Running host_to_device_memcpy_ce.
+memcpy CE CPU(row) -> GPU(column) bandwidth (GB/s)
+           0
+ 0     28.45
+
+SUM host_to_device_memcpy_ce 28.45
+COEFFICIENT_OF_VARIATION host_to_device_memcpy_ce 0.000012
+
+Running device_to_host_memcpy_ce.
+memcpy CE CPU(row) <- GPU(column) bandwidth (GB/s)
+           0
+ 0     28.66
+
+SUM device_to_host_memcpy_ce 28.66
+COEFFICIENT_OF_VARIATION device_to_host_memcpy_ce 0.001216
+
+Running host_to_device_memcpy_sm.
+memcpy SM CPU(row) -> GPU(column) bandwidth (GB/s)
+           0
+ 0     26.29
+
+SUM host_to_device_memcpy_sm 26.29
+COEFFICIENT_OF_VARIATION host_to_device_memcpy_sm 0.000011
+
+Running device_to_host_memcpy_sm.
+memcpy SM CPU(row) <- GPU(column) bandwidth (GB/s)
+           0
+ 0      2.66
+
+SUM device_to_host_memcpy_sm 2.66
+COEFFICIENT_OF_VARIATION device_to_host_memcpy_sm 0.000632
+
+SUITE_EXECUTION_TIME 21.27 s
+NOTE: The reported results may not reflect the full capabilities of the platform.
+Performance can vary with software drivers, hardware clocks, and system topology.
+
+--- nvbandwidth run 3 2026-12-04T23:51:44+00:00
+nvbandwidth Version: v1.0.0
+Built from Git version: v1.0.0
+
+CUDA Runtime Version: 12.9 (12090)
+CUDA Driver Version (API): 13.0 (13000)
+Driver Version: 580.82.09
+
+<gpu-host>
+Device 0: NVIDIA GeForce RTX 5090 (00000000:c1:00)
+
+Running host_to_device_memcpy_ce.
+memcpy CE CPU(row) -> GPU(column) bandwidth (GB/s)
+           0
+ 0     28.45
+
+SUM host_to_device_memcpy_ce 28.45
+COEFFICIENT_OF_VARIATION host_to_device_memcpy_ce 0.000020
+
+Running device_to_host_memcpy_ce.
+memcpy CE CPU(row) <- GPU(column) bandwidth (GB/s)
+           0
+ 0     28.66
+
+SUM device_to_host_memcpy_ce 28.66
+COEFFICIENT_OF_VARIATION device_to_host_memcpy_ce 0.000250
+
+Running host_to_device_memcpy_sm.
+memcpy SM CPU(row) -> GPU(column) bandwidth (GB/s)
+           0
+ 0     26.29
+
+SUM host_to_device_memcpy_sm 26.29
+COEFFICIENT_OF_VARIATION host_to_device_memcpy_sm 0.000006
+
+Running device_to_host_memcpy_sm.
+memcpy SM CPU(row) <- GPU(column) bandwidth (GB/s)
+           0
+ 0      2.66
+
+SUM device_to_host_memcpy_sm 2.66
+COEFFICIENT_OF_VARIATION device_to_host_memcpy_sm 0.014509
+
+SUITE_EXECUTION_TIME 21.15 s
+NOTE: The reported results may not reflect the full capabilities of the platform.
+Performance can vary with software drivers, hardware clocks, and system topology.
+
+--- idle check 2026-12-04T23:52:05+00:00
+ 23:52:05 up 44 days, 10:25,  1 user,  load average: 2.57, 3.77, 7.96
+memory.used [MiB], utilization.gpu [%], power.draw [W], pstate, pcie.link.gen.current, pcie.link.width.current, pcie.link.gen.max, pcie.link.width.max
+0 MiB, 100 %, 131.30 W, P1, 4, 16, 4, 16
+pid, process_name, used_gpu_memory [MiB]
+    PID %CPU COMMAND
+      1  0.0 systemd
+     46  0.0 systemd-journal
+     87  0.0 systemd-network
+     94  0.0 cron
+=== fio
+Filesystem                           1B-blocks         Used   Available Use% Mounted on
+/dev/mapper/hdd1-vm--<id>--disk--0 528105160704 456257904640 44986933248  92% /
+seqread_1m: (g=0): rw=read, bs=(R) 1024KiB-1024KiB, (W) 1024KiB-1024KiB, (T) 1024KiB-1024KiB, ioengine=libaio, iodepth=16
+fio-3.28
+Starting 1 process
+seqread_1m: Laying out IO file (1 file / 4096MiB)
+
+seqread_1m: (groupid=0, jobs=1): err= 0: pid=905645: Fri Dec  4 23:52:39 2026
+  read: IOPS=3847, BW=3848MiB/s (4035MB/s)(113GiB/30014msec)
+    slat (usec): min=189, max=915, avg=198.02, stdev=11.29
+    clat (usec): min=1634, max=101871, avg=3958.37, stdev=3212.67
+     lat (usec): min=1832, max=102066, avg=4156.52, stdev=3213.73
+    clat percentiles (usec):
+     |  1.00th=[ 2933],  5.00th=[ 2966], 10.00th=[ 2966], 20.00th=[ 2966],
+     | 30.00th=[ 2966], 40.00th=[ 2966], 50.00th=[ 2966], 60.00th=[ 2999],
+     | 70.00th=[ 2999], 80.00th=[ 3032], 90.00th=[ 7439], 95.00th=[11863],
+     | 99.00th=[14615], 99.50th=[15270], 99.90th=[20317], 99.95th=[47973],
+     | 99.99th=[90702]
+   bw (  MiB/s): min= 1088, max= 5058, per=100.00%, avg=3893.22, stdev=1636.12, samples=59
+   iops        : min= 1088, max= 5058, avg=3893.22, stdev=1636.12, samples=59
+  lat (msec)   : 2=0.01%, 4=88.07%, 10=4.11%, 20=7.71%, 50=0.06%
+  lat (msec)   : 100=0.04%, 250=0.01%
+  cpu          : usr=0.41%, sys=76.44%, ctx=8033, majf=1, minf=4109
+  IO depths    : 1=0.1%, 2=0.1%, 4=0.1%, 8=0.1%, 16=100.0%, 32=0.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.1%, 32=0.0%, 64=0.0%, >=64=0.0%
+     issued rwts: total=115490,0,0,0 short=0,0,0,0 dropped=0,0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=16
+
+Run status group 0 (all jobs):
+   READ: bw=3848MiB/s (4035MB/s), 3848MiB/s-3848MiB/s (4035MB/s-4035MB/s), io=113GiB (121GB), run=30014-30014msec
+
+Disk stats (read/write):
+    dm-11: ios=1842876/106, merge=0/0, ticks=2502144/48, in_queue=2502192, util=99.74%, aggrios=1847847/588, aggrmerge=0/0, aggrticks=2544019/401, aggrin_queue=2544420, aggrutil=99.55%
+    dm-2: ios=1847847/588, merge=0/0, ticks=2544019/401, in_queue=2544420, util=99.55%, aggrios=923924/294, aggrmerge=0/0, aggrticks=1271141/200, aggrin_queue=1271341, aggrutil=99.55%
+    dm-1: ios=1847847/588, merge=0/0, ticks=2542275/400, in_queue=2542675, util=99.55%, aggrios=925160/304, aggrmerge=922748/284, aggrticks=1332946/490, aggrin_queue=1333552, aggrutil=99.55%
+  nvme0n1: ios=925160/304, merge=922748/284, ticks=1332946/490, in_queue=1333552, util=99.55%
+  dm-0: ios=1/0, merge=0/0, ticks=8/0, in_queue=8, util=0.03%
+randread_4k_qd32x4: (g=0): rw=randread, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=32
+...
+fio-3.28
+Starting 4 processes
+
+randread_4k_qd32x4: (groupid=0, jobs=4): err= 0: pid=905687: Fri Dec  4 23:53:09 2026
+  read: IOPS=205k, BW=800MiB/s (838MB/s)(23.4GiB/30001msec)
+    slat (usec): min=3, max=1076, avg=16.35, stdev= 4.26
+    clat (usec): min=13, max=20092, avg=608.33, stdev=374.59
+     lat (usec): min=27, max=20122, avg=624.77, stdev=374.83
+    clat percentiles (usec):
+     |  1.00th=[   91],  5.00th=[  437], 10.00th=[  449], 20.00th=[  469],
+     | 30.00th=[  502], 40.00th=[  515], 50.00th=[  570], 60.00th=[  594],
+     | 70.00th=[  611], 80.00th=[  627], 90.00th=[  676], 95.00th=[  734],
+     | 99.00th=[ 2343], 99.50th=[ 2540], 99.90th=[ 3458], 99.95th=[ 5342],
+     | 99.99th=[ 9503]
+   bw (  KiB/s): min=424810, max=974120, per=99.86%, avg=817586.12, stdev=43452.18, samples=236
+   iops        : min=106202, max=243530, avg=204396.42, stdev=10863.04, samples=236
+  lat (usec)   : 20=0.01%, 50=0.45%, 100=0.67%, 250=1.51%, 500=25.01%
+  lat (usec)   : 750=67.65%, 1000=0.38%
+  lat (msec)   : 2=2.12%, 4=2.12%, 10=0.08%, 20=0.01%, 50=0.01%
+  cpu          : usr=5.59%, sys=86.34%, ctx=51174, majf=0, minf=186
+  IO depths    : 1=0.1%, 2=0.1%, 4=0.1%, 8=0.1%, 16=0.1%, 32=100.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.1%, 64=0.0%, >=64=0.0%
+     issued rwts: total=6140529,0,0,0 short=0,0,0,0 dropped=0,0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=32
+
+Run status group 0 (all jobs):
+   READ: bw=800MiB/s (838MB/s), 800MiB/s-800MiB/s (838MB/s-838MB/s), io=23.4GiB (25.2GB), run=30001-30001msec
+
+Disk stats (read/write):
+    dm-11: ios=6110225/156, merge=0/0, ticks=855294/63, in_queue=855357, util=99.77%, aggrios=6140540/396, aggrmerge=0/0, aggrticks=801774/177, aggrin_queue=801951, aggrutil=99.65%
+    dm-2: ios=6140540/396, merge=0/0, ticks=801774/177, in_queue=801951, util=99.65%, aggrios=3070271/198, aggrmerge=0/0, aggrticks=396959/88, aggrin_queue=397048, aggrutil=99.65%
+    dm-1: ios=6140540/396, merge=0/0, ticks=793919/177, in_queue=794096, util=99.65%, aggrios=6140596/227, aggrmerge=1/169, aggrticks=795235/235, aggrin_queue=795503, aggrutil=99.65%
+  nvme0n1: ios=6140596/227, merge=1/169, ticks=795235/235, in_queue=795503, util=99.65%
+  dm-0: ios=3/0, merge=0/0, ticks=0/0, in_queue=0, util=0.00%
+randread_4k_qd1: (g=0): rw=randread, bs=(R) 4096B-4096B, (W) 4096B-4096B, (T) 4096B-4096B, ioengine=libaio, iodepth=1
+fio-3.28
+Starting 1 process
+
+randread_4k_qd1: (groupid=0, jobs=1): err= 0: pid=905732: Fri Dec  4 23:53:40 2026
+  read: IOPS=19.7k, BW=76.8MiB/s (80.5MB/s)(2304MiB/30001msec)
+    slat (usec): min=9, max=138, avg= 9.87, stdev= 1.15
+    clat (nsec): min=850, max=4137.5k, avg=40452.28, stdev=14040.83
+     lat (usec): min=47, max=4149, avg=50.41, stdev=14.12
+    clat percentiles (usec):
+     |  1.00th=[   40],  5.00th=[   40], 10.00th=[   40], 20.00th=[   40],
+     | 30.00th=[   40], 40.00th=[   41], 50.00th=[   41], 60.00th=[   41],
+     | 70.00th=[   41], 80.00th=[   41], 90.00th=[   41], 95.00th=[   42],
+     | 99.00th=[   44], 99.50th=[   47], 99.90th=[   68], 99.95th=[   90],
+     | 99.99th=[  807]
+   bw (  KiB/s): min=71936, max=79784, per=100.00%, avg=78719.86, stdev=1101.07, samples=59
+   iops        : min=17984, max=19946, avg=19679.97, stdev=275.27, samples=59
+  lat (nsec)   : 1000=0.01%
+  lat (usec)   : 10=0.01%, 20=0.01%, 50=99.64%, 100=0.32%, 250=0.02%
+  lat (usec)   : 500=0.01%, 750=0.01%, 1000=0.01%
+  lat (msec)   : 2=0.01%, 4=0.01%, 10=0.01%
+  cpu          : usr=2.08%, sys=27.89%, ctx=589708, majf=0, minf=13
+  IO depths    : 1=100.0%, 2=0.0%, 4=0.0%, 8=0.0%, 16=0.0%, 32=0.0%, >=64=0.0%
+     submit    : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     complete  : 0=0.0%, 4=100.0%, 8=0.0%, 16=0.0%, 32=0.0%, 64=0.0%, >=64=0.0%
+     issued rwts: total=589702,0,0,0 short=0,0,0,0 dropped=0,0,0,0
+     latency   : target=0, window=0, percentile=100.00%, depth=1
+
+Run status group 0 (all jobs):
+   READ: bw=76.8MiB/s (80.5MB/s), 76.8MiB/s-76.8MiB/s (80.5MB/s-80.5MB/s), io=2304MiB (2415MB), run=30001-30001msec
+
+Disk stats (read/write):
+    dm-11: ios=587234/69, merge=0/0, ticks=25655/24, in_queue=25679, util=85.68%, aggrios=591340/1195, aggrmerge=0/0, aggrticks=23843/509, aggrin_queue=24352, aggrutil=78.64%
+    dm-2: ios=591340/1195, merge=0/0, ticks=23843/509, in_queue=24352, util=78.64%, aggrios=295679/597, aggrmerge=0/0, aggrticks=11694/254, aggrin_queue=11948, aggrutil=77.12%
+    dm-1: ios=591340/1195, merge=0/0, ticks=23385/508, in_queue=23893, util=77.12%, aggrios=590662/794, aggrmerge=750/401, aggrticks=21481/1103, aggrin_queue=22667, aggrutil=77.37%
+  nvme0n1: ios=590662/794, merge=750/401, ticks=21481/1103, in_queue=22667, util=77.37%
+  dm-0: ios=18/0, merge=0/0, ticks=4/0, in_queue=4, util=0.01%
+ls: cannot access '/models/fio-testfile': No such file or directory
+--- idle check 2026-12-04T23:53:40+00:00
+ 23:53:40 up 44 days, 10:26,  1 user,  load average: 2.04, 3.26, 7.36
+memory.used [MiB], utilization.gpu [%], power.draw [W], pstate, pcie.link.gen.current, pcie.link.width.current, pcie.link.gen.max, pcie.link.width.max
+0 MiB, 0 %, 7.01 W, P8, 1, 16, 4, 16
+pid, process_name, used_gpu_memory [MiB]
+    PID %CPU COMMAND
+      1  0.0 systemd
+     46  0.0 systemd-journal
+     87  0.0 systemd-network
+     94  0.0 cron
+BW_DONE

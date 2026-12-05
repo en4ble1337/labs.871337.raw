@@ -1,0 +1,48 @@
+== Q8-IQ4_NL 2026-12-05T00:56:07Z
+   exit=0 2026-12-05T00:58:04Z
+[00:58:04] == Bpass2-B4: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-BF16.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU
+[00:58:04] waited 0.1s for GPU to be free before start
+[00:59:38] ready in 90.0s; VRAM 22721.0 MiB
+[00:59:40] warmup p512: 512 prompt tok, decode 181.9 tok/s
+[00:59:46] p512 run0: pt=512 ttft=0.1708s prefill=3038.38 decode=183.89 vram=22815.0 rss=41423224 majflt=0 disk=0.0MB J/tok=1.671 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 69.9}
+[00:59:52] p512 run1: pt=512 ttft=0.1494s prefill=3487.98 decode=188.2 vram=22815.0 rss=41423456 majflt=0 disk=0.0MB J/tok=1.175 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 69.9}
+[00:59:58] p512 run2: pt=512 ttft=0.1253s prefill=4156.79 decode=192.32 vram=22815.0 rss=41426512 majflt=0 disk=0.0MB J/tok=1.201 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 69.9}
+[01:00:00] warmup p4096: 4096 prompt tok, decode 186.3 tok/s
+[01:00:06] p4096 run0: pt=4096 ttft=0.5478s prefill=7551.22 decode=188.16 vram=22815.0 rss=41499252 majflt=0 disk=0.0MB J/tok=1.675 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 69.9}
+[01:00:13] p4096 run1: pt=4096 ttft=0.5441s prefill=7607.09 decode=188.2 vram=22815.0 rss=41499944 majflt=0 disk=0.0MB J/tok=1.754 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 69.9}
+[01:00:19] p4096 run2: pt=4096 ttft=0.5871s prefill=7059.25 decode=179.74 vram=22815.0 rss=41500640 majflt=0 disk=0.0MB J/tok=1.631 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 69.9}
+[01:00:34] == Bpass2-B4 done
+[01:00:34] == Bpass2-B3: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-Q8_0.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU
+[01:01:27] ready in 50.2s; VRAM 22685.0 MiB
+[01:01:29] warmup p512: 512 prompt tok, decode 180.4 tok/s
+[01:01:34] p512 run0: pt=512 ttft=0.1702s prefill=3048.93 decode=184.41 vram=22779.0 rss=22672980 majflt=0 disk=0.0MB J/tok=1.505 res={'Qwen4-35B-A3B-engram-Q8_0.gguf_file': 100.0}
+[01:01:39] p512 run1: pt=512 ttft=0.12s prefill=4340.34 decode=192.61 vram=22779.0 rss=22673132 majflt=0 disk=0.0MB J/tok=1.6 res={'Qwen4-35B-A3B-engram-Q8_0.gguf_file': 100.0}
+[01:01:44] p512 run2: pt=512 ttft=0.1388s prefill=3747.18 decode=191.89 vram=22779.0 rss=22676132 majflt=0 disk=0.0MB J/tok=1.533 res={'Qwen4-35B-A3B-engram-Q8_0.gguf_file': 100.0}
+[01:01:46] warmup p4096: 4096 prompt tok, decode 186.5 tok/s
+[01:01:52] p4096 run0: pt=4096 ttft=0.5905s prefill=7013.54 decode=173.3 vram=25330.0 rss=22748856 majflt=0 disk=0.0MB J/tok=1.807 res={'Qwen4-35B-A3B-engram-Q8_0.gguf_file': 100.0}
+[01:01:58] p4096 run1: pt=4096 ttft=0.5907s prefill=7017.06 decode=181.47 vram=22779.0 rss=22749552 majflt=0 disk=0.0MB J/tok=2.367 res={'Qwen4-35B-A3B-engram-Q8_0.gguf_file': 100.0}
+[01:02:03] p4096 run2: pt=4096 ttft=0.5466s prefill=7568.32 decode=188.17 vram=22779.0 rss=22750248 majflt=0 disk=0.0MB J/tok=2.188 res={'Qwen4-35B-A3B-engram-Q8_0.gguf_file': 100.0}
+[01:02:11] == Bpass2-B3 done
+[01:02:11] == Bpass2-B2: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-Q5_1.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU
+[01:02:37] ready in 23.6s; VRAM 22673.0 MiB
+[01:02:39] warmup p512: 512 prompt tok, decode 188.2 tok/s
+[01:02:44] p512 run0: pt=512 ttft=0.1452s prefill=3577.22 decode=191.01 vram=22767.0 rss=16422828 majflt=0 disk=0.0MB J/tok=1.263 res={'Qwen4-35B-A3B-engram-Q5_1.gguf_file': 100.0}
+[01:02:48] p512 run1: pt=512 ttft=0.1383s prefill=3762.3 decode=191.34 vram=22767.0 rss=16423036 majflt=0 disk=0.0MB J/tok=1.319 res={'Qwen4-35B-A3B-engram-Q5_1.gguf_file': 100.0}
+[01:02:53] p512 run2: pt=512 ttft=0.1366s prefill=3803.64 decode=191.76 vram=22767.0 rss=16426044 majflt=0 disk=0.0MB J/tok=1.091 res={'Qwen4-35B-A3B-engram-Q5_1.gguf_file': 100.0}
+[01:02:55] warmup p4096: 4096 prompt tok, decode 185.3 tok/s
+[01:03:00] p4096 run0: pt=4096 ttft=0.5466s prefill=7569.23 decode=187.14 vram=22767.0 rss=16498800 majflt=0 disk=0.0MB J/tok=2.329 res={'Qwen4-35B-A3B-engram-Q5_1.gguf_file': 100.0}
+[01:03:05] p4096 run1: pt=4096 ttft=0.5446s prefill=7595.37 decode=186.88 vram=22767.0 rss=16499496 majflt=0 disk=0.0MB J/tok=2.416 res={'Qwen4-35B-A3B-engram-Q5_1.gguf_file': 100.0}
+[01:03:11] p4096 run2: pt=4096 ttft=0.5476s prefill=7551.52 decode=183.16 vram=22767.0 rss=16500192 majflt=0 disk=0.0MB J/tok=1.795 res={'Qwen4-35B-A3B-engram-Q5_1.gguf_file': 100.0}
+[01:03:17] == Bpass2-B2 done
+[01:03:17] == Bpass2-B1: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU
+[01:03:31] ready in 11.6s; VRAM 22645.0 MiB
+[01:03:33] warmup p512: 512 prompt tok, decode 188.6 tok/s
+[01:03:37] p512 run0: pt=512 ttft=0.1557s prefill=3338.57 decode=191.56 vram=22739.0 rss=12672760 majflt=0 disk=0.0MB J/tok=1.413 res={'Qwen4-35B-A3B-engram-IQ4_NL.gguf_file': 100.0}
+[01:03:42] p512 run1: pt=512 ttft=0.1454s prefill=3573.72 decode=191.47 vram=22739.0 rss=12672916 majflt=0 disk=0.0MB J/tok=1.26 res={'Qwen4-35B-A3B-engram-IQ4_NL.gguf_file': 100.0}
+[01:03:46] p512 run2: pt=512 ttft=0.1538s prefill=3371.33 decode=189.01 vram=22739.0 rss=12675920 majflt=0 disk=0.0MB J/tok=1.376 res={'Qwen4-35B-A3B-engram-IQ4_NL.gguf_file': 100.0}
+[01:03:48] warmup p4096: 4096 prompt tok, decode 183.6 tok/s
+[01:03:53] p4096 run0: pt=4096 ttft=0.6184s prefill=6683.08 decode=187.34 vram=22739.0 rss=12748648 majflt=0 disk=0.0MB J/tok=2.173 res={'Qwen4-35B-A3B-engram-IQ4_NL.gguf_file': 100.0}
+[01:03:58] p4096 run1: pt=4096 ttft=0.6175s prefill=6688.29 decode=187.28 vram=22739.0 rss=12749344 majflt=0 disk=0.0MB J/tok=2.153 res={'Qwen4-35B-A3B-engram-IQ4_NL.gguf_file': 100.0}
+[01:04:03] p4096 run2: pt=4096 ttft=0.5643s prefill=7332.42 decode=187.2 vram=22739.0 rss=12750040 majflt=0 disk=0.0MB J/tok=2.123 res={'Qwen4-35B-A3B-engram-IQ4_NL.gguf_file': 100.0}
+[01:04:05] == Bpass2-B1 done
+post done 2026-12-05T01:04:05Z

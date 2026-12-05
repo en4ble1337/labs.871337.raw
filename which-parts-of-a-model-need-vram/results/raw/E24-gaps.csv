@@ -1,0 +1,5 @@
+label,prompt,runs,median_gap_ms_median,median_gap_ms_min,median_gap_ms_max,p90_gap_ms_median,max_gap_ms_max,stalls_per_run,stall_ms_per_run
+Ea-Q4_K_M,p512,3,5.14,5.14,5.15,5.22,16.4,1|1|1,11|11|11
+Ea-Q4_K_M,p4096,3,5.27,5.26,5.27,5.32,16.5,1|1|1,11|11|11
+Ed-n07,p512,3,8.19,8.07,8.27,8.64,217.2,2|1|0,328|26|0
+Ed-n07,p4096,3,8.45,8.39,8.67,8.88,211.4,4|0|1,633|0|88

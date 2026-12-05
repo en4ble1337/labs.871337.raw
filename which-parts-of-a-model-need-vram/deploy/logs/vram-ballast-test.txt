@@ -1,0 +1,22 @@
++ nvidia-smi --query-gpu=memory.used,memory.total --format=csv
+memory.used [MiB], memory.total [MiB]
+0 MiB, 32607 MiB
++ P=888906
++ sleep 5
++ ./vram-ballast 4
+holding 4 GiB (4294967296 bytes); device free 26.86 GiB of 31.36 GiB
++ cat /tmp/ballast.out
++ nvidia-smi --query-gpu=memory.used,memory.total --format=csv
+memory.used [MiB], memory.total [MiB]
+5106 MiB, 32607 MiB
+pid, process_name, used_gpu_memory [MiB]
+888906, ./vram-ballast, 4594 MiB
++ nvidia-smi --query-compute-apps=pid,process_name,used_memory --format=csv
++ kill 888906
++ wait 888906
+exit=0
++ echo exit=0
++ sleep 1
+memory.used [MiB]
+1533 MiB
++ nvidia-smi --query-gpu=memory.used --format=csv

@@ -1,0 +1,34 @@
++ vmtouch
++ head -1
+vmtouch: no files or directories specified
++ dpkg -l vmtouch
++ tail -1
+ii  vmtouch        1.3.1-2      amd64        Portable file system cache diagnostics and control
++ f=/models/vmtouch-test.bin
++ dd if=/dev/urandom of=/models/vmtouch-test.bin bs=1M count=2048 status=none
++ sync
++ vmtouch -v /models/vmtouch-test.bin
++ tail -3
+     Directories: 0
+  Resident Pages: 524288/524288  2G/2G  100%
+         Elapsed: 0.1302 seconds
++ cat /models/vmtouch-test.bin
++ vmtouch /models/vmtouch-test.bin
++ grep Resident
+  Resident Pages: 524288/524288  2G/2G  100%
++ vmtouch -e /models/vmtouch-test.bin
++ tail -2
+   Evicted Pages: 524288 (2G)
+         Elapsed: 0.2251 seconds
++ vmtouch /models/vmtouch-test.bin
++ grep Resident
+  Resident Pages: 0/524288  0/2G  0%
++ cat /models/vmtouch-test.bin
++ vmtouch /models/vmtouch-test.bin
++ grep Resident
+  Resident Pages: 524288/524288  2G/2G  100%
++ rm -f /models/vmtouch-test.bin
+drop_caches_exit=1
++ echo 1
+bash: line 1: /proc/sys/vm/drop_caches: Read-only file system
++ echo drop_caches_exit=1

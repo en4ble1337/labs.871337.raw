@@ -1,0 +1,390 @@
+# filtered: VERB/debug lines removed except buffers, overrides, errors (full log kept on the box)
+ggml_cuda_init: found 1 CUDA devices:
+  Device 0: NVIDIA GeForce RTX 5090, compute capability 12.0, VMM: yes, VRAM: 32109 MiB
+    NVFP4 W4A4 MMQ: unavailable
+INFO [                    main] build info | tid="132121267744768" timestamp=1796446119 build=5376 commit="0ca5f15b"
+INFO [                    main] system info | tid="132121267744768" timestamp=1796446119 n_threads=12 n_threads_batch=-1 total_threads=12 system_info="AVX = 1 | AVX_VNNI = 0 | AVX2 = 1 | AVX512 = 0 | AVX512_VBMI = 0 | AVX512_VNNI = 0 | AVX512_BF16 = 0 | FMA = 1 | NEON = 0 | SVE = 0 | ARM_FMA = 0 | F16C = 1 | FP16_VA = 0 | WASM_SIMD = 0 | SSE3 = 1 | SSSE3 = 1 | VSX = 0 | MATMUL_INT8 = 0 | "
+CUDA0: using device CUDA0 - 11271 MiB free
+llama_model_loader: additional 1 GGUFs metadata loaded.
+llama_model_loader: loaded meta data with 70 key-value pairs and 912 tensors from /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = qwen4exp
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                     general.sampling.top_k i32              = 20
+llama_model_loader: - kv   3:                     general.sampling.top_p f32              = 0.950000
+llama_model_loader: - kv   4:                      general.sampling.temp f32              = 1.000000
+llama_model_loader: - kv   5:                               general.name str              = Qwen4-35B-A3B
+llama_model_loader: - kv   6:                         general.size_label str              = 256x23B
+llama_model_loader: - kv   7:                            general.license str              = apache-2.0
+llama_model_loader: - kv   8:                       general.quantized_by str              = Unsloth
+llama_model_loader: - kv   9:                           general.repo_url str              = https://huggingface.co/unsloth
+llama_model_loader: - kv  10:                               general.tags arr[str,1]       = ["unsloth"]
+llama_model_loader: - kv  11:                       qwen4exp.block_count u32              = 41
+llama_model_loader: - kv  12:                    qwen4exp.context_length u32              = 1048576
+llama_model_loader: - kv  13:                  qwen4exp.embedding_length u32              = 2048
+llama_model_loader: - kv  14:              qwen4exp.attention.head_count u32              = 16
+llama_model_loader: - kv  15:           qwen4exp.attention.head_count_kv u32              = 2
+llama_model_loader: - kv  16:           qwen4exp.rope.dimension_sections arr[i32,4]       = [11, 11, 10, 0]
+llama_model_loader: - kv  17:                    qwen4exp.rope.freq_base f32              = 10000000.000000
+llama_model_loader: - kv  18:  qwen4exp.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  19:                      qwen4exp.expert_count u32              = 256
+llama_model_loader: - kv  20:                 qwen4exp.expert_used_count u32              = 8
+llama_model_loader: - kv  21:              qwen4exp.attention.key_length u32              = 256
+llama_model_loader: - kv  22:            qwen4exp.attention.value_length u32              = 256
+llama_model_loader: - kv  23:        qwen4exp.expert_feed_forward_length u32              = 512
+llama_model_loader: - kv  24: qwen4exp.expert_shared_feed_forward_length u32              = 512
+llama_model_loader: - kv  25:              qwen4exp.nextn_predict_layers u32              = 1
+llama_model_loader: - kv  26:                   qwen4exp.ssm.conv_kernel u32              = 4
+llama_model_loader: - kv  27:                    qwen4exp.ssm.state_size u32              = 128
+llama_model_loader: - kv  28:                   qwen4exp.ssm.group_count u32              = 16
+llama_model_loader: - kv  29:                qwen4exp.ssm.time_step_rank u32              = 32
+llama_model_loader: - kv  30:                    qwen4exp.ssm.inner_size u32              = 4096
+llama_model_loader: - kv  31:        qwen4exp.attention.recurrent_layers arr[bool,41]     = [true, true, true, false, true, true,...
+llama_model_loader: - kv  32:           qwen4exp.full_attention_interval u32              = 4
+llama_model_loader: - kv  33:              qwen4exp.rope.dimension_count u32              = 64
+llama_model_loader: - kv  34:            qwen4exp.hyper_connection.count u32              = 4
+llama_model_loader: - kv  35:         qwen4exp.hyper_connection.low_rank u32              = 256
+llama_model_loader: - kv  36:      qwen4exp.attention.indexer.head_count u32              = 4
+llama_model_loader: - kv  37:      qwen4exp.attention.indexer.key_length u32              = 128
+llama_model_loader: - kv  38:           qwen4exp.attention.indexer.top_k u32              = 2048
+llama_model_loader: - kv  39:         qwen4exp.attention.compress_ratios arr[i32,41]      = [0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0, 4, ...
+llama_model_loader: - kv  40:                        qwen4exp.ple.layers arr[i32,1]       = [1]
+llama_model_loader: - kv  41:                    qwen4exp.ple.ngram_size u32              = 3
+llama_model_loader: - kv  42:               qwen4exp.ple.heads_per_ngram u32              = 8
+llama_model_loader: - kv  43:                   qwen4exp.ple.conv_kernel u32              = 4
+llama_model_loader: - kv  44:                  qwen4exp.ple.eos_token_id u32              = 248044
+llama_model_loader: - kv  45:                qwen4exp.ple.image_token_id u32              = 248056
+llama_model_loader: - kv  46:  qwen4exp.embedding_length_per_layer_input u32              = 128
+llama_model_loader: - kv  47:             qwen4exp.ple.layer_multipliers arr[u64,3]       = [23703573157769, 20109073645365, 8052...
+llama_model_loader: - kv  48:                  qwen4exp.ple.head_offsets arr[u64,16]      = [0, 10000019, 20000098, 30000201, 400...
+llama_model_loader: - kv  49:              qwen4exp.ple.head_vocab_sizes arr[u64,16]      = [10000019, 10000079, 10000103, 100001...
+llama_model_loader: - kv  50:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  51:                         tokenizer.ggml.pre str              = qwen4
+llama_model_loader: - kv  52:                      tokenizer.ggml.tokens arr[str,248320]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+llama_model_loader: - kv  53:                  tokenizer.ggml.token_type arr[i32,248320]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  54:                      tokenizer.ggml.merges arr[str,247587]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+llama_model_loader: - kv  55:                tokenizer.ggml.eos_token_id u32              = 248046
+llama_model_loader: - kv  56:            tokenizer.ggml.padding_token_id u32              = 248044
+llama_model_loader: - kv  57:               tokenizer.ggml.add_bos_token bool             = false
+llama_model_loader: - kv  58:               tokenizer.ggml.add_eos_token bool             = false
+llama_model_loader: - kv  59:                    tokenizer.chat_template str              = {#- Qwen4 Jinja chat template for com...
+llama_model_loader: - kv  60:                tokenizer.ggml.clean_spaces bool             = false
+llama_model_loader: - kv  61:               general.quantization_version u32              = 2
+llama_model_loader: - kv  62:                          general.file_type u32              = 15
+llama_model_loader: - kv  63:                      quantize.imatrix.file str              = Qwen4-35B-A3B-GGUF/imatrix_unsloth.gguf
+llama_model_loader: - kv  64:                   quantize.imatrix.dataset str              = unsloth_calibration_Qwen4-35B-A3B.txt
+llama_model_loader: - kv  65:             quantize.imatrix.entries_count u32              = 632
+llama_model_loader: - kv  66:              quantize.imatrix.chunks_count u32              = 93
+llama_model_loader: - kv  67:                                   split.no u16              = 0
+llama_model_loader: - kv  68:                        split.tensors.count i32              = 912
+llama_model_loader: - kv  69:                                split.count u16              = 2
+llama_model_loader: - type  f32:  335 tensors
+llama_model_loader: - type  f16:    1 tensors
+llama_model_loader: - type q8_0:  413 tensors
+llama_model_loader: - type q4_K:   48 tensors
+llama_model_loader: - type q5_K:   66 tensors
+llama_model_loader: - type q6_K:    8 tensors
+llama_model_loader: - type iq4_nl:    1 tensors
+llama_model_loader: - type iq4_xs:   16 tensors
+llama_model_loader: - type bf16:   24 tensors
+load: 0 unused tokens
+load: printing all EOG tokens:
+load:   - 248044 ('<|endoftext|>')
+load:   - 248046 ('<|im_end|>')
+load:   - 248063 ('<|fim_pad|>')
+load:   - 248064 ('<|repo_name|>')
+load:   - 248065 ('<|file_sep|>')
+load: special tokens cache size = 33
+load: token to piece cache size = 1.7581 MB
+llm_load_print_meta: format           = GGUF V3 (latest)
+llm_load_print_meta: arch             = qwen4exp
+llm_load_print_meta: n_ctx_train      = 1048576
+llm_load_print_meta: n_embd           = 2048
+llm_load_print_meta: n_layer          = 41
+llm_load_print_meta: n_head           = 16
+llm_load_print_meta: n_head_kv        = 2
+llm_load_print_meta: n_rot            = 64
+llm_load_print_meta: n_swa            = 0
+llm_load_print_meta: n_swa_pattern    = 1
+llm_load_print_meta: n_embd_head_k    = 256
+llm_load_print_meta: n_embd_head_v    = 256
+llm_load_print_meta: n_gqa            = 8
+llm_load_print_meta: n_embd_k_gqa     = 512
+llm_load_print_meta: n_embd_v_gqa     = 512
+llm_load_print_meta: f_norm_eps       = 0.0e+00
+llm_load_print_meta: f_norm_rms_eps   = 1.0e-06
+llm_load_print_meta: f_clamp_kqv      = 0.0e+00
+llm_load_print_meta: f_max_alibi_bias = 0.0e+00
+llm_load_print_meta: f_logit_scale    = 0.0e+00
+llm_load_print_meta: n_ff             = 0
+llm_load_print_meta: n_expert         = 256
+llm_load_print_meta: n_expert_used    = 8
+llm_load_print_meta: causal attn      = 1
+llm_load_print_meta: pooling type     = 0
+llm_load_print_meta: rope type        = 40
+llm_load_print_meta: rope scaling     = linear
+llm_load_print_meta: freq_base_train  = 10000000.0
+llm_load_print_meta: freq_scale_train = 1
+llm_load_print_meta: n_ctx_orig_yarn  = 1048576
+llm_load_print_meta: rope_finetuned   = unknown
+llm_load_print_meta: mrope sections   = [11, 11, 10, 0]
+llm_load_print_meta: ssm_d_conv       = 4
+llm_load_print_meta: ssm_d_inner      = 4096
+llm_load_print_meta: ssm_d_state      = 128
+llm_load_print_meta: ssm_dt_rank      = 32
+llm_load_print_meta: ssm_n_group      = 16
+llm_load_print_meta: model type       = 35B.A3B
+llm_load_print_meta: model ftype      = Q4_K - Medium
+llm_load_print_meta: model params     = 56.377 B
+llm_load_print_meta: model size       = 32.758 GiB (4.991 BPW) 
+llm_load_print_meta: repeating layers = 31.929 GiB (4.954 BPW, 55.360 B parameters)
+llm_load_print_meta: general.name     = Qwen4-35B-A3B
+print_info: vocab type            = BPE
+print_info: n_vocab               = 248320
+print_info: n_merges              = 247587
+print_info: BOS token             = 11 ','
+print_info: EOS token             = 248046 '<|im_end|>'
+print_info: EOT token             = 248046 '<|im_end|>'
+print_info: PAD token             = 248044 '<|endoftext|>'
+print_info: LF token              = 198 'Ċ'
+print_info: FIM PRE token         = 248060 '<|fim_prefix|>'
+print_info: FIM SUF token         = 248062 '<|fim_suffix|>'
+print_info: FIM MID token         = 248061 '<|fim_middle|>'
+print_info: FIM PAD token         = 248063 '<|fim_pad|>'
+print_info: FIM REP token         = 248064 '<|repo_name|>'
+print_info: FIM SEP token         = 248065 '<|file_sep|>'
+print_info: EOG token             = 248044 '<|endoftext|>'
+print_info: EOG token             = 248046 '<|im_end|>'
+print_info: EOG token             = 248063 '<|fim_pad|>'
+print_info: EOG token             = 248064 '<|repo_name|>'
+print_info: EOG token             = 248065 '<|file_sep|>'
+print_info: max token length      = 256
+======================================= HAVE_FANCY_SIMD is NOT defined
+Oops: tensor with strange name per_layer_token_embd.weight
+------------------- Layer sizes:
+Layer  0:    496.08,      2.09,    498.18       52.00  MiB
+Layer  1:    536.24,      2.38,    538.61       52.00  MiB
+Layer  2:    496.08,      2.09,    498.18       52.00  MiB
+Layer  3:    491.95,     19.08,    511.03       52.00  MiB
+Layer  4:    496.08,      2.09,    498.18       52.00  MiB
+Layer  5:    496.08,      2.09,    498.18       52.00  MiB
+Layer  6:    496.08,      2.09,    498.18       52.00  MiB
+Layer  7:    491.95,     19.08,    511.03       52.00  MiB
+Layer  8:    512.08,      2.09,    514.18       52.00  MiB
+Layer  9:    512.08,      2.09,    514.18       52.00  MiB
+Layer 10:    512.08,      2.09,    514.18       52.00  MiB
+Layer 11:    507.95,     19.08,    527.03       52.00  MiB
+Layer 12:    512.08,      2.09,    514.18       52.00  MiB
+Layer 13:    512.08,      2.09,    514.18       52.00  MiB
+Layer 14:    512.08,      2.09,    514.18       52.00  MiB
+Layer 15:    507.95,     19.08,    527.03       52.00  MiB
+Layer 16:    512.08,      2.09,    514.18       52.00  MiB
+Layer 17:    512.08,      2.09,    514.18       52.00  MiB
+Layer 18:    512.08,      2.09,    514.18       52.00  MiB
+Layer 19:    507.95,     19.08,    527.03       52.00  MiB
+Layer 20:    512.08,      2.09,    514.18       52.00  MiB
+Layer 21:    512.08,      2.09,    514.18       52.00  MiB
+Layer 22:    512.08,      2.09,    514.18       52.00  MiB
+Layer 23:    507.95,     19.08,    527.03       52.00  MiB
+Layer 24:    512.08,      2.09,    514.18       52.00  MiB
+Layer 25:    512.08,      2.09,    514.18       52.00  MiB
+Layer 26:    512.08,      2.09,    514.18       52.00  MiB
+Layer 27:    507.95,     19.08,    527.03       52.00  MiB
+Layer 28:    512.08,      2.09,    514.18       52.00  MiB
+Layer 29:    512.08,      2.09,    514.18       52.00  MiB
+Layer 30:    512.08,      2.09,    514.18       52.00  MiB
+Layer 31:    507.95,     19.08,    527.03       52.00  MiB
+Layer 32:    610.08,      2.09,    612.18       52.00  MiB
+Layer 33:    610.08,      2.09,    612.18       52.00  MiB
+Layer 34:    610.08,      2.09,    612.18       52.00  MiB
+Layer 35:    605.95,     19.08,    625.03       52.00  MiB
+Layer 36:    610.08,      2.09,    612.18       52.00  MiB
+Layer 37:    610.08,      2.09,    612.18       52.00  MiB
+Layer 38:    610.08,      2.09,    612.18       52.00  MiB
+Layer 39:    605.95,     19.08,    625.03       52.00  MiB
+Layer 40:      0.00,     19.08,     19.08        4.00  MiB
+Layer 41:    519.59,    433.00,    952.59 MiB (output layer)
+--------------------------------------------------------------------------
+Total   :  21138.16,    705.95,  21844.11 MiB
+Memory required for model tensors + cache: 22364 MiB
+Memory available on all devices - compute: 10196 MiB
+llm_load_tensors: ggml ctx size =    1.08 MiB
+Tensor per_layer_token_embd.weight (size = 10986.57 MiB) buffer type overridden to CUDA_Host
+Tensor blk.15.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.15.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.15.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.16.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.16.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.16.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.17.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.17.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.17.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.18.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.18.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.18.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.19.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.19.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.19.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.20.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.20.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.20.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.21.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.21.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.21.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.22.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.22.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.22.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.23.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.23.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.23.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.24.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.24.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.24.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.25.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.25.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.25.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.26.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.26.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.26.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.27.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.27.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.27.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.28.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.28.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.28.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.29.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.29.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.29.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.30.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.30.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.30.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.31.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.31.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.31.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.32.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.32.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.32.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.33.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.33.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.33.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.34.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.34.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.34.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.35.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.35.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.35.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.36.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.36.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.36.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.37.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.37.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.37.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.38.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.38.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.38.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.39.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.39.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.39.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+done_getting_tensors: skipped 30 unused tensors (566.4 MiB) -- e.g. a NextN/MTP head when MTP is not requested; per-tensor detail at debug log level
+
+
+Allocating 23.15 GiB of pinned host memory, this may take a while.
+Using pinned host memory improves PP performance by a significant margin.
+But if it takes too long for your model and amount of patience, kill the process and run using
+
+GGML_CUDA_NO_PINNED=1 your_command_goes_here
+    done allocating 23.15 GiB in 14600.8 ms
+
+llm_load_tensors: offloading 41 repeating layers to GPU
+llm_load_tensors: offloading non-repeating layers to GPU
+llm_load_tensors: offloaded 42/42 layers to GPU
+llm_load_tensors:  CUDA_Host buffer size = 23704.01 MiB (total of 1 resident buffers)
+llm_load_tensors:      CUDA0 buffer size =  9273.78 MiB
+....................................................................
+~ggml_backend_cuda_context: have 0 graphs
+llama_init_from_model: n_ctx         = 8192
+llama_init_from_model: n_batch       = 2048
+llama_init_from_model: n_ubatch      = 512
+llama_init_from_model: flash_attn    = 1
+llama_init_from_model: attn_max_b    = 256
+llama_init_from_model: fused_moe     = 1
+llama_init_from_model: grouped er    = 0
+llama_init_from_model: fused_up_gate = 1
+llama_init_from_model: fused_mmad    = 1
+llama_init_from_model: rope_cache    = 0
+llama_init_from_model: graph_reuse   = 1
+llama_init_from_model: feod          = 0
+llama_init_from_model: k_cache_hadam = 0
+llama_init_from_model: v_cache_hadam = 0
+llama_init_from_model: split_mode_graph_scheduling = 0
+llama_init_from_model: reduce_type   = f16
+llama_init_from_model: sched_async   = 0
+llama_init_from_model: ser           = -1, 0
+llama_init_from_model: freq_base     = 10000000.0
+llama_init_from_model: freq_scale    = 1
+llama_kv_cache_init:      CUDA0 KV buffer size =   253.88 MiB
+llama_init_from_model: KV self size  =  165.00 MiB, K (f16):   82.50 MiB, V (f16):   82.50 MiB
+llama_init_from_model: KV self indexer size =   25.78 MiB (f16)
+llama_init_from_model:  CUDA_Host  output buffer size =     0.95 MiB
+llama_init_from_model:      CUDA0 compute buffer size =   489.00 MiB
+llama_init_from_model:  CUDA_Host compute buffer size =    48.59 MiB
+llama_init_from_model: graph nodes  = 4224
+llama_init_from_model: graph splits = 54
+llama_init_from_model: enabling only_active_experts scheduling
+INFO [                    init] initializing slots | tid="132121267744768" timestamp=1796446140 n_slots=1
+INFO [                    init] new slot | tid="132121267744768" timestamp=1796446141 id_slot=0 n_ctx_slot=8192
+prompt cache is disabled - use `--cache-ram N` to enable it
+srv          init: Exclude reasoning tokens when selecting slot based on similarity: start: <think>, end: </think>
+use `--reasoning-tokens none` to disable.
+INFO [                    main] model loaded | tid="132121267744768" timestamp=1796446141
+init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+'
+INFO [                    main] HTTP server listening | tid="132121267744768" timestamp=1796446141 n_threads_http="11" port="8091" hostname="127.0.0.1"
+INFO [              slots_idle] all slots are idle | tid="132121267744768" timestamp=1796446141
+INFO [     process_single_task] slot data | tid="132121267744768" timestamp=1796446141 id_task=1 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="132121267744768" timestamp=1796446141 id_task=0 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="132121267744768" timestamp=1796446141 id_task=3 n_idle_slots=1 n_processing_slots=0
+INFO [      log_server_request] request | tid="132110623150080" timestamp=1796446141 remote_addr="127.0.0.1" remote_port=38886 status=200 method="GET" path="/health" params={}
+INFO [      log_server_request] request | tid="132110581186560" timestamp=1796446141 remote_addr="127.0.0.1" remote_port=44884 status=200 method="GET" path="/health" params={}
+INFO [      log_server_request] request | tid="132110614757376" timestamp=1796446141 remote_addr="127.0.0.1" remote_port=44908 status=200 method="GET" path="/health" params={}
+INFO [     process_single_task] slot data | tid="132121267744768" timestamp=1796446141 id_task=4 n_idle_slots=1 n_processing_slots=0
+INFO [      log_server_request] request | tid="132110589579264" timestamp=1796446141 remote_addr="127.0.0.1" remote_port=35144 status=200 method="GET" path="/health" params={}
+INFO [     process_single_task] slot data | tid="132121267744768" timestamp=1796446141 id_task=5 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="132121267744768" timestamp=1796446141 id_task=6 n_idle_slots=1 n_processing_slots=0
+INFO [      log_server_request] request | tid="132110572793856" timestamp=1796446141 remote_addr="127.0.0.1" remote_port=44900 status=200 method="GET" path="/health" params={}
+INFO [      log_server_request] request | tid="132110597971968" timestamp=1796446141 remote_addr="127.0.0.1" remote_port=35130 status=200 method="GET" path="/health" params={}
+INFO [     process_single_task] slot data | tid="132121267744768" timestamp=1796446141 id_task=7 n_idle_slots=1 n_processing_slots=0
+INFO [      log_server_request] request | tid="132110564401152" timestamp=1796446141 remote_addr="127.0.0.1" remote_port=35150 status=200 method="GET" path="/health" params={}
+INFO [     process_single_task] slot data | tid="132121267744768" timestamp=1796446141 id_task=8 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="132121267744768" timestamp=1796446141 id_task=2 n_idle_slots=1 n_processing_slots=0
+INFO [      log_server_request] request | tid="132110556008448" timestamp=1796446141 remote_addr="127.0.0.1" remote_port=35154 status=200 method="GET" path="/health" params={}
+INFO [              slots_idle] all slots are idle | tid="132121267744768" timestamp=1796446141
+INFO [      log_server_request] request | tid="132110606364672" timestamp=1796446141 remote_addr="127.0.0.1" remote_port=44868 status=200 method="GET" path="/health" params={}
+======== Prompt cache: cache size: 0, n_keep: 0, n_discarded_prompt: 0, cache_ram_n_min: 0, f_keep: 0.00, cache_ram_similarity: 0.50
+WARN [   launch_slot_with_task] %s
+ | ="ctx_shift is not supported by recurrent model, it will be disabled"
+INFO [   launch_slot_with_task] slot is processing task | tid="132121267744768" timestamp=1796446141 id_slot=0 id_task=9
+VERB [    batch_pending_prompt] prompt tokenized | tid="132121267744768" timestamp=1796446141 id_slot=0 id_task=9 n_ctx=8192 n_keep=0 n_prompt_tokens=4096 prompt_tokens="# Build llama.cpp locally\n\nThe main product of this project is the `llama` library. Its C-style interface can be found in [include/llama.h](../include/llama.h).\n\nThe project also includes many example programs and tools using the `llama` library. The examples range from simple, minimal code snippets to sophisticated sub-projects such as an OpenAI-compatible HTTP server.\n\n**To get the Code:**\n\n```bash\ngit clone https://github.com/ggml-org/llama.cpp\ncd llama.cpp\n```\n\nThe following sections describe how to build with different backends and options.\n\n* [CPU Build](#cpu-build)\n* [BLAS Build](#blas-build)\n* [Metal Build](#metal-build)\n* [SYCL](#sycl)\n* [CUDA](#cuda)\n* [MUSA](#musa)\n* [HIP](#hip)\n* [HRX](#hrx)\n* [Vulkan](#vulkan)\n* [CANN](#cann)\n* [ZenDNN](#zendnn)\n* [Arm® KleidiAI™](#arm-kleidiai)\n* [OpenCL](#opencl)\n* [Android](#android-1)\n* [OpenVINO](#openvino)\n* [Hexagon](#hexagon)\n* [Notes about GPU-accelerated backends](#notes-about-gpu-accelerated-backends)\n\n## CPU Build\n\nBuild llama.cpp using `CMake`:\n\n```bash\ncmake -B build\ncmake --build build --config Release\n```\n\n**Notes**:\n\n- For faster compilation, add the `-j` argument to run multiple jobs in parallel, or use a generator that does this automatically such as Ninja. For example, `cmake --build build --config Release -j 8` will run 8 jobs in parallel.\n- For faster repeated compilation, install [ccache](https://ccache.dev/)\n- For debug builds, there are two cases:\n\n    1. Single-config generators (e.g. default = `Unix Makefiles`; note that they just ignore the `--config` flag):\n\n       ```bash\n       cmake -B build -DCMAKE_BUILD_TYPE=Debug\n       cmake --build build\n       ```\n\n    2. Multi-config generators (`-G` param set to Visual Studio, XCode...):\n\n       ```bash\n       cmake -B build -G \"Xcode\"\n       cmake --build build --config Debug\n       ```\n\n    For more details and a list of supported generators, see the [CMake documentation](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html).\n- For static builds, add `-DBUILD_SHARED_LIBS=OFF`:\n  ```\n  cmake -B build -DBUILD_SHARED_LIBS=OFF\n  cmake --build build --config Release\n  ```\n\n- Building for Windows (x86, x64 and arm64) with MSVC or clang as compilers:\n    - Install Visual Studio 2022, e.g. via the [Community Edition](https://visualstudio.microsoft.com/vs/community/). In the installer, select at least the following options (this also automatically installs the required additional tools like CMake,...):\n    - Tab Workload: Desktop-development with C++\n    - Tab Components (select quickly via search): C++-_CMake_ Tools for Windows, _Git_ for Windows, C++-_Clang_ Compiler for Windows, MS-Build Support for LLVM-Toolset (clang)\n    - Please remember to always use a Developer Command Prompt / PowerShell for VS2022 for git, build, test\n    - For Windows on ARM (arm64, WoA), build with:\n      ```bash\n      cmake --preset arm64-windows-llvm-release -D GGML_OPENMP_FETCH=ON\n      cmake --build build-arm64-windows-llvm-release\n      ```\n      - Use `ARM64 Native Tools Command Prompt for VS 2022` if you are building on an ARM64 machine.\n      - `GGML_OPENMP_FETCH` downloads the official LLVM OpenMP runtime and requires Clang, 7-Zip and network access during configuration. CMake selects the runtime from the target architecture, so this also works when cross-compiling for WoA from x64. The extracted header, import library, DLL and OpenMP license are placed under `build/_deps`. The build copies `libomp.dll` and `LICENSE-LLVM-OpenMP` to the runtime output directory and installs them together. Omit the option to use CMake's normal OpenMP detection, or pass `-D GGML_OPENMP=OFF` to disable OpenMP.\n    - For building with ninja generator and clang compiler as default:\n      - Set path:\n        ```\n        set LIB=C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.22621.0\\um\\x64;C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\lib\\x64\\uwp;C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.22621.0\\ucrt\\x64\n        ```\n      - Run:\n        ```bash\n        cmake --preset x64-windows-llvm-release\n        cmake --build build-x64-windows-llvm-release\n        ```\n- If you want HTTPS/TLS features, you may install OpenSSL development libraries. If not installed, the project will build and run without SSL support.\n  - **Debian / Ubuntu:** `sudo apt-get install libssl-dev`\n  - **Fedora / RHEL / Rocky / Alma:** `sudo dnf install openssl-devel`\n  - **Arch / Manjaro:** `sudo pacman -S openssl`\n\n## BLAS Build\n\nBuilding the program with BLAS support may lead to some performance improvements in prompt processing using batch sizes higher than 32 (the default is 512). Using BLAS doesn't affect the generation performance. There are currently several different BLAS implementations available for build and use:\n\n### Accelerate Framework\n\nThis is only available on Mac PCs and it's enabled by default. You can just build using the normal instructions.\n\n### OpenBLAS\n\nThis provides BLAS acceleration using only the CPU. Make sure to have OpenBLAS installed on your machine.\n\n- Using `CMake` on Linux:\n\n    ```bash\n    cmake -B build -DGGML_BLAS=ON -DGGML_BLAS_VENDOR=OpenBLAS\n    cmake --build build --config Release\n    ```\n\n### BLIS\n\nCheck [BLIS.md](./backend/BLIS.md) for more information.\n\n### AMD AOCL-BLAS\n\nFor AMD CPU inference, the [ZenDNN backend](#zendnn) is recommended. AOCL-BLAS is also available as a vendor option for the generic `GGML_BLAS` backend.\n\nSource `amd-libs.cfg` from your AOCL install (MT tree by default), then build (CMake 3.27+ recommended for the `AOCL` / `AOCL_mt` vendors):\n\n```bash\nsource /opt/aocl/<version>/aocc/MT/amd-libs.cfg   # adjust path; ST tree uses .../ST/amd-libs.cfg\ncmake -B build -DGGML_BLAS=ON -DGGML_BLAS_VENDOR=AOCL_mt -DBLAS_INCLUDE_DIRS=\"${AOCL_ROOT}/include\" -DGGML_NATIVE=ON\ncmake --build build --config Release\n```\n\nFull steps, threading notes, and a fallback for older CMake: [AOCL.md](./backend/AOCL.md).\n\n### Intel oneMKL\n\nBuilding through oneAPI compilers will make avx_vnni instruction set available for intel processors that do not support avx512 and avx512_vnni.\n> Note: This build config **does not support Intel GPU and NPU**.\n>  - For Intel GPU support, refer to [OpenVINO](#openvino), [SYCL](#sycl) and [Vulkan](#vulkan) backends.\n>  - For Intel NPU support, refer to [OpenVINO](#openvino) backend.\n\n- Using manual oneAPI installation:\n  By default, `GGML_BLAS_VENDOR` is set to `Generic`, so if you already sourced intel environment script and assign `-DGGML_BLAS=ON` in cmake, the mkl version of Blas will automatically been selected. Otherwise please install oneAPI and follow the below steps:\n    ```bash\n    source /opt/intel/oneapi/setvars.sh # You can skip this step if  in oneapi-basekit docker image, only required for manual installation\n    cmake -B build -DGGML_BLAS=ON -DGGML_BLAS_VENDOR=Intel10_64lp -DCMAKE_C_COMPILER=icx -DCMAKE_CXX_COMPILER=icpx -DGGML_NATIVE=ON\n    cmake --build build --config Release\n    ```\n\n- Using oneAPI docker image:\n  If you do not want to source the environment vars and install oneAPI manually, you can also build the code using intel docker container: [oneAPI-basekit](https://hub.docker.com/r/intel/oneapi-basekit). Then, you can use the commands given above.\n\nCheck [Optimizing and Running LLaMA2 on Intel® CPU](https://builders.intel.com/solutionslibrary/optimizing-and-running-llama2-on-intel-cpu) for more information.\n\n### Other BLAS libraries\n\nAny other BLAS library can be used by setting the `GGML_BLAS_VENDOR` option. See the [CMake documentation](https://cmake.org/cmake/help/latest/module/FindBLAS.html#blas-lapack-vendors) for a list of supported vendors.\n\n## Metal Build\n\nOn MacOS, Metal is enabled by default. Using Metal makes the computation run on the GPU.\nTo disable the Metal build at compile time use the `-DGGML_METAL=OFF` cmake option.\n\nWhen built with Metal support, you can explicitly disable GPU inference with the `--n-gpu-layers 0` command-line argument.\n\n## SYCL\n\nSYCL is a higher-level programming model to improve programming productivity on various hardware accelerators.\n\nllama.cpp based on SYCL is used to **support Intel GPU** (Data Center Max series, Flex series, Arc series, Built-in GPU and iGPU).\n\nFor detailed info, please refer to [llama.cpp for SYCL](./backend/SYCL.md).\n\n## CUDA\n\nThis provides GPU acceleration using an NVIDIA GPU. Make sure to have the [CUDA toolkit](https://developer.nvidia.com/cuda-toolkit) installed.\n\n#### Download directly from NVIDIA\nYou may find the official downloads here: [NVIDIA developer site](https://developer.nvidia.com/cuda-downloads).\n\n\n#### Compile and run inside a Fedora Toolbox Container\nWe also have a [guide](./backend/CUDA-FEDORA.md) for setting up CUDA toolkit in a Fedora [toolbox container](https://containertoolbx.org/).\n\n**Recommended for:**\n- ***Necessary*** for users of [Atomic Desktops for Fedora](https://fedoraproject.org/atomic-desktops/); such as: [Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) and [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/).\n  - (there are no supported CUDA packages for these systems)\n- ***Necessary*** for users that have a host that is not a: [Supported Nvidia CUDA Release Platform](https://developer.nvidia.com/cuda-downloads).\n  - (for example, you may have [Fedora 42 Beta](https://fedoramagazine.org/announcing-fedora-linux-42-beta/) as your host operating system)\n- ***Convenient*** For those running [Fedora Workstation](https://fedoraproject.org/workstation/) or [Fedora KDE Plasma Desktop](https://fedoraproject.org/spins/kde), and want to keep their host system clean.\n- *Optionally* toolbox packages are available: [Arch Linux](https://archlinux.org/), [Red Hat Enterprise Linux >= 8.5](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux), or [Ubuntu](https://ubuntu.com/download)\n\n\n### Compilation\n\nMake sure to read the notes about the CPU build for general instructions for e.g. speeding up the compilation.\n\n```bash\ncmake -B build -DGGML_CUDA=ON\ncmake --build build --config Release\n```\n\nTo use a specific CCCL version instead of the one bundled with the installed CUDA Toolkit, add `-DGGML_CUDA_CCCL_VERSION=vMAJOR.MINOR.PATCH`. CUB DeviceTopK requires CCCL 3.4.3 or newer; older versions use the sort fallback.\n\nNote that this also builds the CPU backend by default. On Windows on ARM, MSVC's\nsupport for the ARM NEON intrinsics used by the CPU backend may be incomplete, so\na CUDA build produced entirely with MSVC might have a slower CPU backend. If CPU\nperformance matters, try following the split build used in our release workflow\n([.github/workflows/release.yml](../.github/workflows/release.yml)): the CPU backend\nis built with clang (`cmake/arm64-windows-llvm.cmake`) and the CUDA backend with MSVC\n(`cmake/arm64-windows-msvc-cuda.cmake`), and the artifacts are merged afterwards.\n\n### Non-Native Builds\n\nBy default llama.cpp will be built for the hardware that is connected to the system at that time.\nFor a build covering all CUDA GPUs, disable `GGML_NATIVE`:\n\n```bash\ncmake -B build -DGGML_CUDA=ON -DGGML_NATIVE=OFF\n```\n\nThe resulting binary should run on all CUDA GPUs with optimal performance, though some just-in-time compilation may be required.\n\n### Override Compute Capability Specifications\n\nIf `nvcc` cannot detect your gpu, you may get compile warnings such as:\n ```text\nnvcc warning : Cannot find valid GPU for '-arch=native', default arch is used\n```\n\nOne option is to do a non-native build as described above.\nHowever, this will result in a large binary that takes a long time to compile.\nAlternatively it is also possible to explicitly specify CUDA architectures.\nThis may also make sense for a non-native build, for that one should look at the logic in `ggml/src/ggml-cuda/CMakeLists.txt` as a starting point.\n\nTo override the default CUDA architectures:\n\n#### 1. Take note of the `Compute Capability` of your NVIDIA devices: [\"CUDA: Your GPU Compute > Capability\"](https://developer.nvidia.com/cuda-gpus).\n\n```text\nGeForce RTX 4090      8.9\nGeForce RTX 3080 Ti   8.6\nGeForce RTX 3070      8.6\n```\n\n#### 2. Manually list each varying `Compute Capability` in the `CMAKE_CUDA_ARCHITECTURES` list.\n\n```bash\ncmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=\"86;89\"\n```\n\n### Overriding the CUDA Version\n\nIf you have multiple CUDA installations on your system and want to compile llama.cpp for a specific one, e.g. for CUDA 11.7 installed under `/opt/cuda-11.7`:\n\n```bash\ncmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_COMPILER=/opt/cuda-11.7/bin/nvcc -DCMAKE_INSTALL_RPATH=\"/opt/cuda-11.7/lib64;\\$ORIGIN\" -DCMAKE_BUILD_WITH_INSTALL_RPATH=ON\n```\n\n#### Fixing Compatibility Issues with Old CUDA and New glibc\n\nIf you try to use an old CUDA version (e.g. v11.7) with a new glibc version you can get errors like this:\n\n```\n/usr/include/bits/mathcalls.h(83): error: exception specification is\n  incompatible with that of previous function \"cospi\"\n\n\n  /opt/cuda-11.7/bin/../targets/x86_64-linux/include/crt/math_functions.h(5545):\n  here\n```\n\nIt seems the least bad solution is to patch the CUDA installation to declare the correct signatures.\nReplace the following lines in `/path/to/your/cuda/installation/targets/x86_64-linux/include/crt/math_functions.h`:\n\n```C++\n// original lines\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 cospi(double x);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  cospif(float x);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 sinpi(double x);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  sinpif(float x);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 rsqrt(double x);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  rsqrtf(float x);\n\n// edited lines\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 cospi(double x) noexcept (true);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  cospif(float x) noexcept (true);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 sinpi(double x) noexcept (true);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  sinpif(float x) noexcept (true);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 rsqrt(double x) noexcept (true);\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  rsqrtf(float x) noexcept (true);\n```\n\n### Runtime CUDA environmental variables\n\nYou may set the [cuda environmental variables](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#env-vars) at runtime.\n\n```bash\n# Use `CUDA_VISIBLE_DEVICES` to hide the first compute device.\nCUDA_VISIBLE_DEVICES=\"-0\" ./build/bin/llama-server --model /srv/models/llama.gguf\n```\n\n#### CUDA_SCALE_LAUNCH_QUEUES\n\nThe environment variable [`CUDA_SCALE_LAUNCH_QUEUES`](https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/environment-variables.html#cuda-scale-launch-queues) controls the size of CUDA's command buffer, which determines how many GPU operations can be queued before the CPU must wait for the GPU to catch up. A larger buffer reduces CPU-side stalls and allows more work to be queued on a GPU.\n\nConsider setting `CUDA_SCALE_LAUNCH_QUEUES=4x"
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="132121267744768" timestamp=1796446141 id_slot=0 id_task=9 p0=0
+slot create_check: id  0 | task 9 | created context checkpoint 1 of 32 (pos_min = 2047, pos_max = 2047, n_tokens = 2048, size = 63.112 MiB, took 40.29 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="132121267744768" timestamp=1796446145 id_slot=0 id_task=9 p0=2048
+slot create_check: id  0 | task 9 | created context checkpoint 2 of 32 (pos_min = 4090, pos_max = 4090, n_tokens = 4091, size = 63.127 MiB, took 40.91 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="132121267744768" timestamp=1796446149 id_slot=0 id_task=9 p0=4091
+INFO [      log_server_request] request | tid="132110547615744" timestamp=1796446149 remote_addr="127.0.0.1" remote_port=47908 status=200 method="POST" path="/completion" params={}
+VERB [      log_server_request] request | tid="132110547615744" timestamp=1796446149 request="{\"prompt\": \"# Build llama.cpp locally\\n\\nThe main product of this project is the `llama` library. Its C-style interface can be found in [include/llama.h](../include/llama.h).\\n\\nThe project also includes many example programs and tools using the `llama` library. The examples range from simple, minimal code snippets to sophisticated sub-projects such as an OpenAI-compatible HTTP server.\\n\\n**To get the Code:**\\n\\n```bash\\ngit clone https://github.com/ggml-org/llama.cpp\\ncd llama.cpp\\n```\\n\\nThe following sections describe how to build with different backends and options.\\n\\n* [CPU Build](#cpu-build)\\n* [BLAS Build](#blas-build)\\n* [Metal Build](#metal-build)\\n* [SYCL](#sycl)\\n* [CUDA](#cuda)\\n* [MUSA](#musa)\\n* [HIP](#hip)\\n* [HRX](#hrx)\\n* [Vulkan](#vulkan)\\n* [CANN](#cann)\\n* [ZenDNN](#zendnn)\\n* [Arm\\u00ae KleidiAI\\u2122](#arm-kleidiai)\\n* [OpenCL](#opencl)\\n* [Android](#android-1)\\n* [OpenVINO](#openvino)\\n* [Hexagon](#hexagon)\\n* [Notes about GPU-accelerated backends](#notes-about-gpu-accelerated-backends)\\n\\n## CPU Build\\n\\nBuild llama.cpp using `CMake`:\\n\\n```bash\\ncmake -B build\\ncmake --build build --config Release\\n```\\n\\n**Notes**:\\n\\n- For faster compilation, add the `-j` argument to run multiple jobs in parallel, or use a generator that does this automatically such as Ninja. For example, `cmake --build build --config Release -j 8` will run 8 jobs in parallel.\\n- For faster repeated compilation, install [ccache](https://ccache.dev/)\\n- For debug builds, there are two cases:\\n\\n    1. Single-config generators (e.g. default = `Unix Makefiles`; note that they just ignore the `--config` flag):\\n\\n       ```bash\\n       cmake -B build -DCMAKE_BUILD_TYPE=Debug\\n       cmake --build build\\n       ```\\n\\n    2. Multi-config generators (`-G` param set to Visual Studio, XCode...):\\n\\n       ```bash\\n       cmake -B build -G \\\"Xcode\\\"\\n       cmake --build build --config Debug\\n       ```\\n\\n    For more details and a list of supported generators, see the [CMake documentation](https://cmake.org/cmake/help/latest/manual/cmake-generators.7.html).\\n- For static builds, add `-DBUILD_SHARED_LIBS=OFF`:\\n  ```\\n  cmake -B build -DBUILD_SHARED_LIBS=OFF\\n  cmake --build build --config Release\\n  ```\\n\\n- Building for Windows (x86, x64 and arm64) with MSVC or clang as compilers:\\n    - Install Visual Studio 2022, e.g. via the [Community Edition](https://visualstudio.microsoft.com/vs/community/). In the installer, select at least the following options (this also automatically installs the required additional tools like CMake,...):\\n    - Tab Workload: Desktop-development with C++\\n    - Tab Components (select quickly via search): C++-_CMake_ Tools for Windows, _Git_ for Windows, C++-_Clang_ Compiler for Windows, MS-Build Support for LLVM-Toolset (clang)\\n    - Please remember to always use a Developer Command Prompt / PowerShell for VS2022 for git, build, test\\n    - For Windows on ARM (arm64, WoA), build with:\\n      ```bash\\n      cmake --preset arm64-windows-llvm-release -D GGML_OPENMP_FETCH=ON\\n      cmake --build build-arm64-windows-llvm-release\\n      ```\\n      - Use `ARM64 Native Tools Command Prompt for VS 2022` if you are building on an ARM64 machine.\\n      - `GGML_OPENMP_FETCH` downloads the official LLVM OpenMP runtime and requires Clang, 7-Zip and network access during configuration. CMake selects the runtime from the target architecture, so this also works when cross-compiling for WoA from x64. The extracted header, import library, DLL and OpenMP license are placed under `build/_deps`. The build copies `libomp.dll` and `LICENSE-LLVM-OpenMP` to the runtime output directory and installs them together. Omit the option to use CMake's normal OpenMP detection, or pass `-D GGML_OPENMP=OFF` to disable OpenMP.\\n    - For building with ninja generator and clang compiler as default:\\n      - Set path:\\n        ```\\n        set LIB=C:\\\\Program Files (x86)\\\\Windows Kits\\\\10\\\\Lib\\\\10.0.22621.0\\\\um\\\\x64;C:\\\\Program Files\\\\Microsoft Visual Studio\\\\2022\\\\Community\\\\VC\\\\Tools\\\\MSVC\\\\14.41.34120\\\\lib\\\\x64\\\\uwp;C:\\\\Program Files (x86)\\\\Windows Kits\\\\10\\\\Lib\\\\10.0.22621.0\\\\ucrt\\\\x64\\n        ```\\n      - Run:\\n        ```bash\\n        cmake --preset x64-windows-llvm-release\\n        cmake --build build-x64-windows-llvm-release\\n        ```\\n- If you want HTTPS/TLS features, you may install OpenSSL development libraries. If not installed, the project will build and run without SSL support.\\n  - **Debian / Ubuntu:** `sudo apt-get install libssl-dev`\\n  - **Fedora / RHEL / Rocky / Alma:** `sudo dnf install openssl-devel`\\n  - **Arch / Manjaro:** `sudo pacman -S openssl`\\n\\n## BLAS Build\\n\\nBuilding the program with BLAS support may lead to some performance improvements in prompt processing using batch sizes higher than 32 (the default is 512). Using BLAS doesn't affect the generation performance. There are currently several different BLAS implementations available for build and use:\\n\\n### Accelerate Framework\\n\\nThis is only available on Mac PCs and it's enabled by default. You can just build using the normal instructions.\\n\\n### OpenBLAS\\n\\nThis provides BLAS acceleration using only the CPU. Make sure to have OpenBLAS installed on your machine.\\n\\n- Using `CMake` on Linux:\\n\\n    ```bash\\n    cmake -B build -DGGML_BLAS=ON -DGGML_BLAS_VENDOR=OpenBLAS\\n    cmake --build build --config Release\\n    ```\\n\\n### BLIS\\n\\nCheck [BLIS.md](./backend/BLIS.md) for more information.\\n\\n### AMD AOCL-BLAS\\n\\nFor AMD CPU inference, the [ZenDNN backend](#zendnn) is recommended. AOCL-BLAS is also available as a vendor option for the generic `GGML_BLAS` backend.\\n\\nSource `amd-libs.cfg` from your AOCL install (MT tree by default), then build (CMake 3.27+ recommended for the `AOCL` / `AOCL_mt` vendors):\\n\\n```bash\\nsource /opt/aocl/<version>/aocc/MT/amd-libs.cfg   # adjust path; ST tree uses .../ST/amd-libs.cfg\\ncmake -B build -DGGML_BLAS=ON -DGGML_BLAS_VENDOR=AOCL_mt -DBLAS_INCLUDE_DIRS=\\\"${AOCL_ROOT}/include\\\" -DGGML_NATIVE=ON\\ncmake --build build --config Release\\n```\\n\\nFull steps, threading notes, and a fallback for older CMake: [AOCL.md](./backend/AOCL.md).\\n\\n### Intel oneMKL\\n\\nBuilding through oneAPI compilers will make avx_vnni instruction set available for intel processors that do not support avx512 and avx512_vnni.\\n> Note: This build config **does not support Intel GPU and NPU**.\\n>  - For Intel GPU support, refer to [OpenVINO](#openvino), [SYCL](#sycl) and [Vulkan](#vulkan) backends.\\n>  - For Intel NPU support, refer to [OpenVINO](#openvino) backend.\\n\\n- Using manual oneAPI installation:\\n  By default, `GGML_BLAS_VENDOR` is set to `Generic`, so if you already sourced intel environment script and assign `-DGGML_BLAS=ON` in cmake, the mkl version of Blas will automatically been selected. Otherwise please install oneAPI and follow the below steps:\\n    ```bash\\n    source /opt/intel/oneapi/setvars.sh # You can skip this step if  in oneapi-basekit docker image, only required for manual installation\\n    cmake -B build -DGGML_BLAS=ON -DGGML_BLAS_VENDOR=Intel10_64lp -DCMAKE_C_COMPILER=icx -DCMAKE_CXX_COMPILER=icpx -DGGML_NATIVE=ON\\n    cmake --build build --config Release\\n    ```\\n\\n- Using oneAPI docker image:\\n  If you do not want to source the environment vars and install oneAPI manually, you can also build the code using intel docker container: [oneAPI-basekit](https://hub.docker.com/r/intel/oneapi-basekit). Then, you can use the commands given above.\\n\\nCheck [Optimizing and Running LLaMA2 on Intel\\u00ae CPU](https://builders.intel.com/solutionslibrary/optimizing-and-running-llama2-on-intel-cpu) for more information.\\n\\n### Other BLAS libraries\\n\\nAny other BLAS library can be used by setting the `GGML_BLAS_VENDOR` option. See the [CMake documentation](https://cmake.org/cmake/help/latest/module/FindBLAS.html#blas-lapack-vendors) for a list of supported vendors.\\n\\n## Metal Build\\n\\nOn MacOS, Metal is enabled by default. Using Metal makes the computation run on the GPU.\\nTo disable the Metal build at compile time use the `-DGGML_METAL=OFF` cmake option.\\n\\nWhen built with Metal support, you can explicitly disable GPU inference with the `--n-gpu-layers 0` command-line argument.\\n\\n## SYCL\\n\\nSYCL is a higher-level programming model to improve programming productivity on various hardware accelerators.\\n\\nllama.cpp based on SYCL is used to **support Intel GPU** (Data Center Max series, Flex series, Arc series, Built-in GPU and iGPU).\\n\\nFor detailed info, please refer to [llama.cpp for SYCL](./backend/SYCL.md).\\n\\n## CUDA\\n\\nThis provides GPU acceleration using an NVIDIA GPU. Make sure to have the [CUDA toolkit](https://developer.nvidia.com/cuda-toolkit) installed.\\n\\n#### Download directly from NVIDIA\\nYou may find the official downloads here: [NVIDIA developer site](https://developer.nvidia.com/cuda-downloads).\\n\\n\\n#### Compile and run inside a Fedora Toolbox Container\\nWe also have a [guide](./backend/CUDA-FEDORA.md) for setting up CUDA toolkit in a Fedora [toolbox container](https://containertoolbx.org/).\\n\\n**Recommended for:**\\n- ***Necessary*** for users of [Atomic Desktops for Fedora](https://fedoraproject.org/atomic-desktops/); such as: [Silverblue](https://fedoraproject.org/atomic-desktops/silverblue/) and [Kinoite](https://fedoraproject.org/atomic-desktops/kinoite/).\\n  - (there are no supported CUDA packages for these systems)\\n- ***Necessary*** for users that have a host that is not a: [Supported Nvidia CUDA Release Platform](https://developer.nvidia.com/cuda-downloads).\\n  - (for example, you may have [Fedora 42 Beta](https://fedoramagazine.org/announcing-fedora-linux-42-beta/) as your host operating system)\\n- ***Convenient*** For those running [Fedora Workstation](https://fedoraproject.org/workstation/) or [Fedora KDE Plasma Desktop](https://fedoraproject.org/spins/kde), and want to keep their host system clean.\\n- *Optionally* toolbox packages are available: [Arch Linux](https://archlinux.org/), [Red Hat Enterprise Linux >= 8.5](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux), or [Ubuntu](https://ubuntu.com/download)\\n\\n\\n### Compilation\\n\\nMake sure to read the notes about the CPU build for general instructions for e.g. speeding up the compilation.\\n\\n```bash\\ncmake -B build -DGGML_CUDA=ON\\ncmake --build build --config Release\\n```\\n\\nTo use a specific CCCL version instead of the one bundled with the installed CUDA Toolkit, add `-DGGML_CUDA_CCCL_VERSION=vMAJOR.MINOR.PATCH`. CUB DeviceTopK requires CCCL 3.4.3 or newer; older versions use the sort fallback.\\n\\nNote that this also builds the CPU backend by default. On Windows on ARM, MSVC's\\nsupport for the ARM NEON intrinsics used by the CPU backend may be incomplete, so\\na CUDA build produced entirely with MSVC might have a slower CPU backend. If CPU\\nperformance matters, try following the split build used in our release workflow\\n([.github/workflows/release.yml](../.github/workflows/release.yml)): the CPU backend\\nis built with clang (`cmake/arm64-windows-llvm.cmake`) and the CUDA backend with MSVC\\n(`cmake/arm64-windows-msvc-cuda.cmake`), and the artifacts are merged afterwards.\\n\\n### Non-Native Builds\\n\\nBy default llama.cpp will be built for the hardware that is connected to the system at that time.\\nFor a build covering all CUDA GPUs, disable `GGML_NATIVE`:\\n\\n```bash\\ncmake -B build -DGGML_CUDA=ON -DGGML_NATIVE=OFF\\n```\\n\\nThe resulting binary should run on all CUDA GPUs with optimal performance, though some just-in-time compilation may be required.\\n\\n### Override Compute Capability Specifications\\n\\nIf `nvcc` cannot detect your gpu, you may get compile warnings such as:\\n ```text\\nnvcc warning : Cannot find valid GPU for '-arch=native', default arch is used\\n```\\n\\nOne option is to do a non-native build as described above.\\nHowever, this will result in a large binary that takes a long time to compile.\\nAlternatively it is also possible to explicitly specify CUDA architectures.\\nThis may also make sense for a non-native build, for that one should look at the logic in `ggml/src/ggml-cuda/CMakeLists.txt` as a starting point.\\n\\nTo override the default CUDA architectures:\\n\\n#### 1. Take note of the `Compute Capability` of your NVIDIA devices: [\\\"CUDA: Your GPU Compute > Capability\\\"](https://developer.nvidia.com/cuda-gpus).\\n\\n```text\\nGeForce RTX 4090      8.9\\nGeForce RTX 3080 Ti   8.6\\nGeForce RTX 3070      8.6\\n```\\n\\n#### 2. Manually list each varying `Compute Capability` in the `CMAKE_CUDA_ARCHITECTURES` list.\\n\\n```bash\\ncmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES=\\\"86;89\\\"\\n```\\n\\n### Overriding the CUDA Version\\n\\nIf you have multiple CUDA installations on your system and want to compile llama.cpp for a specific one, e.g. for CUDA 11.7 installed under `/opt/cuda-11.7`:\\n\\n```bash\\ncmake -B build -DGGML_CUDA=ON -DCMAKE_CUDA_COMPILER=/opt/cuda-11.7/bin/nvcc -DCMAKE_INSTALL_RPATH=\\\"/opt/cuda-11.7/lib64;\\\\$ORIGIN\\\" -DCMAKE_BUILD_WITH_INSTALL_RPATH=ON\\n```\\n\\n#### Fixing Compatibility Issues with Old CUDA and New glibc\\n\\nIf you try to use an old CUDA version (e.g. v11.7) with a new glibc version you can get errors like this:\\n\\n```\\n/usr/include/bits/mathcalls.h(83): error: exception specification is\\n  incompatible with that of previous function \\\"cospi\\\"\\n\\n\\n  /opt/cuda-11.7/bin/../targets/x86_64-linux/include/crt/math_functions.h(5545):\\n  here\\n```\\n\\nIt seems the least bad solution is to patch the CUDA installation to declare the correct signatures.\\nReplace the following lines in `/path/to/your/cuda/installation/targets/x86_64-linux/include/crt/math_functions.h`:\\n\\n```C++\\n// original lines\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 cospi(double x);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  cospif(float x);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 sinpi(double x);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  sinpif(float x);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 rsqrt(double x);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  rsqrtf(float x);\\n\\n// edited lines\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 cospi(double x) noexcept (true);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  cospif(float x) noexcept (true);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 sinpi(double x) noexcept (true);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  sinpif(float x) noexcept (true);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ double                 rsqrt(double x) noexcept (true);\\nextern __DEVICE_FUNCTIONS_DECL__ __device_builtin__ float                  rsqrtf(float x) noexcept (true);\\n```\\n\\n### Runtime CUDA environmental variables\\n\\nYou may set the [cuda environmental variables](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#env-vars) at runtime.\\n\\n```bash\\n# Use `CUDA_VISIBLE_DEVICES` to hide the first compute device.\\nCUDA_VISIBLE_DEVICES=\\\"-0\\\" ./build/bin/llama-server --model /srv/models/llama.gguf\\n```\\n\\n#### CUDA_SCALE_LAUNCH_QUEUES\\n\\nThe environment variable [`CUDA_SCALE_LAUNCH_QUEUES`](https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/environment-variables.html#cuda-scale-launch-queues) controls the size of CUDA's command buffer, which determines how many GPU operations can be queued before the CPU must wait for the GPU to catch up. A larger buffer reduces CPU-side stalls and allows more work to be queued on a GPU.\\n\\nConsider setting `CUDA_SCALE_LAUNCH_QUEUES=4x\", \"n_predict\": 16, \"temperature\": 0.0, \"seed\": 42, \"ignore_eos\": true, \"cache_prompt\": false, \"stream\": true}" response=""
+slot print_timing: id  0 | task 9 | 
+prompt eval time =    8502.61 ms /  4096 tokens (    2.08 ms per token,   481.73 tokens per second)
+       eval time =     268.60 ms /    16 tokens (   16.79 ms per token,    59.57 tokens per second)
+      total time =    8771.21 ms /  4112 tokens
+slot create_check: id  0 | task 9 | created context checkpoint 3 of 32 (pos_min = 4110, pos_max = 4110, n_tokens = 4111, size = 63.127 MiB, took 40.26 ms)
+INFO [           release_slots] slot released | tid="132121267744768" timestamp=1796446150 id_slot=0 id_task=9 n_ctx=8192 n_past=4111 n_system_tokens=0 n_cache_tokens=4111 truncated=false
+INFO [              slots_idle] all slots are idle | tid="132121267744768" timestamp=1796446150
+~ggml_backend_cuda_context: have 155 graphs

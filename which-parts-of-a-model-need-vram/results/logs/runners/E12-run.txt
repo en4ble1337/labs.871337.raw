@@ -1,0 +1,82 @@
+== E12 start 2026-12-05T04:05:05Z
+ballast try 1: 18.871 GiB -> free 12280 MiB (target 11776)
+ballast try 2: 19.363 GiB -> free 11776 MiB (target 11776)
+free before E-a: 11776 MiB
+E12-Ea-IQ2_XXS: fit=True free_before=11776.0 peak=31980.0 err= ['0.15.545.277 D srv    operator(): http: streamed chunk: data: {"index":0,"content":"","tokens":[],"id_slot":0,"stop":true,"model":"/models/qwen4-35b-a3b/UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf","tokens_predicted":16,"tokens_evaluated":4096,"generation_settings":{"seed":42,"temperatur'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 10578.81, 'model:CUDA_Host': 272.81, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 157.23, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+[04:05:50] == E12-Ea-IQ2_XXS: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU
+[04:05:50] waited 0.1s for GPU to be free before start
+[04:05:50] GPU before start: free 11776.0 MiB, used 20335.0 MiB, apps ['962273, /opt/vram-ballast/vram-ballast, 20326 MiB']
+[04:06:05] probe ok=True (10.1); 1 override lines; totals {'model:CPU': 10986.57, 'model:CUDA0': 10578.81, 'model:CUDA_Host': 272.81, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 157.23, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+[04:06:17] ready in 10.5s; VRAM 31898.0 MiB
+[04:06:19] warmup p512: 512 prompt tok, decode 197.8 tok/s
+[04:06:23] p512 run0: pt=512 ttft=0.1376s prefill=3775.42 decode=201.38 vram=31992.0 rss=12628668 majflt=0 disk=0.0MB J/tok=1.265 res={}
+[04:06:27] p512 run1: pt=512 ttft=0.1306s prefill=3984.19 decode=201.95 vram=31992.0 rss=12631680 majflt=0 disk=0.0MB J/tok=1.205 res={}
+[04:06:31] p512 run2: pt=512 ttft=0.148s prefill=3506.54 decode=201.9 vram=31992.0 rss=12631792 majflt=0 disk=0.0MB J/tok=1.157 res={}
+[04:06:33] warmup p4096: 4096 prompt tok, decode 194.7 tok/s
+[04:06:37] p4096 run0: pt=4096 ttft=0.597s prefill=6926.66 decode=196.93 vram=31992.0 rss=12704564 majflt=0 disk=0.0MB J/tok=1.972 res={}
+[04:06:41] p4096 run1: pt=4096 ttft=0.5873s prefill=7043.84 decode=197.37 vram=31992.0 rss=12705260 majflt=0 disk=0.0MB J/tok=1.937 res={}
+[04:06:45] p4096 run2: pt=4096 ttft=0.5868s prefill=7048.42 decode=197.3 vram=31992.0 rss=12705956 majflt=0 disk=0.0MB J/tok=1.746 res={}
+[04:06:48] == E12-Ea-IQ2_XXS done
+E-a result: IQ2_XXS
+E12-Eb-n20: fit=False free_before=11776.0 peak=20838.0 err=server exited with code 1 ['0.00.725.654 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 12505.78 MiB on device 0: cudaMalloc failed: out of memory', '0.00.725.659 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 13113265024'] buffers={}
+E12-Eb-n30: fit=True free_before=11776.0 peak=29406.0 err= ['0.29.657.382 D srv    operator(): http: streamed chunk: data: {"index":0,"content":"","tokens":[],"id_slot":0,"stop":true,"model":"/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","tokens_predicted":16,"tokens_evaluated":4096,"generation_settings":{"seed":42,"temperature"'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 7865.78, 'model:CUDA_Host': 14125.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 262.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+E12-Eb-n25: fit=True free_before=11776.0 peak=31720.0 err= ['0.25.034.337 D srv    operator(): http: streamed chunk: data: {"index":0,"content":"","tokens":[],"id_slot":0,"stop":true,"model":"/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","tokens_predicted":16,"tokens_evaluated":4096,"generation_settings":{"seed":42,"temperature"'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 10185.78, 'model:CUDA_Host': 11805.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 262.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+E12-Eb-n23: fit=False free_before=11776.0 peak=31974.0 err=server exited with code 1 ['0.19.871.943 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 160.00 MiB on device 0: cudaMalloc failed: out of memory', '0.19.871.949 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 167772160'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 11113.78, 'model:CUDA_Host': 10877.44, 'output:CUDA_Host': 0.95}
+E12-Eb-n24: fit=False free_before=11776.0 peak=32102.0 err=TypeError("'NoneType' object is not subscriptable") ['/opt/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:117: CUDA error', '0.21.395.631 E CUDA error: out of memory'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 10649.78, 'model:CUDA_Host': 11341.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 262.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+MIN_N=25
+E-b minimal N: 25
+[04:09:40] == E12-Eb-n25: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU --n-cpu-moe 25
+[04:09:40] GPU before start: free 11776.0 MiB, used 20335.0 MiB, apps ['962273, /opt/vram-ballast/vram-ballast, 20326 MiB']
+[04:10:10] probe ok=True (21.5); 76 override lines; totals {'model:CPU': 10986.57, 'model:CUDA0': 10185.78, 'model:CUDA_Host': 11805.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 262.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+[04:10:33] ready in 21.5s; VRAM 31632.0 MiB
+[04:10:38] warmup p512: 512 prompt tok, decode 71.2 tok/s
+[04:10:44] p512 run0: pt=512 ttft=0.4707s prefill=1092.57 decode=79.18 vram=31736.0 rss=24422716 majflt=0 disk=0.0MB J/tok=2.072 res={}
+[04:10:50] p512 run1: pt=512 ttft=0.4656s prefill=1105.87 decode=81.17 vram=31736.0 rss=24422876 majflt=0 disk=0.0MB J/tok=2.035 res={}
+[04:10:56] p512 run2: pt=512 ttft=0.4667s prefill=1102.2 decode=79.3 vram=31736.0 rss=24423000 majflt=0 disk=0.0MB J/tok=2.002 res={}
+[04:11:03] warmup p4096: 4096 prompt tok, decode 70.5 tok/s
+[04:11:11] p4096 run0: pt=4096 ttft=3.0094s prefill=1363.5 decode=74.47 vram=31736.0 rss=24497992 majflt=0 disk=0.0MB J/tok=3.559 res={}
+[04:11:20] p4096 run1: pt=4096 ttft=3.0038s prefill=1366.1 decode=69.75 vram=31736.0 rss=24498688 majflt=0 disk=0.0MB J/tok=3.595 res={}
+[04:11:29] p4096 run2: pt=4096 ttft=3.0018s prefill=1367.34 decode=77.09 vram=31736.0 rss=24499384 majflt=0 disk=0.0MB J/tok=3.613 res={}
+[04:11:36] == E12-Eb-n25 done
+Eb works at N=25
+E12-Ec-n25-m8192: fit=False free_before=11776.0 peak=31048.0 err=server exited with code 1 ['0.20.567.744 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 8189.94 MiB on device 0: cudaMalloc failed: out of memory', '0.20.567.749 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 8587771904'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 10185.78, 'model:CUDA_Host': 11805.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'output:CUDA_Host': 0.95}
+E12-Ec-n25-m4096: fit=False free_before=11776.0 peak=31048.0 err=server exited with code 1 ['0.20.520.368 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 4094.06 MiB on device 0: cudaMalloc failed: out of memory', '0.20.520.373 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 4292935680'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 10185.78, 'model:CUDA_Host': 11805.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'output:CUDA_Host': 0.95}
+E12-Ec-n25-m2048: fit=False free_before=11776.0 peak=31048.0 err=server exited with code 1 ['0.20.778.480 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 2045.25 MiB on device 0: cudaMalloc failed: out of memory', '0.20.778.486 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 2144600064'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 10185.78, 'model:CUDA_Host': 11805.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'output:CUDA_Host': 0.95}
+E12-Ec-n25-m1024: fit=False free_before=11776.0 peak=31048.0 err=server exited with code 1 ['0.20.893.659 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 1021.75 MiB on device 0: cudaMalloc failed: out of memory', '0.20.893.664 E ggml_backend_buft_alloc_buffer_n_default: failed to allocate CUDA0 buffer of size 1071382528'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 10185.78, 'model:CUDA_Host': 11805.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'output:CUDA_Host': 0.95}
+E12-Ec-n25-m512: fit=False free_before=11776.0 peak=31692.0 err=server exited with code -6 ['/opt/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:117: CUDA error', '0.21.109.289 E ggml_cuda_compute_forward: MUL_MAT failed'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 10185.78, 'model:CUDA_Host': 11805.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 262.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+MAX_CACHE=0
+E-c cache at N=25: 0
+E12-Ec2-n40-m8192: fit=False free_before=11776.0 peak=32062.0 err=server exited with code -6 ['/opt/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:117: CUDA error', '0.29.208.873 E ggml_cuda_compute_forward: MUL_MAT failed'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 2441.78, 'model:CUDA_Host': 19549.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 284.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+E12-Ec2-n40-m4096: fit=True free_before=11776.0 peak=28110.0 err= ['0.34.821.332 D srv    operator(): http: streamed chunk: data: {"index":0,"content":"","tokens":[],"id_slot":0,"stop":true,"model":"/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","tokens_predicted":16,"tokens_evaluated":4096,"generation_settings":{"seed":42,"temperature"'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 2441.78, 'model:CUDA_Host': 19549.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 284.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+E12-Ec2-n40-m6144: fit=True free_before=11776.0 peak=30156.0 err= ['0.34.955.391 D srv    operator(): http: streamed chunk: data: {"index":0,"content":"","tokens":[],"id_slot":0,"stop":true,"model":"/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","tokens_predicted":16,"tokens_evaluated":4096,"generation_settings":{"seed":42,"temperature"'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 2441.78, 'model:CUDA_Host': 19549.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 284.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+E12-Ec2-n40-m7168: fit=True free_before=11776.0 peak=31180.0 err= ['0.34.397.468 D srv    operator(): http: streamed chunk: data: {"index":0,"content":"","tokens":[],"id_slot":0,"stop":true,"model":"/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","tokens_predicted":16,"tokens_evaluated":4096,"generation_settings":{"seed":42,"temperature"'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 2441.78, 'model:CUDA_Host': 19549.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 284.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+E12-Ec2-n40-m7680: fit=True free_before=11776.0 peak=31694.0 err= ['0.34.612.357 D srv    operator(): http: streamed chunk: data: {"index":0,"content":"","tokens":[],"id_slot":0,"stop":true,"model":"/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf","tokens_predicted":16,"tokens_evaluated":4096,"generation_settings":{"seed":42,"temperature"'] buffers={'model:CPU': 10986.57, 'model:CUDA0': 2441.78, 'model:CUDA_Host': 19549.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 284.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+MAX_CACHE=7680
+E-c2 cache at N=40: 7680
+[04:19:00] == E12-Ec2-n40-m7680: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU --n-cpu-moe 40 --moe-cache-mib 7680
+[04:19:00] GPU before start: free 11776.0 MiB, used 20335.0 MiB, apps ['962273, /opt/vram-ballast/vram-ballast, 20326 MiB']
+[04:19:41] probe ok=True (30.2); 121 override lines; totals {'model:CPU': 10986.57, 'model:CUDA0': 2441.78, 'model:CUDA_Host': 19549.44, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 284.74, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+[04:20:11] ready in 28.0s; VRAM 31604.0 MiB
+[04:20:15] warmup p512: 512 prompt tok, decode 130.7 tok/s
+[04:20:19] p512 run0: pt=512 ttft=0.4823s prefill=1066.08 decode=147.63 vram=31726.0 rss=32382240 majflt=0 disk=0.0MB J/tok=1.533 res={}
+[04:20:24] p512 run1: pt=512 ttft=0.4618s prefill=1113.5 decode=147.81 vram=31726.0 rss=32385236 majflt=0 disk=0.2MB J/tok=1.592 res={}
+[04:20:28] p512 run2: pt=512 ttft=0.4608s prefill=1117.05 decode=147.97 vram=31726.0 rss=32385360 majflt=0 disk=0.0MB J/tok=1.623 res={}
+[04:20:34] warmup p4096: 4096 prompt tok, decode 118.8 tok/s
+[04:20:41] p4096 run0: pt=4096 ttft=2.9951s prefill=1370.06 decode=129.33 vram=31726.0 rss=32458092 majflt=0 disk=0.0MB J/tok=3.471 res={}
+[04:20:48] p4096 run1: pt=4096 ttft=2.9564s prefill=1388.16 decode=130.61 vram=31726.0 rss=32458788 majflt=0 disk=0.0MB J/tok=3.479 res={}
+[04:20:56] p4096 run2: pt=4096 ttft=3.05s prefill=1345.37 decode=131.31 vram=31726.0 rss=32459484 majflt=0 disk=0.0MB J/tok=3.244 res={}
+[04:21:06] == E12-Ec2-n40-m7680 done
+[04:21:06] == E12-Ec2-n40-m7680-cold: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU --n-cpu-moe 40 --moe-cache-mib 7680
+[04:21:06] GPU before start: free 11776.0 MiB, used 20335.0 MiB, apps ['962273, /opt/vram-ballast/vram-ballast, 20326 MiB']
+[04:21:36] ready in 28.1s; VRAM 31604.0 MiB
+[04:21:40] warmup p512: 512 prompt tok, decode 130.7 tok/s
+[04:22:25] p512 run0: pt=512 ttft=0.8365s prefill=613.51 decode=132.58 vram=31694.0 rss=32342136 majflt=0 disk=0.0MB J/tok=1.789 res={}
+[04:23:08] p512 run1: pt=512 ttft=0.8353s prefill=614.48 decode=132.96 vram=31694.0 rss=32342244 majflt=0 disk=0.0MB J/tok=1.835 res={}
+[04:23:53] p512 run2: pt=512 ttft=0.8345s prefill=614.94 decode=133.13 vram=31694.0 rss=32342140 majflt=0 disk=0.0MB J/tok=1.853 res={}
+[04:23:58] warmup p4096: 4096 prompt tok, decode 119.1 tok/s
+[04:24:45] p4096 run0: pt=4096 ttft=4.3051s prefill=952.63 decode=117.56 vram=31694.0 rss=32413100 majflt=0 disk=0.0MB J/tok=3.828 res={}
+[04:25:34] p4096 run1: pt=4096 ttft=4.264s prefill=961.78 decode=117.63 vram=31694.0 rss=32413092 majflt=0 disk=0.0MB J/tok=3.89 res={}
+[04:26:21] p4096 run2: pt=4096 ttft=4.314s prefill=950.67 decode=118.08 vram=31694.0 rss=32413112 majflt=0 disk=0.0MB J/tok=3.965 res={}
+[04:26:30] == E12-Ec2-n40-m7680-cold done
+free at end: 11776 MiB
+== E12 done 2026-12-05T04:26:30Z

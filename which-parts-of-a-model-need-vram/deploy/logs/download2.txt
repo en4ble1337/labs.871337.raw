@@ -1,0 +1,37 @@
+=== 2026-12-04T22:42:23+00:00 UD-Q2_K_XL hf process finished
+=== 2026-12-04T22:42:23+00:00 start engram/*IQ4_NL*
+/models/qwen4-35b-a3b
+=== 2026-12-04T22:44:22+00:00 done engram/*IQ4_NL*
+=== 2026-12-04T22:44:22+00:00 start engram/*Q8_0*
+/models/qwen4-35b-a3b
+=== 2026-12-04T22:47:36+00:00 done engram/*Q8_0*
+=== 2026-12-04T22:47:36+00:00 start engram/*Q5_1*
+/models/qwen4-35b-a3b
+=== 2026-12-04T22:49:58+00:00 done engram/*Q5_1*
+=== 2026-12-04T22:49:58+00:00 start engram/*BF16*
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:01:06+00:00 done engram/*BF16*
+=== 2026-12-04T23:01:06+00:00 start engram/README.md
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:01:07+00:00 done engram/README.md
+=== 2026-12-04T23:01:07+00:00 start engram/set_split.py
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:01:07+00:00 done engram/set_split.py
+=== 2026-12-04T23:01:07+00:00 start UD-Q3_K_XL/*-00001-of-00002.gguf
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:04:11+00:00 done UD-Q3_K_XL/*-00001-of-00002.gguf
+=== 2026-12-04T23:04:11+00:00 start UD-Q6_K/*-00001-of-00002.gguf
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:08:33+00:00 done UD-Q6_K/*-00001-of-00002.gguf
+=== 2026-12-04T23:08:33+00:00 start UD-Q5_K_M/*-00001-of-00002.gguf
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:12:41+00:00 done UD-Q5_K_M/*-00001-of-00002.gguf
+=== 2026-12-04T23:12:41+00:00 start UD-Q2_K_XL/*-00001-of-00002.gguf
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:12:42+00:00 done UD-Q2_K_XL/*-00001-of-00002.gguf
+=== 2026-12-04T23:12:43+00:00 start UD-Q8_K_XL/*-00001-of-00002.gguf
+/models/qwen4-35b-a3b
+=== 2026-12-04T23:19:11+00:00 done UD-Q8_K_XL/*-00001-of-00002.gguf
+=== 2026-12-04T23:19:11+00:00 ALL DONE

@@ -1,0 +1,8 @@
+config,docs,code,math,german,chinese
+"Full card, all on GPU",186.5,187.1,187.1,186.9,186.8
+"12 GB, cache (warm)",131.0,120.3,127.3,151.3,154.9
+"12 GB, cache (cold)",117.9,108.9,120.8,141.9,144.5
+"12 GB, static split",76.3,77.6,69.3,80.0,79.5
+"8 GB, cache (warm)",87.6,84.6,87.2,128.3,140.9
+"8 GB, cache (cold)",83.9,80.9,84.7,121.8,133.6
+"8 GB, static split",67.2,61.4,67.9,67.6,67.9

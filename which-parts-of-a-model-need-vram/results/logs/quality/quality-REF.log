@@ -1,0 +1,64 @@
+0.00.842.571 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.842.583 W model has unused tensor blk.40.hc_attn_up.weight (size = 4194304 bytes) -- ignoring
+0.00.842.611 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 4259840 bytes) -- ignoring
+0.00.842.689 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.842.694 W model has unused tensor blk.40.hc_ffn_up.weight (size = 4194304 bytes) -- ignoring
+0.00.842.722 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 4259840 bytes) -- ignoring
+0.00.842.838 W model has unused tensor blk.40.attn_q.weight (size = 33554432 bytes) -- ignoring
+0.00.842.876 W model has unused tensor blk.40.attn_k.weight (size = 2097152 bytes) -- ignoring
+0.00.842.906 W model has unused tensor blk.40.attn_v.weight (size = 2097152 bytes) -- ignoring
+0.00.842.946 W model has unused tensor blk.40.attn_output.weight (size = 16777216 bytes) -- ignoring
+0.00.842.975 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.842.983 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.842.988 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.843.014 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.843.042 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.843.049 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.843.055 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.843.081 W model has unused tensor blk.40.ffn_down_exps.weight (size = 536870912 bytes) -- ignoring
+0.00.843.134 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 536870912 bytes) -- ignoring
+0.00.843.162 W model has unused tensor blk.40.ffn_up_exps.weight (size = 536870912 bytes) -- ignoring
+0.00.843.191 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.843.220 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 2097152 bytes) -- ignoring
+0.00.843.248 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 2097152 bytes) -- ignoring
+0.00.843.278 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 2097152 bytes) -- ignoring
+0.00.843.305 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 16777216 bytes) -- ignoring
+0.00.843.333 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.843.341 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.843.347 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.843.353 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 4194304 bytes) -- ignoring
+0.00.843.379 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 4194304 bytes) -- ignoring
+2.10.377.161 I cmn          init: llama threadpool init, n_threads = 12
+2.10.620.641 I 
+2.10.624.695 I system_info: n_threads = 12 (n_threads_batch = 12) / 12 | CUDA : ARCHS = 1200 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | NATIVE_FP8 = 1 | BLACKWELL_NATIVE_FP4 = 1 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+2.10.624.936 I perplexity: saving all logits to /opt/vrambench/data/kld-ref-UD-Q8_K_XL-BF16.bin
+2.10.624.943 I perplexity: tokenizing the input ..
+2.10.823.233 I perplexity: tokenization took 198.273 ms
+2.10.823.453 I perplexity: calculating perplexity over 100 chunks, n_ctx=512, batch_size=512, n_seq=1
+2.11.772.028 I perplexity: 0.81 seconds per pass - ETA 1.35 minutes
+[1]3.6366,[2]4.7010,[3]5.2740,[4]5.4002,[5]5.5017,[6]6.1635,[7]6.5270,[8]7.0772,[9]7.7102,[10]8.0360,[11]7.9972,[12]8.0796,[13]8.3660,[14]7.9098,[15]7.8561,[16]7.8902,[17]7.4758,[18]7.5633,[19]7.4337,[20]7.4052,[21]7.2004,[22]7.0974,[23]6.8607,[24]6.5501,[25]6.3855,[26]6.2397,[27]6.1446,[28]6.0650,[29]6.0843,[30]6.0512,[31]6.0138,[32]6.0553,[33]6.0280,[34]6.1133,[35]6.2000,[36]6.3487,[37]6.4446,[38]6.4476,[39]6.4742,[40]6.5143,[41]6.5509,[42]6.5944,[43]6.5869,[44]6.5499,[45]6.6175,[46]6.5693,[47]6.6676,[48]6.7308,[49]6.6779,[50]6.7197,[51]6.7240,[52]6.7733,[53]6.8285,[54]6.8737,[55]6.8747,[56]6.8976,[57]6.9300,[58]6.9458,[59]6.9652,[60]7.0000,[61]7.0294,[62]7.0743,[63]7.1186,[64]7.1776,[65]7.2492,[66]7.2776,[67]7.3521,[68]7.4088,[69]7.4244,[70]7.3891,[71]7.4460,[72]7.4646,[73]7.4926,[74]7.4825,[75]7.4614,[76]7.4609,[77]7.4673,[78]7.4720,[79]7.4238,[80]7.3949,[81]7.3730,[82]7.4077,[83]7.4258,[84]7.4305,[85]7.4743,[86]7.5222,[87]7.5274,[88]7.5341,[89]7.5107,[90]7.4815,[91]7.4821,[92]7.4663,[93]7.5136,[94]7.5550,[95]7.5656,[96]7.5573,[97]7.5387,[98]7.5258,[99]7.5332,[100]7.5497,
+3.10.913.762 I Final estimate: PPL = 7.5497 +/- 0.12754
+
+	Command being timed: "/opt/llama.cpp/build/bin/llama-perplexity -m /models/qwen4-35b-a3b/UD-Q8_K_XL/Qwen4-35B-A3B-UD-Q8_K_XL-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-BF16.gguf_file -f /opt/vrambench/data/wikitext-2-raw/wiki.test.raw -c 512 --chunks 100 -b 512 -ub 512 -t 12 --fit off -fa on -ngl 99 --seed 42 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU --n-cpu-moe 14 --kl-divergence-base /opt/vrambench/data/kld-ref-UD-Q8_K_XL-BF16.bin"
+	User time (seconds): 94.11
+	System time (seconds): 113.61
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:28.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 53644704
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2374
+	Minor (reclaiming a frame) page faults: 13407497
+	Voluntary context switches: 382297
+	Involuntary context switches: 6940
+	Swaps: 0
+	File system inputs: 156063656
+	File system outputs: 24735952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

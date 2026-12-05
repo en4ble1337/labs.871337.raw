@@ -1,0 +1,146 @@
+# GPU memory bandwidth, nvbandwidth v1.0.0 (commit 96b7eede), 2026-12-05T00:00:23Z
+name, driver_version, power.limit [W], memory.used [MiB], utilization.gpu [%], pstate
+NVIDIA GeForce RTX 5090, 580.82.09, 450.00 W, 0 MiB, 0 %, P8
+pid, used_gpu_memory [MiB]
+ 00:00:23 up 44 days, 10:33,  1 user,  load average: 0.66, 1.24, 4.93
+=== run 1
+nvbandwidth Version: v1.0.0
+Built from Git version: v1.0.0
+
+CUDA Runtime Version: 12.9 (12090)
+CUDA Driver Version (API): 13.0 (13000)
+Driver Version: 580.82.09
+
+<gpu-host>
+Device 0: NVIDIA GeForce RTX 5090 (00000000:c1:00)
+
+Running device_local_copy.
+memcpy CE local GPU(column) bandwidth (GB/s)
+           0
+ 0   1524.56
+
+SUM device_local_copy 1524.56
+COEFFICIENT_OF_VARIATION device_local_copy 0.000456
+
+Running device_local_copy_sm.
+memcpy SM local GPU(column) bandwidth (GB/s)
+           0
+ 0   1521.54
+
+SUM device_local_copy_sm 1521.54
+COEFFICIENT_OF_VARIATION device_local_copy_sm 0.000524
+
+Running device_local_read_sm.
+memcpy SM local GPU(column) read-only bandwidth (GB/s)
+           0
+ 0   1706.04
+
+SUM device_local_read_sm 1706.04
+COEFFICIENT_OF_VARIATION device_local_read_sm 0.000029
+
+Running device_local_write_sm.
+memcpy SM local GPU(column) write-only bandwidth (GB/s)
+           0
+ 0   1692.87
+
+SUM device_local_write_sm 1692.87
+COEFFICIENT_OF_VARIATION device_local_write_sm 0.000731
+
+SUITE_EXECUTION_TIME 17.07 s
+NOTE: The reported results may not reflect the full capabilities of the platform.
+Performance can vary with software drivers, hardware clocks, and system topology.
+
+=== run 2
+nvbandwidth Version: v1.0.0
+Built from Git version: v1.0.0
+
+CUDA Runtime Version: 12.9 (12090)
+CUDA Driver Version (API): 13.0 (13000)
+Driver Version: 580.82.09
+
+<gpu-host>
+Device 0: NVIDIA GeForce RTX 5090 (00000000:c1:00)
+
+Running device_local_copy.
+memcpy CE local GPU(column) bandwidth (GB/s)
+           0
+ 0   1528.61
+
+SUM device_local_copy 1528.61
+COEFFICIENT_OF_VARIATION device_local_copy 0.000501
+
+Running device_local_copy_sm.
+memcpy SM local GPU(column) bandwidth (GB/s)
+           0
+ 0   1524.76
+
+SUM device_local_copy_sm 1524.76
+COEFFICIENT_OF_VARIATION device_local_copy_sm 0.000464
+
+Running device_local_read_sm.
+memcpy SM local GPU(column) read-only bandwidth (GB/s)
+           0
+ 0   1705.95
+
+SUM device_local_read_sm 1705.95
+COEFFICIENT_OF_VARIATION device_local_read_sm 0.000050
+
+Running device_local_write_sm.
+memcpy SM local GPU(column) write-only bandwidth (GB/s)
+           0
+ 0   1693.91
+
+SUM device_local_write_sm 1693.91
+COEFFICIENT_OF_VARIATION device_local_write_sm 0.000964
+
+SUITE_EXECUTION_TIME 17.05 s
+NOTE: The reported results may not reflect the full capabilities of the platform.
+Performance can vary with software drivers, hardware clocks, and system topology.
+
+=== run 3
+nvbandwidth Version: v1.0.0
+Built from Git version: v1.0.0
+
+CUDA Runtime Version: 12.9 (12090)
+CUDA Driver Version (API): 13.0 (13000)
+Driver Version: 580.82.09
+
+<gpu-host>
+Device 0: NVIDIA GeForce RTX 5090 (00000000:c1:00)
+
+Running device_local_copy.
+memcpy CE local GPU(column) bandwidth (GB/s)
+           0
+ 0   1528.87
+
+SUM device_local_copy 1528.87
+COEFFICIENT_OF_VARIATION device_local_copy 0.000790
+
+Running device_local_copy_sm.
+memcpy SM local GPU(column) bandwidth (GB/s)
+           0
+ 0   1524.83
+
+SUM device_local_copy_sm 1524.83
+COEFFICIENT_OF_VARIATION device_local_copy_sm 0.000182
+
+Running device_local_read_sm.
+memcpy SM local GPU(column) read-only bandwidth (GB/s)
+           0
+ 0   1705.95
+
+SUM device_local_read_sm 1705.95
+COEFFICIENT_OF_VARIATION device_local_read_sm 0.000190
+
+Running device_local_write_sm.
+memcpy SM local GPU(column) write-only bandwidth (GB/s)
+           0
+ 0   1694.84
+
+SUM device_local_write_sm 1694.84
+COEFFICIENT_OF_VARIATION device_local_write_sm 0.000596
+
+SUITE_EXECUTION_TIME 17.04 s
+NOTE: The reported results may not reflect the full capabilities of the platform.
+Performance can vary with software drivers, hardware clocks, and system topology.
+

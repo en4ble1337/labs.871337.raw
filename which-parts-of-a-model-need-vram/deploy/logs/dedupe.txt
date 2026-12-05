@@ -1,0 +1,18 @@
+== 2026-12-04T22:58:08+00:00 before
+18350108 -rw-r--r-- 1 root root 11520258240 Dec  4 22:40 /models/qwen4-35b-a3b/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf
+18350093 -rw-r--r-- 1 root root 11520258240 Dec  4 22:34 /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf
+18350114 -rw-r--r-- 1 root root 11520258240 Dec  4 22:44 /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file
+419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4  /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf
+419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4  /models/qwen4-35b-a3b/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf
+da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b  /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file
+expected shard2 (HF API): 419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4
+expected engram IQ4_NL (HF API): da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b
+cmp shard2-vs-engram:          45   1   0
+cmp shard2-vs-engram:          70   2   1
+cmp shard2-vs-engram:         103 220 162
+cmp differing bytes: 3
+== hardlinked /models/qwen4-35b-a3b/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf -> /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf
+after: 419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4  /models/qwen4-35b-a3b/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf
+18350093 -rw-r--r-- 2 root root 11520258240 Dec  4 22:34 /models/qwen4-35b-a3b/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf
+18350093 -rw-r--r-- 2 root root 11520258240 Dec  4 22:34 /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00002-of-00002.gguf
+== 2026-12-04T23:02:21+00:00 DEDUPE_DONE

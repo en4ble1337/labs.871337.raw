@@ -1,0 +1,13 @@
+# filtered: VERB/debug lines removed except buffers, overrides, errors (full log kept on the box)
+ggml_cuda_init: found 1 CUDA devices:
+  Device 0: NVIDIA GeForce RTX 5090, compute capability 12.0, VMM: yes, VRAM: 32109 MiB
+    NVFP4 W4A4 MMQ: unavailable
+INFO [                    main] build info | tid="127446022299648" timestamp=1796446076 build=5376 commit="0ca5f15b"
+INFO [                    main] system info | tid="127446022299648" timestamp=1796446076 n_threads=12 n_threads_batch=-1 total_threads=12 system_info="AVX = 1 | AVX_VNNI = 0 | AVX2 = 1 | AVX512 = 0 | AVX512_VBMI = 0 | AVX512_VNNI = 0 | AVX512_BF16 = 0 | FMA = 1 | NEON = 0 | SVE = 0 | ARM_FMA = 0 | F16C = 1 | FP16_VA = 0 | WASM_SIMD = 0 | SSE3 = 1 | SSSE3 = 1 | VSX = 0 | MATMUL_INT8 = 0 | "
+CUDA0: using device CUDA0 - 11271 MiB free
+llama_model_loader: additional 1 GGUFs metadata loaded.
+llama_model_loader: n-gram file /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 1 tensors, added to the model
+llama_model_load: error loading model: tensor 'per_layer_token_embd.weight' is in both the model and the n-gram file /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file
+llama_model_load_from_file: failed to load model
+llama_init_from_gpt_params: error: failed to load model '/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf'
+ ERR [              load_model] unable to load model | tid="127446022299648" timestamp=1796446076 model="/models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf"

@@ -1,0 +1,14 @@
+=== 2026-12-04T22:32:21+00:00 start UD-Q4_K_M/*
+/opt/hfvenv/lib/python3.10/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+/models/qwen4-35b-a3b
+=== 2026-12-04T22:37:32+00:00 done UD-Q4_K_M/*
+=== 2026-12-04T22:37:32+00:00 start MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf
+/opt/hfvenv/lib/python3.10/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+/models/qwen4-35b-a3b
+=== 2026-12-04T22:38:01+00:00 done MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf
+=== 2026-12-04T22:38:01+00:00 start UD-Q2_K_XL/*
+/opt/hfvenv/lib/python3.10/site-packages/huggingface_hub/constants.py:302: FutureWarning: The `HF_HUB_ENABLE_HF_TRANSFER` environment variable is deprecated as 'hf_transfer' is not used anymore. Please use `HF_XET_HIGH_PERFORMANCE` instead to enable high performance transfer with Xet. Visit https://huggingface.co/docs/huggingface_hub/package_reference/environment_variables#hfxethighperformance for more details.
+  warnings.warn(
+/models/qwen4-35b-a3b

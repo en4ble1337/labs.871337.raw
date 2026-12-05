@@ -1,0 +1,12 @@
+[00:41:29] == B-B4: /opt/llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf --ple /models/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-BF16.gguf_file -ngl 99 --fit off -fa on -np 1 -c 8192 -t 12 --no-warmup --seed 42 --cache-ram 0 --no-cache-prompt --spec-type none --host 127.0.0.1 --port 8090 --lazy-mode off --load-mode none -ot per_layer_token_embd=CPU
+[00:43:17] probe ok=True (91.2); 1 override lines; totals {'model:CUDA0': 21657.78, 'model:CUDA_Host': 39396.81, 'kv:CUDA0': 200.0, 'rs:CUDA0': 63.09, 'compute:CUDA0': 157.23, 'compute:CUDA_Host': 22.25, 'output:CUDA_Host': 0.95}
+[00:45:20] ready in 120.1s; VRAM 22721.0 MiB
+[00:45:22] warmup p512: 512 prompt tok, decode 181.5 tok/s
+[00:45:28] p512 run0: pt=512 ttft=0.1689s prefill=3076.17 decode=185.5 vram=22815.0 rss=41423444 majflt=0 disk=0.0MB J/tok=1.366 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 40.2}
+[00:45:34] p512 run1: pt=512 ttft=0.1649s prefill=3151.16 decode=185.42 vram=22815.0 rss=41423644 majflt=0 disk=0.0MB J/tok=1.383 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 40.2}
+[00:45:40] p512 run2: pt=512 ttft=0.1629s prefill=3191.42 decode=189.77 vram=22815.0 rss=41426696 majflt=0 disk=0.0MB J/tok=1.384 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 40.2}
+[00:45:42] warmup p4096: 4096 prompt tok, decode 181.2 tok/s
+[00:45:48] p4096 run0: pt=4096 ttft=0.5864s prefill=7072.15 decode=181.13 vram=22815.0 rss=41499472 majflt=0 disk=0.0MB J/tok=2.278 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 36.5}
+[00:45:55] p4096 run1: pt=4096 ttft=0.5963s prefill=6947.02 decode=180.32 vram=22815.0 rss=41500168 majflt=0 disk=0.0MB J/tok=2.476 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 36.5}
+[00:46:02] p4096 run2: pt=4096 ttft=0.6519s prefill=6356.81 decode=180.64 vram=22815.0 rss=41500864 majflt=0 disk=0.0MB J/tok=2.169 res={'Qwen4-35B-A3B-engram-BF16.gguf_file': 36.5}
+[00:46:16] == B-B4 done

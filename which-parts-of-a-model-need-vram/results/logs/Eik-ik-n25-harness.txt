@@ -1,0 +1,12 @@
+[04:50:15] == Eik-ik-n25: /opt/ik_llama.cpp/build/bin/llama-server -m /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf -ngl 99 -fa on -np 1 -c 8192 -t 12 --no-warmup -s 42 -cram 0 --spec-type none --host 127.0.0.1 --port 8091 -nmm -ot per_layer_token_embd=CPU -ncmoe 25
+[04:50:15] GPU before start: free 11776.0 MiB, used 20335.0 MiB, apps ['970139, /opt/vram-ballast/vram-ballast, 20326 MiB']
+[04:50:37] ready in 19.4s; VRAM 31008.0 MiB
+[04:50:41] warmup p512: 512 prompt tok, decode 81.5 tok/s
+[04:50:48] p512 run0: pt=512 ttft=1.1041s prefill=465.37 decode=83.85 vram=31062.0 rss=25688460 majflt=0 disk=0.0MB J/tok=2.263 res={}
+[04:50:55] p512 run1: pt=512 ttft=1.0532s prefill=488.26 decode=60.03 vram=31062.0 rss=25688632 majflt=0 disk=0.0MB J/tok=2.574 res={}
+[04:51:02] p512 run2: pt=512 ttft=1.0603s prefill=484.9 decode=78.71 vram=31062.0 rss=25688772 majflt=0 disk=0.0MB J/tok=2.187 res={}
+[04:51:14] warmup p4096: 4096 prompt tok, decode 65.1 tok/s
+[04:51:27] p4096 run0: pt=4096 ttft=7.9468s prefill=516.11 decode=79.9 vram=31086.0 rss=25940264 majflt=0 disk=0.0MB J/tok=4.582 res={}
+[04:51:41] p4096 run1: pt=4096 ttft=7.7328s prefill=530.55 decode=79.15 vram=31086.0 rss=26005148 majflt=0 disk=0.0MB J/tok=4.226 res={}
+[04:51:56] p4096 run2: pt=4096 ttft=8.7408s prefill=469.11 decode=66.45 vram=31086.0 rss=25939780 majflt=0 disk=0.0MB J/tok=4.445 res={}
+[04:52:00] == Eik-ik-n25 done

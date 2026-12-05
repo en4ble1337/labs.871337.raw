@@ -1,0 +1,500 @@
+ggml_cuda_init: found 1 CUDA devices:
+  Device 0: NVIDIA GeForce RTX 5090, compute capability 12.0, VMM: yes, VRAM: 32109 MiB
+    NVFP4 W4A4 MMQ: unavailable
+INFO [                    main] build info | tid="136377215733760" timestamp=1796446215 build=5376 commit="0ca5f15b"
+INFO [                    main] system info | tid="136377215733760" timestamp=1796446215 n_threads=12 n_threads_batch=-1 total_threads=12 system_info="AVX = 1 | AVX_VNNI = 0 | AVX2 = 1 | AVX512 = 0 | AVX512_VBMI = 0 | AVX512_VNNI = 0 | AVX512_BF16 = 0 | FMA = 1 | NEON = 0 | SVE = 0 | ARM_FMA = 0 | F16C = 1 | FP16_VA = 0 | WASM_SIMD = 0 | SSE3 = 1 | SSSE3 = 1 | VSX = 0 | MATMUL_INT8 = 0 | "
+CUDA0: using device CUDA0 - 11271 MiB free
+llama_model_loader: additional 1 GGUFs metadata loaded.
+llama_model_loader: loaded meta data with 70 key-value pairs and 912 tensors from /models/qwen4-35b-a3b/UD-Q4_K_M/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf (version GGUF V3 (latest))
+llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.
+llama_model_loader: - kv   0:                       general.architecture str              = qwen4exp
+llama_model_loader: - kv   1:                               general.type str              = model
+llama_model_loader: - kv   2:                     general.sampling.top_k i32              = 20
+llama_model_loader: - kv   3:                     general.sampling.top_p f32              = 0.950000
+llama_model_loader: - kv   4:                      general.sampling.temp f32              = 1.000000
+llama_model_loader: - kv   5:                               general.name str              = Qwen4-35B-A3B
+llama_model_loader: - kv   6:                         general.size_label str              = 256x23B
+llama_model_loader: - kv   7:                            general.license str              = apache-2.0
+llama_model_loader: - kv   8:                       general.quantized_by str              = Unsloth
+llama_model_loader: - kv   9:                           general.repo_url str              = https://huggingface.co/unsloth
+llama_model_loader: - kv  10:                               general.tags arr[str,1]       = ["unsloth"]
+llama_model_loader: - kv  11:                       qwen4exp.block_count u32              = 41
+llama_model_loader: - kv  12:                    qwen4exp.context_length u32              = 1048576
+llama_model_loader: - kv  13:                  qwen4exp.embedding_length u32              = 2048
+llama_model_loader: - kv  14:              qwen4exp.attention.head_count u32              = 16
+llama_model_loader: - kv  15:           qwen4exp.attention.head_count_kv u32              = 2
+llama_model_loader: - kv  16:           qwen4exp.rope.dimension_sections arr[i32,4]       = [11, 11, 10, 0]
+llama_model_loader: - kv  17:                    qwen4exp.rope.freq_base f32              = 10000000.000000
+llama_model_loader: - kv  18:  qwen4exp.attention.layer_norm_rms_epsilon f32              = 0.000001
+llama_model_loader: - kv  19:                      qwen4exp.expert_count u32              = 256
+llama_model_loader: - kv  20:                 qwen4exp.expert_used_count u32              = 8
+llama_model_loader: - kv  21:              qwen4exp.attention.key_length u32              = 256
+llama_model_loader: - kv  22:            qwen4exp.attention.value_length u32              = 256
+llama_model_loader: - kv  23:        qwen4exp.expert_feed_forward_length u32              = 512
+llama_model_loader: - kv  24: qwen4exp.expert_shared_feed_forward_length u32              = 512
+llama_model_loader: - kv  25:              qwen4exp.nextn_predict_layers u32              = 1
+llama_model_loader: - kv  26:                   qwen4exp.ssm.conv_kernel u32              = 4
+llama_model_loader: - kv  27:                    qwen4exp.ssm.state_size u32              = 128
+llama_model_loader: - kv  28:                   qwen4exp.ssm.group_count u32              = 16
+llama_model_loader: - kv  29:                qwen4exp.ssm.time_step_rank u32              = 32
+llama_model_loader: - kv  30:                    qwen4exp.ssm.inner_size u32              = 4096
+llama_model_loader: - kv  31:        qwen4exp.attention.recurrent_layers arr[bool,41]     = [true, true, true, false, true, true,...
+llama_model_loader: - kv  32:           qwen4exp.full_attention_interval u32              = 4
+llama_model_loader: - kv  33:              qwen4exp.rope.dimension_count u32              = 64
+llama_model_loader: - kv  34:            qwen4exp.hyper_connection.count u32              = 4
+llama_model_loader: - kv  35:         qwen4exp.hyper_connection.low_rank u32              = 256
+llama_model_loader: - kv  36:      qwen4exp.attention.indexer.head_count u32              = 4
+llama_model_loader: - kv  37:      qwen4exp.attention.indexer.key_length u32              = 128
+llama_model_loader: - kv  38:           qwen4exp.attention.indexer.top_k u32              = 2048
+llama_model_loader: - kv  39:         qwen4exp.attention.compress_ratios arr[i32,41]      = [0, 0, 0, 4, 0, 0, 0, 4, 0, 0, 0, 4, ...
+llama_model_loader: - kv  40:                        qwen4exp.ple.layers arr[i32,1]       = [1]
+llama_model_loader: - kv  41:                    qwen4exp.ple.ngram_size u32              = 3
+llama_model_loader: - kv  42:               qwen4exp.ple.heads_per_ngram u32              = 8
+llama_model_loader: - kv  43:                   qwen4exp.ple.conv_kernel u32              = 4
+llama_model_loader: - kv  44:                  qwen4exp.ple.eos_token_id u32              = 248044
+llama_model_loader: - kv  45:                qwen4exp.ple.image_token_id u32              = 248056
+llama_model_loader: - kv  46:  qwen4exp.embedding_length_per_layer_input u32              = 128
+llama_model_loader: - kv  47:             qwen4exp.ple.layer_multipliers arr[u64,3]       = [23703573157769, 20109073645365, 8052...
+llama_model_loader: - kv  48:                  qwen4exp.ple.head_offsets arr[u64,16]      = [0, 10000019, 20000098, 30000201, 400...
+llama_model_loader: - kv  49:              qwen4exp.ple.head_vocab_sizes arr[u64,16]      = [10000019, 10000079, 10000103, 100001...
+llama_model_loader: - kv  50:                       tokenizer.ggml.model str              = gpt2
+llama_model_loader: - kv  51:                         tokenizer.ggml.pre str              = qwen4
+llama_model_loader: - kv  52:                      tokenizer.ggml.tokens arr[str,248320]  = ["!", "\"", "#", "$", "%", "&", "'", ...
+llama_model_loader: - kv  53:                  tokenizer.ggml.token_type arr[i32,248320]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...
+llama_model_loader: - kv  54:                      tokenizer.ggml.merges arr[str,247587]  = ["Ġ Ġ", "ĠĠ ĠĠ", "i n", "Ġ t",...
+llama_model_loader: - kv  55:                tokenizer.ggml.eos_token_id u32              = 248046
+llama_model_loader: - kv  56:            tokenizer.ggml.padding_token_id u32              = 248044
+llama_model_loader: - kv  57:               tokenizer.ggml.add_bos_token bool             = false
+llama_model_loader: - kv  58:               tokenizer.ggml.add_eos_token bool             = false
+llama_model_loader: - kv  59:                    tokenizer.chat_template str              = {#- Qwen4 Jinja chat template for com...
+llama_model_loader: - kv  60:                tokenizer.ggml.clean_spaces bool             = false
+llama_model_loader: - kv  61:               general.quantization_version u32              = 2
+llama_model_loader: - kv  62:                          general.file_type u32              = 15
+llama_model_loader: - kv  63:                      quantize.imatrix.file str              = Qwen4-35B-A3B-GGUF/imatrix_unsloth.gguf
+llama_model_loader: - kv  64:                   quantize.imatrix.dataset str              = unsloth_calibration_Qwen4-35B-A3B.txt
+llama_model_loader: - kv  65:             quantize.imatrix.entries_count u32              = 632
+llama_model_loader: - kv  66:              quantize.imatrix.chunks_count u32              = 93
+llama_model_loader: - kv  67:                                   split.no u16              = 0
+llama_model_loader: - kv  68:                        split.tensors.count i32              = 912
+llama_model_loader: - kv  69:                                split.count u16              = 2
+llama_model_loader: - type  f32:  335 tensors
+llama_model_loader: - type  f16:    1 tensors
+llama_model_loader: - type q8_0:  413 tensors
+llama_model_loader: - type q4_K:   48 tensors
+llama_model_loader: - type q5_K:   66 tensors
+llama_model_loader: - type q6_K:    8 tensors
+llama_model_loader: - type iq4_nl:    1 tensors
+llama_model_loader: - type iq4_xs:   16 tensors
+llama_model_loader: - type bf16:   24 tensors
+load: 0 unused tokens
+load: printing all EOG tokens:
+load:   - 248044 ('<|endoftext|>')
+load:   - 248046 ('<|im_end|>')
+load:   - 248063 ('<|fim_pad|>')
+load:   - 248064 ('<|repo_name|>')
+load:   - 248065 ('<|file_sep|>')
+load: special tokens cache size = 33
+load: token to piece cache size = 1.7581 MB
+llm_load_print_meta: format           = GGUF V3 (latest)
+llm_load_print_meta: arch             = qwen4exp
+llm_load_print_meta: n_ctx_train      = 1048576
+llm_load_print_meta: n_embd           = 2048
+llm_load_print_meta: n_layer          = 41
+llm_load_print_meta: n_head           = 16
+llm_load_print_meta: n_head_kv        = 2
+llm_load_print_meta: n_rot            = 64
+llm_load_print_meta: n_swa            = 0
+llm_load_print_meta: n_swa_pattern    = 1
+llm_load_print_meta: n_embd_head_k    = 256
+llm_load_print_meta: n_embd_head_v    = 256
+llm_load_print_meta: n_gqa            = 8
+llm_load_print_meta: n_embd_k_gqa     = 512
+llm_load_print_meta: n_embd_v_gqa     = 512
+llm_load_print_meta: f_norm_eps       = 0.0e+00
+llm_load_print_meta: f_norm_rms_eps   = 1.0e-06
+llm_load_print_meta: f_clamp_kqv      = 0.0e+00
+llm_load_print_meta: f_max_alibi_bias = 0.0e+00
+llm_load_print_meta: f_logit_scale    = 0.0e+00
+llm_load_print_meta: n_ff             = 0
+llm_load_print_meta: n_expert         = 256
+llm_load_print_meta: n_expert_used    = 8
+llm_load_print_meta: causal attn      = 1
+llm_load_print_meta: pooling type     = 0
+llm_load_print_meta: rope type        = 40
+llm_load_print_meta: rope scaling     = linear
+llm_load_print_meta: freq_base_train  = 10000000.0
+llm_load_print_meta: freq_scale_train = 1
+llm_load_print_meta: n_ctx_orig_yarn  = 1048576
+llm_load_print_meta: rope_finetuned   = unknown
+llm_load_print_meta: mrope sections   = [11, 11, 10, 0]
+llm_load_print_meta: ssm_d_conv       = 4
+llm_load_print_meta: ssm_d_inner      = 4096
+llm_load_print_meta: ssm_d_state      = 128
+llm_load_print_meta: ssm_dt_rank      = 32
+llm_load_print_meta: ssm_n_group      = 16
+llm_load_print_meta: model type       = 35B.A3B
+llm_load_print_meta: model ftype      = Q4_K - Medium
+llm_load_print_meta: model params     = 56.377 B
+llm_load_print_meta: model size       = 32.758 GiB (4.991 BPW) 
+llm_load_print_meta: repeating layers = 31.929 GiB (4.954 BPW, 55.360 B parameters)
+llm_load_print_meta: general.name     = Qwen4-35B-A3B
+print_info: vocab type            = BPE
+print_info: n_vocab               = 248320
+print_info: n_merges              = 247587
+print_info: BOS token             = 11 ','
+print_info: EOS token             = 248046 '<|im_end|>'
+print_info: EOT token             = 248046 '<|im_end|>'
+print_info: PAD token             = 248044 '<|endoftext|>'
+print_info: LF token              = 198 'Ċ'
+print_info: FIM PRE token         = 248060 '<|fim_prefix|>'
+print_info: FIM SUF token         = 248062 '<|fim_suffix|>'
+print_info: FIM MID token         = 248061 '<|fim_middle|>'
+print_info: FIM PAD token         = 248063 '<|fim_pad|>'
+print_info: FIM REP token         = 248064 '<|repo_name|>'
+print_info: FIM SEP token         = 248065 '<|file_sep|>'
+print_info: EOG token             = 248044 '<|endoftext|>'
+print_info: EOG token             = 248046 '<|im_end|>'
+print_info: EOG token             = 248063 '<|fim_pad|>'
+print_info: EOG token             = 248064 '<|repo_name|>'
+print_info: EOG token             = 248065 '<|file_sep|>'
+print_info: max token length      = 256
+======================================= HAVE_FANCY_SIMD is NOT defined
+Oops: tensor with strange name per_layer_token_embd.weight
+------------------- Layer sizes:
+Layer  0:    496.08,      2.09,    498.18       52.00  MiB
+Layer  1:    536.24,      2.38,    538.61       52.00  MiB
+Layer  2:    496.08,      2.09,    498.18       52.00  MiB
+Layer  3:    491.95,     19.08,    511.03       52.00  MiB
+Layer  4:    496.08,      2.09,    498.18       52.00  MiB
+Layer  5:    496.08,      2.09,    498.18       52.00  MiB
+Layer  6:    496.08,      2.09,    498.18       52.00  MiB
+Layer  7:    491.95,     19.08,    511.03       52.00  MiB
+Layer  8:    512.08,      2.09,    514.18       52.00  MiB
+Layer  9:    512.08,      2.09,    514.18       52.00  MiB
+Layer 10:    512.08,      2.09,    514.18       52.00  MiB
+Layer 11:    507.95,     19.08,    527.03       52.00  MiB
+Layer 12:    512.08,      2.09,    514.18       52.00  MiB
+Layer 13:    512.08,      2.09,    514.18       52.00  MiB
+Layer 14:    512.08,      2.09,    514.18       52.00  MiB
+Layer 15:    507.95,     19.08,    527.03       52.00  MiB
+Layer 16:    512.08,      2.09,    514.18       52.00  MiB
+Layer 17:    512.08,      2.09,    514.18       52.00  MiB
+Layer 18:    512.08,      2.09,    514.18       52.00  MiB
+Layer 19:    507.95,     19.08,    527.03       52.00  MiB
+Layer 20:    512.08,      2.09,    514.18       52.00  MiB
+Layer 21:    512.08,      2.09,    514.18       52.00  MiB
+Layer 22:    512.08,      2.09,    514.18       52.00  MiB
+Layer 23:    507.95,     19.08,    527.03       52.00  MiB
+Layer 24:    512.08,      2.09,    514.18       52.00  MiB
+Layer 25:    512.08,      2.09,    514.18       52.00  MiB
+Layer 26:    512.08,      2.09,    514.18       52.00  MiB
+Layer 27:    507.95,     19.08,    527.03       52.00  MiB
+Layer 28:    512.08,      2.09,    514.18       52.00  MiB
+Layer 29:    512.08,      2.09,    514.18       52.00  MiB
+Layer 30:    512.08,      2.09,    514.18       52.00  MiB
+Layer 31:    507.95,     19.08,    527.03       52.00  MiB
+Layer 32:    610.08,      2.09,    612.18       52.00  MiB
+Layer 33:    610.08,      2.09,    612.18       52.00  MiB
+Layer 34:    610.08,      2.09,    612.18       52.00  MiB
+Layer 35:    605.95,     19.08,    625.03       52.00  MiB
+Layer 36:    610.08,      2.09,    612.18       52.00  MiB
+Layer 37:    610.08,      2.09,    612.18       52.00  MiB
+Layer 38:    610.08,      2.09,    612.18       52.00  MiB
+Layer 39:    605.95,     19.08,    625.03       52.00  MiB
+Layer 40:      0.00,     19.08,     19.08        4.00  MiB
+Layer 41:    519.59,    433.00,    952.59 MiB (output layer)
+--------------------------------------------------------------------------
+Total   :  21138.16,    705.95,  21844.11 MiB
+Memory required for model tensors + cache: 22364 MiB
+Memory available on all devices - compute: 10196 MiB
+llm_load_tensors: ggml ctx size =    1.08 MiB
+Tensor per_layer_token_embd.weight (size = 10986.57 MiB) buffer type overridden to CUDA_Host
+Tensor blk.15.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.15.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.15.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.16.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.16.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.16.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.17.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.17.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.17.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.18.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.18.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.18.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.19.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.19.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.19.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.20.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.20.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.20.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.21.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.21.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.21.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.22.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.22.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.22.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.23.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.23.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.23.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.24.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.24.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.24.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.25.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.25.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.25.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.26.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.26.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.26.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.27.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.27.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.27.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.28.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.28.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.28.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.29.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.29.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.29.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.30.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.30.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.30.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.31.ffn_up_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.31.ffn_gate_exps.weight (size = 144.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.31.ffn_down_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.32.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.32.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.32.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.33.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.33.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.33.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.34.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.34.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.34.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.35.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.35.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.35.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.36.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.36.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.36.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.37.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.37.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.37.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.38.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.38.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.38.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.39.ffn_up_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.39.ffn_gate_exps.weight (size = 176.00 MiB) buffer type overridden to CUDA_Host
+Tensor blk.39.ffn_down_exps.weight (size = 210.00 MiB) buffer type overridden to CUDA_Host
+done_getting_tensors: skipped 30 unused tensors (566.4 MiB) -- e.g. a NextN/MTP head when MTP is not requested; per-tensor detail at debug log level
+
+
+Allocating 23.15 GiB of pinned host memory, this may take a while.
+Using pinned host memory improves PP performance by a significant margin.
+But if it takes too long for your model and amount of patience, kill the process and run using
+
+GGML_CUDA_NO_PINNED=1 your_command_goes_here
+    done allocating 23.15 GiB in 14645.0 ms
+
+llm_load_tensors: offloading 41 repeating layers to GPU
+llm_load_tensors: offloading non-repeating layers to GPU
+llm_load_tensors: offloaded 42/42 layers to GPU
+llm_load_tensors:  CUDA_Host buffer size = 23704.01 MiB (total of 1 resident buffers)
+llm_load_tensors:      CUDA0 buffer size =  9273.78 MiB
+....................................................................
+~ggml_backend_cuda_context: have 0 graphs
+llama_init_from_model: n_ctx         = 8192
+llama_init_from_model: n_batch       = 2048
+llama_init_from_model: n_ubatch      = 512
+llama_init_from_model: flash_attn    = 1
+llama_init_from_model: attn_max_b    = 256
+llama_init_from_model: fused_moe     = 1
+llama_init_from_model: grouped er    = 0
+llama_init_from_model: fused_up_gate = 1
+llama_init_from_model: fused_mmad    = 1
+llama_init_from_model: rope_cache    = 0
+llama_init_from_model: graph_reuse   = 1
+llama_init_from_model: feod          = 0
+llama_init_from_model: k_cache_hadam = 0
+llama_init_from_model: v_cache_hadam = 0
+llama_init_from_model: split_mode_graph_scheduling = 0
+llama_init_from_model: reduce_type   = f16
+llama_init_from_model: sched_async   = 0
+llama_init_from_model: ser           = -1, 0
+llama_init_from_model: freq_base     = 10000000.0
+llama_init_from_model: freq_scale    = 1
+llama_kv_cache_init:      CUDA0 KV buffer size =   253.88 MiB
+llama_init_from_model: KV self size  =  165.00 MiB, K (f16):   82.50 MiB, V (f16):   82.50 MiB
+llama_init_from_model: KV self indexer size =   25.78 MiB (f16)
+llama_init_from_model:  CUDA_Host  output buffer size =     0.95 MiB
+llama_init_from_model:      CUDA0 compute buffer size =   489.00 MiB
+llama_init_from_model:  CUDA_Host compute buffer size =    48.59 MiB
+llama_init_from_model: graph nodes  = 4224
+llama_init_from_model: graph splits = 54
+llama_init_from_model: enabling only_active_experts scheduling
+INFO [                    init] initializing slots | tid="136377215733760" timestamp=1796446233 n_slots=1
+INFO [                    init] new slot | tid="136377215733760" timestamp=1796446235 id_slot=0 n_ctx_slot=8192
+prompt cache is disabled - use `--cache-ram N` to enable it
+srv          init: Exclude reasoning tokens when selecting slot based on similarity: start: <think>, end: </think>
+use `--reasoning-tokens none` to disable.
+init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+'
+INFO [                    main] model loaded | tid="136377215733760" timestamp=1796446235
+INFO [                    main] HTTP server listening | tid="136377215733760" timestamp=1796446235 n_threads_http="11" port="8091" hostname="127.0.0.1"
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446235
+INFO [     process_single_task] slot data | tid="136377215733760" timestamp=1796446235 id_task=0 n_idle_slots=1 n_processing_slots=0
+INFO [      log_server_request] request | tid="136366533087232" timestamp=1796446235 remote_addr="127.0.0.1" remote_port=44078 status=200 method="GET" path="/health" params={}
+INFO [     process_single_task] slot data | tid="136377215733760" timestamp=1796446235 id_task=1 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="136377215733760" timestamp=1796446235 id_task=3 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="136377215733760" timestamp=1796446235 id_task=2 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="136377215733760" timestamp=1796446235 id_task=4 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="136377215733760" timestamp=1796446235 id_task=5 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="136377215733760" timestamp=1796446235 id_task=6 n_idle_slots=1 n_processing_slots=0
+INFO [     process_single_task] slot data | tid="136377215733760" timestamp=1796446235 id_task=7 n_idle_slots=1 n_processing_slots=0
+INFO [      log_server_request] request | tid="136366482731008" timestamp=1796446235 remote_addr="127.0.0.1" remote_port=52828 status=200 method="GET" path="/health" params={}
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446235
+INFO [      log_server_request] request | tid="136366516301824" timestamp=1796446235 remote_addr="127.0.0.1" remote_port=34158 status=200 method="GET" path="/health" params={}
+INFO [      log_server_request] request | tid="136366474338304" timestamp=1796446235 remote_addr="127.0.0.1" remote_port=52840 status=200 method="GET" path="/health" params={}
+INFO [      log_server_request] request | tid="136366524694528" timestamp=1796446235 remote_addr="127.0.0.1" remote_port=44094 status=200 method="GET" path="/health" params={}
+INFO [      log_server_request] request | tid="136366499516416" timestamp=1796446235 remote_addr="127.0.0.1" remote_port=34188 status=200 method="GET" path="/health" params={}
+INFO [      log_server_request] request | tid="136366491123712" timestamp=1796446235 remote_addr="127.0.0.1" remote_port=34196 status=200 method="GET" path="/health" params={}
+INFO [      log_server_request] request | tid="136366507909120" timestamp=1796446235 remote_addr="127.0.0.1" remote_port=34172 status=200 method="GET" path="/health" params={}
+======== Prompt cache: cache size: 0, n_keep: 0, n_discarded_prompt: 0, cache_ram_n_min: 0, f_keep: 0.00, cache_ram_similarity: 0.50
+WARN [   launch_slot_with_task] %s
+ | ="ctx_shift is not supported by recurrent model, it will be disabled"
+INFO [   launch_slot_with_task] slot is processing task | tid="136377215733760" timestamp=1796446237 id_slot=0 id_task=8
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446237 id_slot=0 id_task=8 p0=0
+slot create_check: id  0 | task 8 | created context checkpoint 1 of 32 (pos_min = 506, pos_max = 506, n_tokens = 507, size = 63.100 MiB, took 39.96 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446238 id_slot=0 id_task=8 p0=507
+INFO [      log_server_request] request | tid="136366465945600" timestamp=1796446238 remote_addr="127.0.0.1" remote_port=52850 status=200 method="POST" path="/completion" params={}
+slot print_timing: id  0 | task 8 | 
+prompt eval time =    1265.65 ms /   512 tokens (    2.47 ms per token,   404.53 tokens per second)
+       eval time =    3141.36 ms /   256 tokens (   12.27 ms per token,    81.49 tokens per second)
+      total time =    4407.01 ms /   768 tokens
+slot create_check: id  0 | task 8 | created context checkpoint 2 of 32 (pos_min = 766, pos_max = 766, n_tokens = 767, size = 63.102 MiB, took 45.00 ms)
+INFO [           release_slots] slot released | tid="136377215733760" timestamp=1796446241 id_slot=0 id_task=8 n_ctx=8192 n_past=767 n_system_tokens=0 n_cache_tokens=767 truncated=false
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446241
+======== Prompt cache: cache size: 767, n_keep: 0, n_discarded_prompt: 0, cache_ram_n_min: 0, f_keep: 0.67, cache_ram_similarity: 0.50
+INFO [   launch_slot_with_task] slot is processing task | tid="136377215733760" timestamp=1796446242 id_slot=0 id_task=266
+slot apply_checkp: id  0 | task 266 | dropping invalidated context checkpoint (pos_min = 506, pos_max = 506)
+slot apply_checkp: id  0 | task 266 | dropping invalidated context checkpoint (pos_min = 766, pos_max = 766)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446242 id_slot=0 id_task=266 p0=0
+slot create_check: id  0 | task 266 | created context checkpoint 1 of 32 (pos_min = 506, pos_max = 506, n_tokens = 507, size = 63.100 MiB, took 41.23 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446243 id_slot=0 id_task=266 p0=507
+INFO [      log_server_request] request | tid="136366457552896" timestamp=1796446243 remote_addr="127.0.0.1" remote_port=56296 status=200 method="POST" path="/completion" params={}
+slot print_timing: id  0 | task 266 | 
+prompt eval time =    1100.20 ms /   512 tokens (    2.15 ms per token,   465.37 tokens per second)
+       eval time =    3052.91 ms /   256 tokens (   11.93 ms per token,    83.85 tokens per second)
+      total time =    4153.10 ms /   768 tokens
+slot create_check: id  0 | task 266 | created context checkpoint 2 of 32 (pos_min = 766, pos_max = 766, n_tokens = 767, size = 63.102 MiB, took 41.20 ms)
+INFO [           release_slots] slot released | tid="136377215733760" timestamp=1796446246 id_slot=0 id_task=266 n_ctx=8192 n_past=767 n_system_tokens=0 n_cache_tokens=767 truncated=false
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446246
+======== Prompt cache: cache size: 767, n_keep: 0, n_discarded_prompt: 0, cache_ram_n_min: 0, f_keep: 0.67, cache_ram_similarity: 0.50
+INFO [   launch_slot_with_task] slot is processing task | tid="136377215733760" timestamp=1796446249 id_slot=0 id_task=524
+slot apply_checkp: id  0 | task 524 | dropping invalidated context checkpoint (pos_min = 506, pos_max = 506)
+slot apply_checkp: id  0 | task 524 | dropping invalidated context checkpoint (pos_min = 766, pos_max = 766)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446249 id_slot=0 id_task=524 p0=0
+slot create_check: id  0 | task 524 | created context checkpoint 1 of 32 (pos_min = 506, pos_max = 506, n_tokens = 507, size = 63.100 MiB, took 44.09 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446250 id_slot=0 id_task=524 p0=507
+INFO [      log_server_request] request | tid="136366449160192" timestamp=1796446250 remote_addr="127.0.0.1" remote_port=56298 status=200 method="POST" path="/completion" params={}
+slot print_timing: id  0 | task 524 | 
+prompt eval time =    1048.61 ms /   512 tokens (    2.05 ms per token,   488.26 tokens per second)
+       eval time =    4264.82 ms /   256 tokens (   16.66 ms per token,    60.03 tokens per second)
+      total time =    5313.43 ms /   768 tokens
+slot create_check: id  0 | task 524 | created context checkpoint 2 of 32 (pos_min = 766, pos_max = 766, n_tokens = 767, size = 63.102 MiB, took 40.16 ms)
+INFO [           release_slots] slot released | tid="136377215733760" timestamp=1796446254 id_slot=0 id_task=524 n_ctx=8192 n_past=767 n_system_tokens=0 n_cache_tokens=767 truncated=false
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446254
+======== Prompt cache: cache size: 767, n_keep: 0, n_discarded_prompt: 0, cache_ram_n_min: 0, f_keep: 0.67, cache_ram_similarity: 0.50
+INFO [   launch_slot_with_task] slot is processing task | tid="136377215733760" timestamp=1796446256 id_slot=0 id_task=782
+slot apply_checkp: id  0 | task 782 | dropping invalidated context checkpoint (pos_min = 506, pos_max = 506)
+slot apply_checkp: id  0 | task 782 | dropping invalidated context checkpoint (pos_min = 766, pos_max = 766)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446256 id_slot=0 id_task=782 p0=0
+slot create_check: id  0 | task 782 | created context checkpoint 1 of 32 (pos_min = 506, pos_max = 506, n_tokens = 507, size = 63.100 MiB, took 44.31 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446257 id_slot=0 id_task=782 p0=507
+INFO [      log_server_request] request | tid="136366533087232" timestamp=1796446258 remote_addr="127.0.0.1" remote_port=47008 status=200 method="POST" path="/completion" params={}
+slot print_timing: id  0 | task 782 | 
+prompt eval time =    1055.90 ms /   512 tokens (    2.06 ms per token,   484.90 tokens per second)
+       eval time =    3252.53 ms /   256 tokens (   12.71 ms per token,    78.71 tokens per second)
+      total time =    4308.42 ms /   768 tokens
+slot create_check: id  0 | task 782 | created context checkpoint 2 of 32 (pos_min = 766, pos_max = 766, n_tokens = 767, size = 63.102 MiB, took 40.37 ms)
+INFO [           release_slots] slot released | tid="136377215733760" timestamp=1796446261 id_slot=0 id_task=782 n_ctx=8192 n_past=767 n_system_tokens=0 n_cache_tokens=767 truncated=false
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446261
+======== Prompt cache: cache size: 767, n_keep: 0, n_discarded_prompt: 0, cache_ram_n_min: 0, f_keep: 0.00, cache_ram_similarity: 0.50
+INFO [   launch_slot_with_task] slot is processing task | tid="136377215733760" timestamp=1796446262 id_slot=0 id_task=1040
+slot apply_checkp: id  0 | task 1040 | dropping invalidated context checkpoint (pos_min = 506, pos_max = 506)
+slot apply_checkp: id  0 | task 1040 | dropping invalidated context checkpoint (pos_min = 766, pos_max = 766)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446262 id_slot=0 id_task=1040 p0=0
+slot create_check: id  0 | task 1040 | created context checkpoint 1 of 32 (pos_min = 2047, pos_max = 2047, n_tokens = 2048, size = 63.112 MiB, took 40.64 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446266 id_slot=0 id_task=1040 p0=2048
+slot create_check: id  0 | task 1040 | created context checkpoint 2 of 32 (pos_min = 4090, pos_max = 4090, n_tokens = 4091, size = 63.127 MiB, took 43.51 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446270 id_slot=0 id_task=1040 p0=4091
+INFO [      log_server_request] request | tid="136366482731008" timestamp=1796446270 remote_addr="127.0.0.1" remote_port=48024 status=200 method="POST" path="/completion" params={}
+slot print_timing: id  0 | task 1040 | 
+prompt eval time =    7826.93 ms /  4096 tokens (    1.91 ms per token,   523.32 tokens per second)
+       eval time =    3932.18 ms /   256 tokens (   15.36 ms per token,    65.10 tokens per second)
+      total time =   11759.11 ms /  4352 tokens
+slot create_check: id  0 | task 1040 | created context checkpoint 3 of 32 (pos_min = 4350, pos_max = 4350, n_tokens = 4351, size = 63.129 MiB, took 44.97 ms)
+INFO [           release_slots] slot released | tid="136377215733760" timestamp=1796446274 id_slot=0 id_task=1040 n_ctx=8192 n_past=4351 n_system_tokens=0 n_cache_tokens=4351 truncated=false
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446274
+======== Prompt cache: cache size: 4351, n_keep: 0, n_discarded_prompt: 0, cache_ram_n_min: 0, f_keep: 0.94, cache_ram_similarity: 0.50
+INFO [   launch_slot_with_task] slot is processing task | tid="136377215733760" timestamp=1796446275 id_slot=0 id_task=1299
+slot apply_checkp: id  0 | task 1299 | dropping invalidated context checkpoint (pos_min = 2047, pos_max = 2047)
+slot apply_checkp: id  0 | task 1299 | dropping invalidated context checkpoint (pos_min = 4090, pos_max = 4090)
+slot apply_checkp: id  0 | task 1299 | dropping invalidated context checkpoint (pos_min = 4350, pos_max = 4350)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446275 id_slot=0 id_task=1299 p0=0
+slot create_check: id  0 | task 1299 | created context checkpoint 1 of 32 (pos_min = 2047, pos_max = 2047, n_tokens = 2048, size = 63.112 MiB, took 40.49 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446279 id_slot=0 id_task=1299 p0=2048
+slot create_check: id  0 | task 1299 | created context checkpoint 2 of 32 (pos_min = 4090, pos_max = 4090, n_tokens = 4091, size = 63.127 MiB, took 40.62 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446283 id_slot=0 id_task=1299 p0=4091
+INFO [      log_server_request] request | tid="136366516301824" timestamp=1796446283 remote_addr="127.0.0.1" remote_port=51836 status=200 method="POST" path="/completion" params={}
+slot print_timing: id  0 | task 1299 | 
+prompt eval time =    7936.33 ms /  4096 tokens (    1.94 ms per token,   516.11 tokens per second)
+       eval time =    3204.05 ms /   256 tokens (   12.52 ms per token,    79.90 tokens per second)
+      total time =   11140.38 ms /  4352 tokens
+slot create_check: id  0 | task 1299 | created context checkpoint 3 of 32 (pos_min = 4350, pos_max = 4350, n_tokens = 4351, size = 63.129 MiB, took 40.01 ms)
+INFO [           release_slots] slot released | tid="136377215733760" timestamp=1796446286 id_slot=0 id_task=1299 n_ctx=8192 n_past=4351 n_system_tokens=0 n_cache_tokens=4351 truncated=false
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446286
+======== Prompt cache: cache size: 4351, n_keep: 0, n_discarded_prompt: 0, cache_ram_n_min: 0, f_keep: 0.94, cache_ram_similarity: 0.50
+INFO [   launch_slot_with_task] slot is processing task | tid="136377215733760" timestamp=1796446288 id_slot=0 id_task=1558
+slot apply_checkp: id  0 | task 1558 | dropping invalidated context checkpoint (pos_min = 2047, pos_max = 2047)
+slot apply_checkp: id  0 | task 1558 | dropping invalidated context checkpoint (pos_min = 4090, pos_max = 4090)
+slot apply_checkp: id  0 | task 1558 | dropping invalidated context checkpoint (pos_min = 4350, pos_max = 4350)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446288 id_slot=0 id_task=1558 p0=0
+slot create_check: id  0 | task 1558 | created context checkpoint 1 of 32 (pos_min = 2047, pos_max = 2047, n_tokens = 2048, size = 63.112 MiB, took 40.43 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446292 id_slot=0 id_task=1558 p0=2048
+slot create_check: id  0 | task 1558 | created context checkpoint 2 of 32 (pos_min = 4090, pos_max = 4090, n_tokens = 4091, size = 63.127 MiB, took 44.22 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446296 id_slot=0 id_task=1558 p0=4091
+INFO [      log_server_request] request | tid="136366524694528" timestamp=1796446296 remote_addr="127.0.0.1" remote_port=46336 status=200 method="POST" path="/completion" params={}
+slot print_timing: id  0 | task 1558 | 
+prompt eval time =    7720.22 ms /  4096 tokens (    1.88 ms per token,   530.55 tokens per second)
+       eval time =    3234.41 ms /   256 tokens (   12.63 ms per token,    79.15 tokens per second)
+      total time =   10954.63 ms /  4352 tokens
+slot create_check: id  0 | task 1558 | created context checkpoint 3 of 32 (pos_min = 4350, pos_max = 4350, n_tokens = 4351, size = 63.129 MiB, took 41.72 ms)
+INFO [           release_slots] slot released | tid="136377215733760" timestamp=1796446299 id_slot=0 id_task=1558 n_ctx=8192 n_past=4351 n_system_tokens=0 n_cache_tokens=4351 truncated=false
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446299
+======== Prompt cache: cache size: 4351, n_keep: 0, n_discarded_prompt: 0, cache_ram_n_min: 0, f_keep: 0.94, cache_ram_similarity: 0.50
+INFO [   launch_slot_with_task] slot is processing task | tid="136377215733760" timestamp=1796446302 id_slot=0 id_task=1817
+slot apply_checkp: id  0 | task 1817 | dropping invalidated context checkpoint (pos_min = 2047, pos_max = 2047)
+slot apply_checkp: id  0 | task 1817 | dropping invalidated context checkpoint (pos_min = 4090, pos_max = 4090)
+slot apply_checkp: id  0 | task 1817 | dropping invalidated context checkpoint (pos_min = 4350, pos_max = 4350)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446302 id_slot=0 id_task=1817 p0=0
+slot create_check: id  0 | task 1817 | created context checkpoint 1 of 32 (pos_min = 2047, pos_max = 2047, n_tokens = 2048, size = 63.112 MiB, took 40.45 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446306 id_slot=0 id_task=1817 p0=2048
+slot create_check: id  0 | task 1817 | created context checkpoint 2 of 32 (pos_min = 4090, pos_max = 4090, n_tokens = 4091, size = 63.127 MiB, took 40.35 ms)
+INFO [    batch_pending_prompt] kv cache rm [p0, end) | tid="136377215733760" timestamp=1796446310 id_slot=0 id_task=1817 p0=4091
+INFO [      log_server_request] request | tid="136366499516416" timestamp=1796446310 remote_addr="127.0.0.1" remote_port=34110 status=200 method="POST" path="/completion" params={}
+slot print_timing: id  0 | task 1817 | 
+prompt eval time =    8731.51 ms /  4096 tokens (    2.13 ms per token,   469.11 tokens per second)
+       eval time =    3852.46 ms /   256 tokens (   15.05 ms per token,    66.45 tokens per second)
+      total time =   12583.97 ms /  4352 tokens
+slot create_check: id  0 | task 1817 | created context checkpoint 3 of 32 (pos_min = 4350, pos_max = 4350, n_tokens = 4351, size = 63.129 MiB, took 45.97 ms)
+INFO [           release_slots] slot released | tid="136377215733760" timestamp=1796446314 id_slot=0 id_task=1817 n_ctx=8192 n_past=4351 n_system_tokens=0 n_cache_tokens=4351 truncated=false
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446314
+INFO [              slots_idle] all slots are idle | tid="136377215733760" timestamp=1796446316
+~ggml_backend_cuda_context: have 205 graphs

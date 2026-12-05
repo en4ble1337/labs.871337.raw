@@ -1,0 +1,5 @@
+n_gram_table_in,decode_tok_s,ttft_s_4k_prompt,note
+VRAM,2.44,4.26,"no GPU kernel for this table format: the engine copied the whole 11 GB table to the CPU every token"
+RAM,190.06,0.61,
+"NVMe SSD, warm",189.46,0.61,"file pages already in the OS cache"
+"NVMe SSD, cold",181.28,1.36,"pages dropped before every run"

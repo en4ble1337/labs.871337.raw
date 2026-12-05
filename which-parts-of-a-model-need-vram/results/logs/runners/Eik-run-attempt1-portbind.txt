@@ -1,0 +1,9 @@
+ballast try 1: 18.871 GiB -> free 12280 MiB (target 11776)
+ballast try 2: 19.363 GiB -> free 11776 MiB (target 11776)
+Eik-ik-n25: fit=False free_before=11776.0 peak=20335.0 err=server exited with code 1 [] buffers={}
+Eik-ik-n26: fit=False free_before=11776.0 peak=20335.0 err=server exited with code 1 [] buffers={}
+Eik-ik-n27: fit=False free_before=11776.0 peak=20335.0 err=server exited with code 1 [] buffers={}
+Eik-ik-n29: fit=False free_before=11776.0 peak=20335.0 err=server exited with code 1 [] buffers={}
+Eik-ik-n31: fit=False free_before=11776.0 peak=20335.0 err=server exited with code 1 [] buffers={}
+Eik-ik-n40: fit=False free_before=11776.0 peak=20335.0 err=server exited with code 1 [] buffers={}
+ik N: none
