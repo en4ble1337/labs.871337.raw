@@ -3,6 +3,7 @@
 Proof folder for the Labs article "Which Parts of a Model Actually Need to Live in VRAM?"
 
 - `REPORT.md`: full findings (start here)
+- `RUN-IT-YOURSELF.md`: step-by-step guide to check your own model on your own box
 - `PLAN.md`: experiment plan
 - `results/PREDICTIONS.md`, `results/PREDICTIONS-2.md`: predictions written before each round ran
 - `results/EXPERIMENT-*.md`, `results/raw/`: per-experiment detail and raw runs
